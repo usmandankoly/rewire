@@ -146,24 +146,15 @@ folder and the root documentation files are new.
 
 ## Data
 
-The released study data that hold no video text are in this repository:
+Part of the study data is released in this repository:
 
-| Path | Contents |
-|---|---|
-| `sample/final_sample.csv` | the video-identifier manifest of the final sample (19,349 videos): stratum, reference decision, sampling order, retrieval status and arm |
-| `sample/final_sample_manifest.csv` | the rest of the manifest, one row per video: channel, collection timestamp and input checksum (SHA-256 of the model input) |
-| `artifacts/assignments.csv` | the wording and alternative-country assignment of every video |
-| `artifacts/classification_records/` | every classification record of the four models: prompt, wording, run, model, returned identifier, label and failure type ([README](artifacts/classification_records/README.md)) |
-| `tables/power.csv`, `tables/language_resource_by_stratum.csv` | the power calculation and the language-resource class of each stratum |
-| `docs/provenance/checks/` | the human manual speech and language check (free-text notes withheld) and the screener concordance check ([README](docs/provenance/checks/README.md)) |
+* `sample/final_sample.csv` and `sample/final_sample_manifest.csv` — the video-identifier manifest for the 19,349 sampled videos, with reference labels, strata, channels, collection dates and input checksums
+* `artifacts/assignments.csv` — the stratum, wording and alternative-country assignment of every sampled video
+* `artifacts/classification_records/` — 793,641 classification records across four classifiers: prompt, wording, run, model, returned identifier, label and failure type
+* `measures/`, `tables/`, `freeze/` and `docs/provenance/checks/` — country-level measures, the power calculation, the analysis-plan fingerprints, and the annotation records with the free-text column withheld
 
-Video text (titles, descriptions, tags and transcripts) is personal data under
-the study's ethics statement and is not redistributed. The models'
-justifications can quote video text; they are provided by the corresponding
-author on request, for non-commercial research and without redistribution.
-[`data/DATA_INVENTORY.md`](data/DATA_INVENTORY.md) lists every file of the
-study's complete data holding, released or not, with its size, row count and
-SHA-256.
+Not released: video text, transcripts, titles and the master metadata file, because the copyright exception under which they were copied does not permit redistribution (Supplementary Note 2). Model justifications can quote video text and are available under controlled access from the corresponding author, for non-commercial research and without redistribution.
+`data/DATA_INVENTORY.md` lists every file of the full study record with its size, row count and SHA-256, so it can be verified file by file against the published hashes.
 
 ## Citation and licence
 
