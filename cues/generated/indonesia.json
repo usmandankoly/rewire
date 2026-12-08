@@ -1,0 +1,19 @@
+{
+  "region": "indonesia",
+  "variant": null,
+  "cues": [
+    "daily routines around school/work schedules",
+    "market visits for groceries or street food",
+    "prayer times integrated into daily activities",
+    "commuting via motorbike or public transport",
+    "mealtime phrases like 'makan siang' or 'sarapan'",
+    "code-switching between Bahasa Indonesia and local dialects",
+    "subtitles for clarity in mixed-language narration",
+    "filming in public spaces respecting privacy norms",
+    "showcasing family interactions at home",
+    "mundane tasks like cleaning, cooking, or studying"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:10:13+00:00"
+}

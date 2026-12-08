@@ -1,0 +1,19 @@
+{
+  "region": "china",
+  "variant": null,
+  "cues": [
+    "daily work/school schedule; Monday to Friday focus",
+    "home activities: cooking, cleaning, family interactions",
+    "commute details: public transport, walking routes",
+    "market visits: local wet markets, grocery shopping",
+    "meal times: breakfast (早餐), lunch (午餐), dinner (晚餐)",
+    "prayer routines: temple visits, family altars",
+    "code-switching between Mandarin and local dialects",
+    "subtitles for clarity; narration vs. silent moments",
+    "public filming norms: respect for privacy, consent",
+    "mundane tasks: laundry, errands, daily chores"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:32:30+00:00"
+}

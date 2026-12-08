@@ -116,7 +116,7 @@ the way the study did, use `rewire.design.assignments.draw` (see
 | `tests/` | the test suite; synthetic data only |
 | `config/` | every setting, threshold and count the code reads (`study.yaml`, `analysis.yaml`, `frame.yaml`, `models.yaml`, ...) |
 | `prompts/templates.yaml` | the frozen prompt templates; the eight prompts are defined by `PROMPT_NAMES` and `build_all` in `code/rewire/design/prompts.py` and listed in `config/study.yaml` |
-| `cues/reviewed/` | the 17 reviewed country cue files the study ran; `table3_corrections.csv` and `cue_change_log.csv` record the review. The generated predecessor files that `cues/README.md` mentions (`generated/`, `generated_fingerprints.sha256`) are not in this repository; their sizes and SHA-256 are in `data/DATA_INVENTORY.md` |
+| `cues/reviewed/` | the 17 reviewed country cue files the study ran; `table3_corrections.csv` and `cue_change_log.csv` record the review. `generated/` holds the 17 files as the generator wrote them, unchanged, with the generator's two index files (`_catalog.json`, `_countries.json`), and `generated_fingerprints.sha256` their fingerprints. The generation script, with its instruction (`PROMPT_TEMPLATE`), is `pipeline/scripts/generate_country_cues.py` |
 | `lists/` | the generic-guidance items and neutral-filler statements (the length-matched controls), with the guidance check |
 | `measures/` | country-level measures (cultural distance, language resources) |
 | `freeze/` | the freeze fingerprints and the dated amendment log |

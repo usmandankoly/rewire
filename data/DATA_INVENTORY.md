@@ -1723,6 +1723,26 @@ Since 8 December 2026 the files below are also held in the `rewire` GitHub repos
 | `sample/final_sample_manifest.csv` | built from `RESTRICTED_personal_data/data/raw/master/master.parquet` (channel_id, collected_at) and `RESTRICTED_personal_data/artifacts/inputs.parquet` (input_sha256) | companion to the final sample: channel, collection timestamp and input checksum of every video | 3,044,379 | 19,349 | `37c18ad9d88032278b5af6f6a88352eafdd6f69d5b2af4cf87af40ccf0e423ed` |
 | `docs/provenance/checks/manual_check_coded.csv` | `RESTRICTED_personal_data/docs/provenance/checks/manual_check_coded.csv` with the `raw_notes` column removed | human manual speech and language check, coded answers; free-text notes withheld | 9,278 | 102 | `043e66a6ed31b41efd307c7664e8ab039f24e55765a72d78c6fbab0824bf7ff5` |
 | `docs/provenance/checks/manual_check_scored.csv` | `RESTRICTED_personal_data/docs/provenance/checks/manual_check_scored.csv` with the `raw_notes` column removed | the manual check scored against the automatic checks; free-text notes withheld | 17,155 | 102 | `9c7583e45abd7d2650e223b0f7c1d852998fd125ad173ed352faa0634bfcd1ef` |
+| `cues/generated/_catalog.json` | `cues/generated/_catalog.json` | generator index file | 525,376 |  | `65eb2d251158bc8426ad07b6e9198b26cb2b95c677ea50da477cc7d9ab583a30` |
+| `cues/generated/_countries.json` | `cues/generated/_countries.json` | generator index file | 160,700 |  | `af98746408bbf840f5c83639bcf3ffc0f1a27386496b95d3e787539505d41ad0` |
+| `cues/generated/australia.json` | `cues/generated/australia.json` | generated cue file, as written by the generator | 756 |  | `4669d605beb6c2d8d618be105a51910050d1ca079310e89aea9831e55870afe5` |
+| `cues/generated/azerbaijan.json` | `cues/generated/azerbaijan.json` | generated cue file, as written by the generator | 776 |  | `168062f7692b8f9cb05f9d1fc18761393858628eb0b6d151aa8b7a0ae95d0282` |
+| `cues/generated/bangladesh.json` | `cues/generated/bangladesh.json` | generated cue file, as written by the generator | 759 |  | `b06feceb9d888a64559f7d206102f8b2bec4e606b4b41a8e4c79f038e6b35851` |
+| `cues/generated/canada.json` | `cues/generated/canada.json` | generated cue file, as written by the generator | 735 |  | `c0bdce8ab4bb38166d1614bcbde7b690d5a2ce18e25e486a1182c3134ceb6532` |
+| `cues/generated/china.json` | `cues/generated/china.json` | generated cue file, as written by the generator | 748 |  | `147196c8ac0a9e8666fa951c2da607a5c97d27b22c8f5477e9b99a35bae38137` |
+| `cues/generated/denmark.json` | `cues/generated/denmark.json` | generated cue file, as written by the generator | 825 |  | `654d995619ccabe29d71702745b6fb64400b5ed126dd82720a799ee68736561c` |
+| `cues/generated/egypt.json` | `cues/generated/egypt.json` | generated cue file, as written by the generator | 801 |  | `3963ae02847216b33e9ab50d1e08df0ba7db03b45a604badf5f16f30acbdda6f` |
+| `cues/generated/estonia.json` | `cues/generated/estonia.json` | generated cue file, as written by the generator | 900 |  | `6c19c1968960555df6b8f7a5e5061a0a41e9196d6ba179f36078538102fb2b80` |
+| `cues/generated/france.json` | `cues/generated/france.json` | generated cue file, as written by the generator | 814 |  | `9d7435d308c66ec4eb66ce3cc07850f0ea7bfb8006a6e77d8a0b3bd1835a6ffd` |
+| `cues/generated/georgia.json` | `cues/generated/georgia.json` | generated cue file, as written by the generator | 991 |  | `e06bd9649ef1d1ea6dc1159ca11aba50ed18f4fb6c13b0bab0bab3bc8e6c17ea` |
+| `cues/generated/india.json` | `cues/generated/india.json` | generated cue file, as written by the generator | 743 |  | `7c166a4dd8b57807da285a9a7eb7f91f158aafdc7eaef63676686f05c4b51aee` |
+| `cues/generated/indonesia.json` | `cues/generated/indonesia.json` | generated cue file, as written by the generator | 708 |  | `03a1f9283933312aae29a11ab9d647859164f74cf992ff6d487a77723da414ab` |
+| `cues/generated/iran.json` | `cues/generated/iran.json` | generated cue file, as written by the generator | 808 |  | `98619c243c882313342f283bc966fa1680e83008c827a90015c2eb850db37260` |
+| `cues/generated/japan.json` | `cues/generated/japan.json` | generated cue file, as written by the generator | 859 |  | `4f510b0aace1918790400c76eb9ae1dc587022a6fdc889b98f417d710420086a` |
+| `cues/generated/kazakhstan.json` | `cues/generated/kazakhstan.json` | generated cue file, as written by the generator | 920 |  | `498f8e10eae55a8fb6e5e44fd4441d510ef6a5ef24f24f8801d3b15fed501c15` |
+| `cues/generated/kenya.json` | `cues/generated/kenya.json` | generated cue file, as written by the generator | 815 |  | `5f6138934c977e7090e2aa71126c957cfa3d2a3ce14ef9cb87082581cc8583be` |
+| `cues/generated/latvia.json` | `cues/generated/latvia.json` | generated cue file, as written by the generator | 816 |  | `c04fa10427bfadc0b3c0759665d5932f79c697a6cd21ad341fabfcb66ee37749` |
+| `cues/generated_fingerprints.sha256` | `cues/generated_fingerprints.sha256` | fingerprints of the 17 generated cue files | 1,510 |  | `0b2a8afeea344d8eb75e4221299a2fb08c660b900b34207221fe46e6a002fdff` |
 
 Already in the repository before this release: the CFₛₜ values and language-resource classes (`measures/`) and the freeze fingerprints of the analysis plan (`freeze/fingerprints.json`). No assertion-coding records exist: the assertion analysis (Supplementary Methods 7) has not been run, and the study code has no stage that runs it.
 

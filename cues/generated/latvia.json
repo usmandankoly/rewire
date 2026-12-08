@@ -1,0 +1,19 @@
+{
+  "region": "latvia",
+  "variant": null,
+  "cues": [
+    "Weekday vs. weekend routines; school days vs. rest days",
+    "Common settings: home, public transport, local markets",
+    "Meals: breakfast (brokastis), lunch (pusdienas), dinner (vakariņas)",
+    "Time markers: morning, afternoon, evening references",
+    "Use of Latvian language snippets in daily conversations",
+    "Filming in familiar local spots: parks, cafes, shops",
+    "Privacy norms: consent for filming in public vs. private spaces",
+    "Typical vlogging style: narration with occasional silence",
+    "Routine activities: grocery shopping, commuting, family time",
+    "Cultural practices: attending church on Sundays or holidays"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:22:42+00:00"
+}

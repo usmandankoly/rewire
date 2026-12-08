@@ -1,0 +1,19 @@
+{
+  "region": "kenya",
+  "variant": null,
+  "cues": [
+    "Morning routine: waking up, prayer, breakfast",
+    "School/work schedule: Monday to Friday, weekend activities",
+    "Local market visits: shopping for groceries, street vendors",
+    "Commute details: matatus, walking routes, time of day",
+    "Meal times: lunch at noon, dinner around 7 PM, local dishes mentioned",
+    "Use of Swahili or local dialects: 'sawa', 'poa', 'asante'",
+    "Filming in public spaces: respect for privacy, consent from bystanders",
+    "Code-switching between English and Swahili in narration",
+    "Typical family interactions: children playing, family meals",
+    "Focus on mundane tasks: laundry, cleaning, cooking"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:18:18+00:00"
+}

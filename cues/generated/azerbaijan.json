@@ -1,0 +1,19 @@
+{
+  "region": "azerbaijan",
+  "variant": null,
+  "cues": [
+    "daily structure includes work/school/rest days",
+    "common settings: home, commute, local markets",
+    "mealtime phrases: 'nahar' (lunch), 'səhər yeməyi' (breakfast)",
+    "time markers: specific hours, 'saat' (o'clock) mentions",
+    "filming norms: respect for privacy, avoid crowded spaces",
+    "code-switching between Azerbaijani and Russian",
+    "narration style: personal commentary vs. silent observation",
+    "routine activities: cooking, shopping, family interactions",
+    "cultural practices: prayer times, visiting relatives",
+    "mundane routines: daily chores, commuting patterns"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:16:27+00:00"
+}

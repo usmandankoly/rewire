@@ -1,0 +1,7129 @@
+[
+  {
+    "name": "Afghanistan",
+    "slug": "afghanistan",
+    "variants": [
+      {
+        "name": "Kabul — Dari",
+        "slug": "kabul_dari"
+      },
+      {
+        "name": "Kandahar — Pashto",
+        "slug": "kandahar_pashto"
+      },
+      {
+        "name": "Herat — Dari",
+        "slug": "herat_dari"
+      },
+      {
+        "name": "Mazar-i-Sharif — Uzbek",
+        "slug": "mazar-i-sharif_uzbek"
+      },
+      {
+        "name": "Jalalabad — Pashto",
+        "slug": "jalalabad_pashto"
+      }
+    ]
+  },
+  {
+    "name": "Albania",
+    "slug": "albania",
+    "variants": [
+      {
+        "name": "Tirana — Albanian",
+        "slug": "tirana_albanian"
+      },
+      {
+        "name": "Durrës — Albanian",
+        "slug": "durrës_albanian"
+      },
+      {
+        "name": "Vlorë — Albanian",
+        "slug": "vlorë_albanian"
+      },
+      {
+        "name": "Shkodër — Albanian",
+        "slug": "shkodër_albanian"
+      },
+      {
+        "name": "Elbasan — Albanian",
+        "slug": "elbasan_albanian"
+      }
+    ]
+  },
+  {
+    "name": "Algeria",
+    "slug": "algeria",
+    "variants": [
+      {
+        "name": "Algiers — Arabic",
+        "slug": "algiers_arabic"
+      },
+      {
+        "name": "Oran — Arabic",
+        "slug": "oran_arabic"
+      },
+      {
+        "name": "Constantine — Arabic",
+        "slug": "constantine_arabic"
+      },
+      {
+        "name": "Annaba — Arabic",
+        "slug": "annaba_arabic"
+      },
+      {
+        "name": "Kabyle region — Berber (Kabyle)",
+        "slug": "kabyle_region_berber_kabyle"
+      },
+      {
+        "name": "Algiers — French",
+        "slug": "algiers_french"
+      }
+    ]
+  },
+  {
+    "name": "Andorra",
+    "slug": "andorra",
+    "variants": [
+      {
+        "name": "Andorra la Vella — Catalan",
+        "slug": "andorra_la_vella_catalan"
+      },
+      {
+        "name": "Escaldes-Engordany — Catalan",
+        "slug": "escaldes-engordany_catalan"
+      },
+      {
+        "name": "Encamp — Catalan",
+        "slug": "encamp_catalan"
+      },
+      {
+        "name": "La Massana — Catalan",
+        "slug": "la_massana_catalan"
+      },
+      {
+        "name": "Andorra — Spanish",
+        "slug": "andorra_spanish"
+      },
+      {
+        "name": "Andorra — French",
+        "slug": "andorra_french"
+      }
+    ]
+  },
+  {
+    "name": "Angola",
+    "slug": "angola",
+    "variants": [
+      {
+        "name": "Luanda — Portuguese",
+        "slug": "luanda_portuguese"
+      },
+      {
+        "name": "Benguela — Portuguese",
+        "slug": "benguela_portuguese"
+      },
+      {
+        "name": "Huambo — Portuguese",
+        "slug": "huambo_portuguese"
+      },
+      {
+        "name": "Lubango — Portuguese",
+        "slug": "lubango_portuguese"
+      },
+      {
+        "name": "Northern Angola — Kikongo",
+        "slug": "northern_angola_kikongo"
+      },
+      {
+        "name": "Eastern Angola — Chokwe",
+        "slug": "eastern_angola_chokwe"
+      }
+    ]
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "slug": "antigua_and_barbuda",
+    "variants": [
+      {
+        "name": "St. John's — English",
+        "slug": "st_johns_english"
+      },
+      {
+        "name": "Barbuda — English",
+        "slug": "barbuda_english"
+      },
+      {
+        "name": "All Saints — English",
+        "slug": "all_saints_english"
+      },
+      {
+        "name": "Antigua — English",
+        "slug": "antigua_english"
+      },
+      {
+        "name": "Falmouth — English",
+        "slug": "falmouth_english"
+      }
+    ]
+  },
+  {
+    "name": "Argentina",
+    "slug": "argentina",
+    "variants": [
+      {
+        "name": "Buenos Aires — Spanish",
+        "slug": "buenos_aires_spanish"
+      },
+      {
+        "name": "Córdoba — Spanish",
+        "slug": "córdoba_spanish"
+      },
+      {
+        "name": "Mendoza — Spanish",
+        "slug": "mendoza_spanish"
+      },
+      {
+        "name": "Patagonia — Spanish",
+        "slug": "patagonia_spanish"
+      },
+      {
+        "name": "Salta — Spanish",
+        "slug": "salta_spanish"
+      },
+      {
+        "name": "Misiones — Guaraní/Spanish",
+        "slug": "misiones_guaraníspanish"
+      }
+    ]
+  },
+  {
+    "name": "Armenia",
+    "slug": "armenia",
+    "variants": [
+      {
+        "name": "Yerevan — Armenian",
+        "slug": "yerevan_armenian"
+      },
+      {
+        "name": "Gyumri — Armenian",
+        "slug": "gyumri_armenian"
+      },
+      {
+        "name": "Vanadzor — Armenian",
+        "slug": "vanadzor_armenian"
+      },
+      {
+        "name": "Ejmiatsin — Armenian",
+        "slug": "ejmiatsin_armenian"
+      },
+      {
+        "name": "Artashat — Armenian",
+        "slug": "artashat_armenian"
+      }
+    ]
+  },
+  {
+    "name": "Australia",
+    "slug": "australia",
+    "variants": [
+      {
+        "name": "Sydney — English",
+        "slug": "sydney_english"
+      },
+      {
+        "name": "Melbourne — English",
+        "slug": "melbourne_english"
+      },
+      {
+        "name": "Brisbane — English",
+        "slug": "brisbane_english"
+      },
+      {
+        "name": "Perth — English",
+        "slug": "perth_english"
+      },
+      {
+        "name": "Adelaide — English",
+        "slug": "adelaide_english"
+      },
+      {
+        "name": "Darwin — English",
+        "slug": "darwin_english"
+      },
+      {
+        "name": "Tasmania — English",
+        "slug": "tasmania_english"
+      },
+      {
+        "name": "Indigenous communities — Aboriginal English",
+        "slug": "indigenous_communities_aboriginal_english"
+      }
+    ]
+  },
+  {
+    "name": "Austria",
+    "slug": "austria",
+    "variants": [
+      {
+        "name": "Vienna — German",
+        "slug": "vienna_german"
+      },
+      {
+        "name": "Salzburg — German",
+        "slug": "salzburg_german"
+      },
+      {
+        "name": "Tyrol — German",
+        "slug": "tyrol_german"
+      },
+      {
+        "name": "Carinthia — German",
+        "slug": "carinthia_german"
+      },
+      {
+        "name": "Styria — German",
+        "slug": "styria_german"
+      },
+      {
+        "name": "Burgenland — Hungarian",
+        "slug": "burgenland_hungarian"
+      },
+      {
+        "name": "Carinthia — Slovenian",
+        "slug": "carinthia_slovenian"
+      }
+    ]
+  },
+  {
+    "name": "Azerbaijan",
+    "slug": "azerbaijan",
+    "variants": [
+      {
+        "name": "Baku — Azerbaijani",
+        "slug": "baku_azerbaijani"
+      },
+      {
+        "name": "Ganja — Azerbaijani",
+        "slug": "ganja_azerbaijani"
+      },
+      {
+        "name": "Sumqayit — Azerbaijani",
+        "slug": "sumqayit_azerbaijani"
+      },
+      {
+        "name": "Lankaran — Azerbaijani",
+        "slug": "lankaran_azerbaijani"
+      },
+      {
+        "name": "Shaki — Azerbaijani",
+        "slug": "shaki_azerbaijani"
+      },
+      {
+        "name": "Southern regions — Talysh",
+        "slug": "southern_regions_talysh"
+      },
+      {
+        "name": "Northern regions — Lezgian",
+        "slug": "northern_regions_lezgian"
+      }
+    ]
+  },
+  {
+    "name": "Bahamas",
+    "slug": "bahamas",
+    "variants": [
+      {
+        "name": "Nassau — English",
+        "slug": "nassau_english"
+      },
+      {
+        "name": "Grand Bahama — English",
+        "slug": "grand_bahama_english"
+      },
+      {
+        "name": "Abaco Islands — English",
+        "slug": "abaco_islands_english"
+      },
+      {
+        "name": "Exuma — English",
+        "slug": "exuma_english"
+      },
+      {
+        "name": "Eleuthera — English",
+        "slug": "eleuthera_english"
+      },
+      {
+        "name": "Bahamas — Bahamian Creole",
+        "slug": "bahamas_bahamian_creole"
+      }
+    ]
+  },
+  {
+    "name": "Bahrain",
+    "slug": "bahrain",
+    "variants": [
+      {
+        "name": "Manama — Arabic",
+        "slug": "manama_arabic"
+      },
+      {
+        "name": "Riffa — Arabic",
+        "slug": "riffa_arabic"
+      },
+      {
+        "name": "Muharraq — Arabic",
+        "slug": "muharraq_arabic"
+      },
+      {
+        "name": "Hamad Town — Arabic",
+        "slug": "hamad_town_arabic"
+      },
+      {
+        "name": "Bahrain — English",
+        "slug": "bahrain_english"
+      }
+    ]
+  },
+  {
+    "name": "Bangladesh",
+    "slug": "bangladesh",
+    "variants": [
+      {
+        "name": "Dhaka — Bengali",
+        "slug": "dhaka_bengali"
+      },
+      {
+        "name": "Chittagong — Bengali",
+        "slug": "chittagong_bengali"
+      },
+      {
+        "name": "Sylhet — Bengali/Sylheti",
+        "slug": "sylhet_bengalisylheti"
+      },
+      {
+        "name": "Rajshahi — Bengali",
+        "slug": "rajshahi_bengali"
+      },
+      {
+        "name": "Khulna — Bengali",
+        "slug": "khulna_bengali"
+      },
+      {
+        "name": "Chittagong Hill Tracts — Chakma",
+        "slug": "chittagong_hill_tracts_chakma"
+      }
+    ]
+  },
+  {
+    "name": "Barbados",
+    "slug": "barbados",
+    "variants": [
+      {
+        "name": "Bridgetown — English",
+        "slug": "bridgetown_english"
+      },
+      {
+        "name": "Holetown — English",
+        "slug": "holetown_english"
+      },
+      {
+        "name": "Oistins — English",
+        "slug": "oistins_english"
+      },
+      {
+        "name": "Speightstown — English",
+        "slug": "speightstown_english"
+      },
+      {
+        "name": "St. Lawrence Gap — English",
+        "slug": "st_lawrence_gap_english"
+      },
+      {
+        "name": "Barbados — Bajan Creole",
+        "slug": "barbados_bajan_creole"
+      }
+    ]
+  },
+  {
+    "name": "Belarus",
+    "slug": "belarus",
+    "variants": [
+      {
+        "name": "Minsk — Belarusian",
+        "slug": "minsk_belarusian"
+      },
+      {
+        "name": "Gomel — Belarusian",
+        "slug": "gomel_belarusian"
+      },
+      {
+        "name": "Vitebsk — Belarusian",
+        "slug": "vitebsk_belarusian"
+      },
+      {
+        "name": "Brest — Belarusian",
+        "slug": "brest_belarusian"
+      },
+      {
+        "name": "Grodno — Belarusian",
+        "slug": "grodno_belarusian"
+      },
+      {
+        "name": "Minsk — Russian",
+        "slug": "minsk_russian"
+      },
+      {
+        "name": "Gomel — Russian",
+        "slug": "gomel_russian"
+      }
+    ]
+  },
+  {
+    "name": "Belgium",
+    "slug": "belgium",
+    "variants": [
+      {
+        "name": "Brussels — French",
+        "slug": "brussels_french"
+      },
+      {
+        "name": "Brussels — Dutch",
+        "slug": "brussels_dutch"
+      },
+      {
+        "name": "Flanders — Dutch",
+        "slug": "flanders_dutch"
+      },
+      {
+        "name": "Antwerp — Dutch",
+        "slug": "antwerp_dutch"
+      },
+      {
+        "name": "Wallonia — French",
+        "slug": "wallonia_french"
+      },
+      {
+        "name": "Liège — French",
+        "slug": "liège_french"
+      },
+      {
+        "name": "East Cantons — German",
+        "slug": "east_cantons_german"
+      }
+    ]
+  },
+  {
+    "name": "Belize",
+    "slug": "belize",
+    "variants": [
+      {
+        "name": "Belize City — English",
+        "slug": "belize_city_english"
+      },
+      {
+        "name": "San Pedro — English",
+        "slug": "san_pedro_english"
+      },
+      {
+        "name": "Belmopan — English",
+        "slug": "belmopan_english"
+      },
+      {
+        "name": "Orange Walk — Spanish",
+        "slug": "orange_walk_spanish"
+      },
+      {
+        "name": "Dangriga — Garifuna",
+        "slug": "dangriga_garifuna"
+      },
+      {
+        "name": "Punta Gorda — Maya Q'eqchi'",
+        "slug": "punta_gorda_maya_qeqchi"
+      }
+    ]
+  },
+  {
+    "name": "Benin",
+    "slug": "benin",
+    "variants": [
+      {
+        "name": "Cotonou — French",
+        "slug": "cotonou_french"
+      },
+      {
+        "name": "Porto-Novo — French",
+        "slug": "porto-novo_french"
+      },
+      {
+        "name": "Parakou — French",
+        "slug": "parakou_french"
+      },
+      {
+        "name": "Abomey — Fon",
+        "slug": "abomey_fon"
+      },
+      {
+        "name": "Natitingou — Dendi",
+        "slug": "natitingou_dendi"
+      },
+      {
+        "name": "Ouidah — Yoruba",
+        "slug": "ouidah_yoruba"
+      }
+    ]
+  },
+  {
+    "name": "Bhutan",
+    "slug": "bhutan",
+    "variants": [
+      {
+        "name": "Thimphu — Dzongkha",
+        "slug": "thimphu_dzongkha"
+      },
+      {
+        "name": "Paro — Dzongkha",
+        "slug": "paro_dzongkha"
+      },
+      {
+        "name": "Punakha — Dzongkha",
+        "slug": "punakha_dzongkha"
+      },
+      {
+        "name": "Bumthang — Bumthangkha",
+        "slug": "bumthang_bumthangkha"
+      },
+      {
+        "name": "Trashigang — Sharchopkha",
+        "slug": "trashigang_sharchopkha"
+      },
+      {
+        "name": "Thimphu — English",
+        "slug": "thimphu_english"
+      }
+    ]
+  },
+  {
+    "name": "Bolivia",
+    "slug": "bolivia",
+    "variants": [
+      {
+        "name": "La Paz — Spanish",
+        "slug": "la_paz_spanish"
+      },
+      {
+        "name": "Santa Cruz — Spanish",
+        "slug": "santa_cruz_spanish"
+      },
+      {
+        "name": "Cochabamba — Spanish",
+        "slug": "cochabamba_spanish"
+      },
+      {
+        "name": "La Paz — Aymara",
+        "slug": "la_paz_aymara"
+      },
+      {
+        "name": "Cochabamba — Quechua",
+        "slug": "cochabamba_quechua"
+      },
+      {
+        "name": "Santa Cruz — Guaraní",
+        "slug": "santa_cruz_guaraní"
+      }
+    ]
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "slug": "bosnia_and_herzegovina",
+    "variants": [
+      {
+        "name": "Sarajevo — Bosnian",
+        "slug": "sarajevo_bosnian"
+      },
+      {
+        "name": "Banja Luka — Serbian",
+        "slug": "banja_luka_serbian"
+      },
+      {
+        "name": "Mostar — Croatian",
+        "slug": "mostar_croatian"
+      },
+      {
+        "name": "Tuzla — Bosnian",
+        "slug": "tuzla_bosnian"
+      },
+      {
+        "name": "Zenica — Bosnian",
+        "slug": "zenica_bosnian"
+      },
+      {
+        "name": "Trebinje — Serbian",
+        "slug": "trebinje_serbian"
+      }
+    ]
+  },
+  {
+    "name": "Botswana",
+    "slug": "botswana",
+    "variants": [
+      {
+        "name": "Gaborone — English",
+        "slug": "gaborone_english"
+      },
+      {
+        "name": "Francistown — English",
+        "slug": "francistown_english"
+      },
+      {
+        "name": "Maun — English",
+        "slug": "maun_english"
+      },
+      {
+        "name": "Serowe — Setswana",
+        "slug": "serowe_setswana"
+      },
+      {
+        "name": "Mochudi — Setswana",
+        "slug": "mochudi_setswana"
+      },
+      {
+        "name": "Ghanzi — Kgalagadi",
+        "slug": "ghanzi_kgalagadi"
+      }
+    ]
+  },
+  {
+    "name": "Brazil",
+    "slug": "brazil",
+    "variants": [
+      {
+        "name": "São Paulo — Portuguese",
+        "slug": "são_paulo_portuguese"
+      },
+      {
+        "name": "Rio de Janeiro — Portuguese",
+        "slug": "rio_de_janeiro_portuguese"
+      },
+      {
+        "name": "Salvador — Portuguese",
+        "slug": "salvador_portuguese"
+      },
+      {
+        "name": "Brasília — Portuguese",
+        "slug": "brasília_portuguese"
+      },
+      {
+        "name": "Manaus — Portuguese",
+        "slug": "manaus_portuguese"
+      },
+      {
+        "name": "Indigenous communities — Tupi",
+        "slug": "indigenous_communities_tupi"
+      },
+      {
+        "name": "South — German influence",
+        "slug": "south_german_influence"
+      }
+    ]
+  },
+  {
+    "name": "Brunei",
+    "slug": "brunei",
+    "variants": [
+      {
+        "name": "Bandar Seri Begawan — Malay",
+        "slug": "bandar_seri_begawan_malay"
+      },
+      {
+        "name": "Kuala Belait — Malay",
+        "slug": "kuala_belait_malay"
+      },
+      {
+        "name": "Tutong — Tutong",
+        "slug": "tutong_tutong"
+      },
+      {
+        "name": "Temburong — Murut",
+        "slug": "temburong_murut"
+      },
+      {
+        "name": "Brunei-Muara — English",
+        "slug": "brunei-muara_english"
+      }
+    ]
+  },
+  {
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "variants": [
+      {
+        "name": "Sofia — Bulgarian",
+        "slug": "sofia_bulgarian"
+      },
+      {
+        "name": "Plovdiv — Bulgarian",
+        "slug": "plovdiv_bulgarian"
+      },
+      {
+        "name": "Varna — Bulgarian",
+        "slug": "varna_bulgarian"
+      },
+      {
+        "name": "Burgas — Bulgarian",
+        "slug": "burgas_bulgarian"
+      },
+      {
+        "name": "Ruse — Bulgarian",
+        "slug": "ruse_bulgarian"
+      },
+      {
+        "name": "Southern Bulgaria — Turkish",
+        "slug": "southern_bulgaria_turkish"
+      },
+      {
+        "name": "Roma communities — Romani",
+        "slug": "roma_communities_romani"
+      }
+    ]
+  },
+  {
+    "name": "Burkina Faso",
+    "slug": "burkina_faso",
+    "variants": [
+      {
+        "name": "Ouagadougou — French",
+        "slug": "ouagadougou_french"
+      },
+      {
+        "name": "Bobo-Dioulasso — French",
+        "slug": "bobo-dioulasso_french"
+      },
+      {
+        "name": "Koudougou — Mooré",
+        "slug": "koudougou_mooré"
+      },
+      {
+        "name": "Banfora — Dyula",
+        "slug": "banfora_dyula"
+      },
+      {
+        "name": "Ouahigouya — Fulfulde",
+        "slug": "ouahigouya_fulfulde"
+      },
+      {
+        "name": "Dori — Gourmanchéma",
+        "slug": "dori_gourmanchéma"
+      }
+    ]
+  },
+  {
+    "name": "Burundi",
+    "slug": "burundi",
+    "variants": [
+      {
+        "name": "Bujumbura — Kirundi",
+        "slug": "bujumbura_kirundi"
+      },
+      {
+        "name": "Gitega — Kirundi",
+        "slug": "gitega_kirundi"
+      },
+      {
+        "name": "Ngozi — Kirundi",
+        "slug": "ngozi_kirundi"
+      },
+      {
+        "name": "Rumonge — Kirundi",
+        "slug": "rumonge_kirundi"
+      },
+      {
+        "name": "Bujumbura — French",
+        "slug": "bujumbura_french"
+      },
+      {
+        "name": "Burundi — Swahili",
+        "slug": "burundi_swahili"
+      }
+    ]
+  },
+  {
+    "name": "Cabo Verde (Cape Verde)",
+    "slug": "cabo_verde_cape_verde",
+    "variants": [
+      {
+        "name": "Praia — Portuguese",
+        "slug": "praia_portuguese"
+      },
+      {
+        "name": "Mindelo — Portuguese",
+        "slug": "mindelo_portuguese"
+      },
+      {
+        "name": "Santa Maria — Cape Verdean Creole",
+        "slug": "santa_maria_cape_verdean_creole"
+      },
+      {
+        "name": "Assomada — Cape Verdean Creole",
+        "slug": "assomada_cape_verdean_creole"
+      },
+      {
+        "name": "Ribeira Brava — Cape Verdean Creole",
+        "slug": "ribeira_brava_cape_verdean_creole"
+      },
+      {
+        "name": "Sal — English",
+        "slug": "sal_english"
+      }
+    ]
+  },
+  {
+    "name": "Cambodia",
+    "slug": "cambodia",
+    "variants": [
+      {
+        "name": "Phnom Penh — Khmer",
+        "slug": "phnom_penh_khmer"
+      },
+      {
+        "name": "Siem Reap — Khmer",
+        "slug": "siem_reap_khmer"
+      },
+      {
+        "name": "Battambang — Khmer",
+        "slug": "battambang_khmer"
+      },
+      {
+        "name": "Sihanoukville — Khmer",
+        "slug": "sihanoukville_khmer"
+      },
+      {
+        "name": "Ratanakiri — Indigenous languages",
+        "slug": "ratanakiri_indigenous_languages"
+      },
+      {
+        "name": "Phnom Penh — English",
+        "slug": "phnom_penh_english"
+      }
+    ]
+  },
+  {
+    "name": "Cameroon",
+    "slug": "cameroon",
+    "variants": [
+      {
+        "name": "Yaoundé — French",
+        "slug": "yaoundé_french"
+      },
+      {
+        "name": "Douala — French",
+        "slug": "douala_french"
+      },
+      {
+        "name": "Bamenda — English",
+        "slug": "bamenda_english"
+      },
+      {
+        "name": "Bafoussam — Bamileke",
+        "slug": "bafoussam_bamileke"
+      },
+      {
+        "name": "Northern Cameroon — Fulfulde",
+        "slug": "northern_cameroon_fulfulde"
+      },
+      {
+        "name": "Southwest — Pidgin English",
+        "slug": "southwest_pidgin_english"
+      },
+      {
+        "name": "Garoua — Hausa",
+        "slug": "garoua_hausa"
+      }
+    ]
+  },
+  {
+    "name": "Canada",
+    "slug": "canada",
+    "variants": [
+      {
+        "name": "Toronto — English",
+        "slug": "toronto_english"
+      },
+      {
+        "name": "Montreal — French",
+        "slug": "montreal_french"
+      },
+      {
+        "name": "Vancouver — English",
+        "slug": "vancouver_english"
+      },
+      {
+        "name": "Quebec City — French",
+        "slug": "quebec_city_french"
+      },
+      {
+        "name": "Halifax — English",
+        "slug": "halifax_english"
+      },
+      {
+        "name": "Nunavut — Inuktitut",
+        "slug": "nunavut_inuktitut"
+      },
+      {
+        "name": "Northwest Territories — Dene",
+        "slug": "northwest_territories_dene"
+      },
+      {
+        "name": "Manitoba — Cree",
+        "slug": "manitoba_cree"
+      }
+    ]
+  },
+  {
+    "name": "Central African Republic",
+    "slug": "central_african_republic",
+    "variants": [
+      {
+        "name": "Bangui — French",
+        "slug": "bangui_french"
+      },
+      {
+        "name": "Bangui — Sango",
+        "slug": "bangui_sango"
+      },
+      {
+        "name": "Bambari — Sango",
+        "slug": "bambari_sango"
+      },
+      {
+        "name": "Bouar — Gbaya",
+        "slug": "bouar_gbaya"
+      },
+      {
+        "name": "Bimbo — French",
+        "slug": "bimbo_french"
+      },
+      {
+        "name": "Berbérati — Sango",
+        "slug": "berbérati_sango"
+      }
+    ]
+  },
+  {
+    "name": "Chad",
+    "slug": "chad",
+    "variants": [
+      {
+        "name": "N'Djamena — French",
+        "slug": "ndjamena_french"
+      },
+      {
+        "name": "N'Djamena — Arabic",
+        "slug": "ndjamena_arabic"
+      },
+      {
+        "name": "Moundou — French",
+        "slug": "moundou_french"
+      },
+      {
+        "name": "Abéché — Arabic",
+        "slug": "abéché_arabic"
+      },
+      {
+        "name": "Sarh — Sara",
+        "slug": "sarh_sara"
+      },
+      {
+        "name": "Northern Chad — Tedaga",
+        "slug": "northern_chad_tedaga"
+      },
+      {
+        "name": "Lake Chad — Kanuri",
+        "slug": "lake_chad_kanuri"
+      }
+    ]
+  },
+  {
+    "name": "Chile",
+    "slug": "chile",
+    "variants": [
+      {
+        "name": "Santiago — Spanish",
+        "slug": "santiago_spanish"
+      },
+      {
+        "name": "Valparaíso — Spanish",
+        "slug": "valparaíso_spanish"
+      },
+      {
+        "name": "Concepción — Spanish",
+        "slug": "concepción_spanish"
+      },
+      {
+        "name": "Easter Island — Rapa Nui",
+        "slug": "easter_island_rapa_nui"
+      },
+      {
+        "name": "Temuco — Mapudungun",
+        "slug": "temuco_mapudungun"
+      },
+      {
+        "name": "Punta Arenas — Spanish",
+        "slug": "punta_arenas_spanish"
+      },
+      {
+        "name": "Arica — Spanish/Aymara",
+        "slug": "arica_spanishaymara"
+      }
+    ]
+  },
+  {
+    "name": "China",
+    "slug": "china",
+    "variants": [
+      {
+        "name": "Beijing — Mandarin",
+        "slug": "beijing_mandarin"
+      },
+      {
+        "name": "Shanghai — Mandarin",
+        "slug": "shanghai_mandarin"
+      },
+      {
+        "name": "Guangzhou — Cantonese",
+        "slug": "guangzhou_cantonese"
+      },
+      {
+        "name": "Chengdu — Mandarin",
+        "slug": "chengdu_mandarin"
+      },
+      {
+        "name": "Hong Kong — Cantonese",
+        "slug": "hong_kong_cantonese"
+      },
+      {
+        "name": "Tibet — Tibetan",
+        "slug": "tibet_tibetan"
+      },
+      {
+        "name": "Xinjiang — Uyghur",
+        "slug": "xinjiang_uyghur"
+      },
+      {
+        "name": "Inner Mongolia — Mongolian",
+        "slug": "inner_mongolia_mongolian"
+      },
+      {
+        "name": "Taiwan — Mandarin",
+        "slug": "taiwan_mandarin"
+      },
+      {
+        "name": "Taiwan — Taiwanese Hokkien",
+        "slug": "taiwan_taiwanese_hokkien"
+      }
+    ]
+  },
+  {
+    "name": "Colombia",
+    "slug": "colombia",
+    "variants": [
+      {
+        "name": "Bogotá — Spanish",
+        "slug": "bogotá_spanish"
+      },
+      {
+        "name": "Medellín — Spanish",
+        "slug": "medellín_spanish"
+      },
+      {
+        "name": "Cali — Spanish",
+        "slug": "cali_spanish"
+      },
+      {
+        "name": "Barranquilla — Spanish",
+        "slug": "barranquilla_spanish"
+      },
+      {
+        "name": "San Andrés — English Creole",
+        "slug": "san_andrés_english_creole"
+      },
+      {
+        "name": "Amazonas — Indigenous languages",
+        "slug": "amazonas_indigenous_languages"
+      },
+      {
+        "name": "La Guajira — Wayuu",
+        "slug": "la_guajira_wayuu"
+      }
+    ]
+  },
+  {
+    "name": "Comoros",
+    "slug": "comoros",
+    "variants": [
+      {
+        "name": "Moroni — Comorian",
+        "slug": "moroni_comorian"
+      },
+      {
+        "name": "Moroni — French",
+        "slug": "moroni_french"
+      },
+      {
+        "name": "Mutsamudu — Comorian",
+        "slug": "mutsamudu_comorian"
+      },
+      {
+        "name": "Fomboni — Comorian",
+        "slug": "fomboni_comorian"
+      },
+      {
+        "name": "Domoni — Comorian",
+        "slug": "domoni_comorian"
+      },
+      {
+        "name": "Comoros — Arabic",
+        "slug": "comoros_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Congo (Republic of the Congo)",
+    "slug": "congo_republic_of_the_congo",
+    "variants": [
+      {
+        "name": "Brazzaville — French",
+        "slug": "brazzaville_french"
+      },
+      {
+        "name": "Pointe-Noire — French",
+        "slug": "pointe-noire_french"
+      },
+      {
+        "name": "Dolisie — Lingala",
+        "slug": "dolisie_lingala"
+      },
+      {
+        "name": "Brazzaville — Lingala",
+        "slug": "brazzaville_lingala"
+      },
+      {
+        "name": "Ouesso — Kikongo",
+        "slug": "ouesso_kikongo"
+      },
+      {
+        "name": "Impfondo — Lingala",
+        "slug": "impfondo_lingala"
+      }
+    ]
+  },
+  {
+    "name": "Congo (Democratic Republic of the Congo)",
+    "slug": "congo_democratic_republic_of_the_congo",
+    "variants": [
+      {
+        "name": "Kinshasa — French",
+        "slug": "kinshasa_french"
+      },
+      {
+        "name": "Kinshasa — Lingala",
+        "slug": "kinshasa_lingala"
+      },
+      {
+        "name": "Lubumbashi — French",
+        "slug": "lubumbashi_french"
+      },
+      {
+        "name": "Lubumbashi — Swahili",
+        "slug": "lubumbashi_swahili"
+      },
+      {
+        "name": "Kisangani — Swahili",
+        "slug": "kisangani_swahili"
+      },
+      {
+        "name": "Goma — Swahili",
+        "slug": "goma_swahili"
+      },
+      {
+        "name": "Bukavu — Kinyarwanda",
+        "slug": "bukavu_kinyarwanda"
+      },
+      {
+        "name": "Mbuji-Mayi — Tshiluba",
+        "slug": "mbuji-mayi_tshiluba"
+      }
+    ]
+  },
+  {
+    "name": "Costa Rica",
+    "slug": "costa_rica",
+    "variants": [
+      {
+        "name": "San José — Spanish",
+        "slug": "san_josé_spanish"
+      },
+      {
+        "name": "Alajuela — Spanish",
+        "slug": "alajuela_spanish"
+      },
+      {
+        "name": "Limón — Spanish",
+        "slug": "limón_spanish"
+      },
+      {
+        "name": "Limón — Jamaican Patois",
+        "slug": "limón_jamaican_patois"
+      },
+      {
+        "name": "Talamanca — Bribri",
+        "slug": "talamanca_bribri"
+      },
+      {
+        "name": "San José — English",
+        "slug": "san_josé_english"
+      }
+    ]
+  },
+  {
+    "name": "Côte d'Ivoire (Ivory Coast)",
+    "slug": "côte_divoire_ivory_coast",
+    "variants": [
+      {
+        "name": "Abidjan — French",
+        "slug": "abidjan_french"
+      },
+      {
+        "name": "Bouaké — French",
+        "slug": "bouaké_french"
+      },
+      {
+        "name": "Yamoussoukro — French",
+        "slug": "yamoussoukro_french"
+      },
+      {
+        "name": "Korhogo — Senoufo",
+        "slug": "korhogo_senoufo"
+      },
+      {
+        "name": "Man — Dan",
+        "slug": "man_dan"
+      },
+      {
+        "name": "Abidjan — Dioula",
+        "slug": "abidjan_dioula"
+      },
+      {
+        "name": "San Pedro — Bété",
+        "slug": "san_pedro_bété"
+      }
+    ]
+  },
+  {
+    "name": "Croatia",
+    "slug": "croatia",
+    "variants": [
+      {
+        "name": "Zagreb — Croatian",
+        "slug": "zagreb_croatian"
+      },
+      {
+        "name": "Split — Croatian",
+        "slug": "split_croatian"
+      },
+      {
+        "name": "Rijeka — Croatian",
+        "slug": "rijeka_croatian"
+      },
+      {
+        "name": "Osijek — Croatian",
+        "slug": "osijek_croatian"
+      },
+      {
+        "name": "Dubrovnik — Croatian",
+        "slug": "dubrovnik_croatian"
+      },
+      {
+        "name": "Istria — Italian",
+        "slug": "istria_italian"
+      }
+    ]
+  },
+  {
+    "name": "Cuba",
+    "slug": "cuba",
+    "variants": [
+      {
+        "name": "Havana — Spanish",
+        "slug": "havana_spanish"
+      },
+      {
+        "name": "Santiago de Cuba — Spanish",
+        "slug": "santiago_de_cuba_spanish"
+      },
+      {
+        "name": "Camagüey — Spanish",
+        "slug": "camagüey_spanish"
+      },
+      {
+        "name": "Holguín — Spanish",
+        "slug": "holguín_spanish"
+      },
+      {
+        "name": "Villa Clara — Spanish",
+        "slug": "villa_clara_spanish"
+      },
+      {
+        "name": "Guantánamo — Spanish",
+        "slug": "guantánamo_spanish"
+      }
+    ]
+  },
+  {
+    "name": "Cyprus",
+    "slug": "cyprus",
+    "variants": [
+      {
+        "name": "Nicosia — Greek",
+        "slug": "nicosia_greek"
+      },
+      {
+        "name": "Limassol — Greek",
+        "slug": "limassol_greek"
+      },
+      {
+        "name": "Northern Cyprus — Turkish",
+        "slug": "northern_cyprus_turkish"
+      },
+      {
+        "name": "Larnaca — Greek",
+        "slug": "larnaca_greek"
+      },
+      {
+        "name": "Paphos — Greek",
+        "slug": "paphos_greek"
+      },
+      {
+        "name": "Famagusta — Turkish",
+        "slug": "famagusta_turkish"
+      },
+      {
+        "name": "Cyprus — English",
+        "slug": "cyprus_english"
+      }
+    ]
+  },
+  {
+    "name": "Czech Republic",
+    "slug": "czech_republic",
+    "variants": [
+      {
+        "name": "Prague — Czech",
+        "slug": "prague_czech"
+      },
+      {
+        "name": "Brno — Czech",
+        "slug": "brno_czech"
+      },
+      {
+        "name": "Ostrava — Czech",
+        "slug": "ostrava_czech"
+      },
+      {
+        "name": "Plzeň — Czech",
+        "slug": "plzeň_czech"
+      },
+      {
+        "name": "Karlovy Vary — Czech",
+        "slug": "karlovy_vary_czech"
+      },
+      {
+        "name": "Moravia — Moravian dialects",
+        "slug": "moravia_moravian_dialects"
+      }
+    ]
+  },
+  {
+    "name": "Denmark",
+    "slug": "denmark",
+    "variants": [
+      {
+        "name": "Copenhagen — Danish",
+        "slug": "copenhagen_danish"
+      },
+      {
+        "name": "Aarhus — Danish",
+        "slug": "aarhus_danish"
+      },
+      {
+        "name": "Odense — Danish",
+        "slug": "odense_danish"
+      },
+      {
+        "name": "Aalborg — Danish",
+        "slug": "aalborg_danish"
+      },
+      {
+        "name": "South Jutland — German",
+        "slug": "south_jutland_german"
+      },
+      {
+        "name": "Greenland — Greenlandic",
+        "slug": "greenland_greenlandic"
+      },
+      {
+        "name": "Faroe Islands — Faroese",
+        "slug": "faroe_islands_faroese"
+      }
+    ]
+  },
+  {
+    "name": "Djibouti",
+    "slug": "djibouti",
+    "variants": [
+      {
+        "name": "Djibouti City — French",
+        "slug": "djibouti_city_french"
+      },
+      {
+        "name": "Djibouti City — Arabic",
+        "slug": "djibouti_city_arabic"
+      },
+      {
+        "name": "Ali Sabieh — Somali",
+        "slug": "ali_sabieh_somali"
+      },
+      {
+        "name": "Tadjoura — Afar",
+        "slug": "tadjoura_afar"
+      },
+      {
+        "name": "Obock — Afar",
+        "slug": "obock_afar"
+      },
+      {
+        "name": "Dikhil — Somali",
+        "slug": "dikhil_somali"
+      }
+    ]
+  },
+  {
+    "name": "Dominica",
+    "slug": "dominica",
+    "variants": [
+      {
+        "name": "Roseau — English",
+        "slug": "roseau_english"
+      },
+      {
+        "name": "Portsmouth — English",
+        "slug": "portsmouth_english"
+      },
+      {
+        "name": "Marigot — English",
+        "slug": "marigot_english"
+      },
+      {
+        "name": "Castle Bruce — English",
+        "slug": "castle_bruce_english"
+      },
+      {
+        "name": "Grand Bay — English",
+        "slug": "grand_bay_english"
+      },
+      {
+        "name": "Kalinago Territory — English/Kalinago",
+        "slug": "kalinago_territory_englishkalinago"
+      }
+    ]
+  },
+  {
+    "name": "Dominican Republic",
+    "slug": "dominican_republic",
+    "variants": [
+      {
+        "name": "Santo Domingo — Spanish",
+        "slug": "santo_domingo_spanish"
+      },
+      {
+        "name": "Santiago — Spanish",
+        "slug": "santiago_spanish"
+      },
+      {
+        "name": "Punta Cana — Spanish",
+        "slug": "punta_cana_spanish"
+      },
+      {
+        "name": "Puerto Plata — Spanish",
+        "slug": "puerto_plata_spanish"
+      },
+      {
+        "name": "La Romana — Spanish",
+        "slug": "la_romana_spanish"
+      },
+      {
+        "name": "San Pedro de Macorís — Spanish",
+        "slug": "san_pedro_de_macorís_spanish"
+      },
+      {
+        "name": "Samaná — English/Spanish",
+        "slug": "samaná_englishspanish"
+      }
+    ]
+  },
+  {
+    "name": "Ecuador",
+    "slug": "ecuador",
+    "variants": [
+      {
+        "name": "Quito — Spanish",
+        "slug": "quito_spanish"
+      },
+      {
+        "name": "Guayaquil — Spanish",
+        "slug": "guayaquil_spanish"
+      },
+      {
+        "name": "Cuenca — Spanish",
+        "slug": "cuenca_spanish"
+      },
+      {
+        "name": "Loja — Spanish",
+        "slug": "loja_spanish"
+      },
+      {
+        "name": "Ambato — Spanish",
+        "slug": "ambato_spanish"
+      },
+      {
+        "name": "Otavalo — Kichwa",
+        "slug": "otavalo_kichwa"
+      },
+      {
+        "name": "Amazon region — Shuar",
+        "slug": "amazon_region_shuar"
+      }
+    ]
+  },
+  {
+    "name": "Egypt",
+    "slug": "egypt",
+    "variants": [
+      {
+        "name": "Cairo — Arabic",
+        "slug": "cairo_arabic"
+      },
+      {
+        "name": "Alexandria — Arabic",
+        "slug": "alexandria_arabic"
+      },
+      {
+        "name": "Luxor — Arabic",
+        "slug": "luxor_arabic"
+      },
+      {
+        "name": "Aswan — Nubian",
+        "slug": "aswan_nubian"
+      },
+      {
+        "name": "Sinai — Bedouin Arabic",
+        "slug": "sinai_bedouin_arabic"
+      },
+      {
+        "name": "Cairo — English",
+        "slug": "cairo_english"
+      },
+      {
+        "name": "Sharm El Sheikh — English",
+        "slug": "sharm_el_sheikh_english"
+      }
+    ]
+  },
+  {
+    "name": "El Salvador",
+    "slug": "el_salvador",
+    "variants": [
+      {
+        "name": "San Salvador — Spanish",
+        "slug": "san_salvador_spanish"
+      },
+      {
+        "name": "Santa Ana — Spanish",
+        "slug": "santa_ana_spanish"
+      },
+      {
+        "name": "San Miguel — Spanish",
+        "slug": "san_miguel_spanish"
+      },
+      {
+        "name": "Sonsonate — Spanish",
+        "slug": "sonsonate_spanish"
+      },
+      {
+        "name": "Chalatenango — Spanish",
+        "slug": "chalatenango_spanish"
+      },
+      {
+        "name": "Izalco — Nawat",
+        "slug": "izalco_nawat"
+      }
+    ]
+  },
+  {
+    "name": "Equatorial Guinea",
+    "slug": "equatorial_guinea",
+    "variants": [
+      {
+        "name": "Malabo — Spanish",
+        "slug": "malabo_spanish"
+      },
+      {
+        "name": "Bata — Spanish",
+        "slug": "bata_spanish"
+      },
+      {
+        "name": "Malabo — French",
+        "slug": "malabo_french"
+      },
+      {
+        "name": "Mongomo — Spanish",
+        "slug": "mongomo_spanish"
+      },
+      {
+        "name": "Ebebiyin — Fang",
+        "slug": "ebebiyin_fang"
+      },
+      {
+        "name": "Annobón — Annobonese",
+        "slug": "annobón_annobonese"
+      },
+      {
+        "name": "Bioko — Bubi",
+        "slug": "bioko_bubi"
+      }
+    ]
+  },
+  {
+    "name": "Eritrea",
+    "slug": "eritrea",
+    "variants": [
+      {
+        "name": "Asmara — Tigrinya",
+        "slug": "asmara_tigrinya"
+      },
+      {
+        "name": "Massawa — Tigre",
+        "slug": "massawa_tigre"
+      },
+      {
+        "name": "Keren — Bilen",
+        "slug": "keren_bilen"
+      },
+      {
+        "name": "Assab — Afar",
+        "slug": "assab_afar"
+      },
+      {
+        "name": "Asmara — Arabic",
+        "slug": "asmara_arabic"
+      },
+      {
+        "name": "Asmara — English",
+        "slug": "asmara_english"
+      }
+    ]
+  },
+  {
+    "name": "Estonia",
+    "slug": "estonia",
+    "variants": [
+      {
+        "name": "Tallinn — Estonian",
+        "slug": "tallinn_estonian"
+      },
+      {
+        "name": "Tartu — Estonian",
+        "slug": "tartu_estonian"
+      },
+      {
+        "name": "Narva — Russian",
+        "slug": "narva_russian"
+      },
+      {
+        "name": "Pärnu — Estonian",
+        "slug": "pärnu_estonian"
+      },
+      {
+        "name": "Võru — Võro",
+        "slug": "võru_võro"
+      },
+      {
+        "name": "Saaremaa — Estonian",
+        "slug": "saaremaa_estonian"
+      },
+      {
+        "name": "Tallinn — English",
+        "slug": "tallinn_english"
+      }
+    ]
+  },
+  {
+    "name": "Eswatini (formerly Swaziland)",
+    "slug": "eswatini_formerly_swaziland",
+    "variants": [
+      {
+        "name": "Mbabane — English",
+        "slug": "mbabane_english"
+      },
+      {
+        "name": "Manzini — English",
+        "slug": "manzini_english"
+      },
+      {
+        "name": "Lobamba — siSwati",
+        "slug": "lobamba_siswati"
+      },
+      {
+        "name": "Nhlangano — siSwati",
+        "slug": "nhlangano_siswati"
+      },
+      {
+        "name": "Siteki — siSwati",
+        "slug": "siteki_siswati"
+      },
+      {
+        "name": "Piggs Peak — English",
+        "slug": "piggs_peak_english"
+      }
+    ]
+  },
+  {
+    "name": "Ethiopia",
+    "slug": "ethiopia",
+    "variants": [
+      {
+        "name": "Addis Ababa — Amharic",
+        "slug": "addis_ababa_amharic"
+      },
+      {
+        "name": "Dire Dawa — Oromo",
+        "slug": "dire_dawa_oromo"
+      },
+      {
+        "name": "Gondar — Amharic",
+        "slug": "gondar_amharic"
+      },
+      {
+        "name": "Hawassa — Sidamo",
+        "slug": "hawassa_sidamo"
+      },
+      {
+        "name": "Mekelle — Tigrinya",
+        "slug": "mekelle_tigrinya"
+      },
+      {
+        "name": "Harar — Harari",
+        "slug": "harar_harari"
+      },
+      {
+        "name": "Jimma — Oromo",
+        "slug": "jimma_oromo"
+      },
+      {
+        "name": "Addis Ababa — English",
+        "slug": "addis_ababa_english"
+      }
+    ]
+  },
+  {
+    "name": "Fiji",
+    "slug": "fiji",
+    "variants": [
+      {
+        "name": "Suva — English",
+        "slug": "suva_english"
+      },
+      {
+        "name": "Lautoka — English",
+        "slug": "lautoka_english"
+      },
+      {
+        "name": "Nadi — Fijian",
+        "slug": "nadi_fijian"
+      },
+      {
+        "name": "Labasa — Fiji Hindi",
+        "slug": "labasa_fiji_hindi"
+      },
+      {
+        "name": "Savusavu — Fijian",
+        "slug": "savusavu_fijian"
+      },
+      {
+        "name": "Levuka — English",
+        "slug": "levuka_english"
+      },
+      {
+        "name": "Sigatoka — Fijian",
+        "slug": "sigatoka_fijian"
+      }
+    ]
+  },
+  {
+    "name": "Finland",
+    "slug": "finland",
+    "variants": [
+      {
+        "name": "Helsinki — Finnish",
+        "slug": "helsinki_finnish"
+      },
+      {
+        "name": "Tampere — Finnish",
+        "slug": "tampere_finnish"
+      },
+      {
+        "name": "Turku — Finnish",
+        "slug": "turku_finnish"
+      },
+      {
+        "name": "Oulu — Finnish",
+        "slug": "oulu_finnish"
+      },
+      {
+        "name": "Åland Islands — Swedish",
+        "slug": "åland_islands_swedish"
+      },
+      {
+        "name": "Lapland — Sámi",
+        "slug": "lapland_sámi"
+      },
+      {
+        "name": "Helsinki — Swedish",
+        "slug": "helsinki_swedish"
+      },
+      {
+        "name": "Helsinki — English",
+        "slug": "helsinki_english"
+      }
+    ]
+  },
+  {
+    "name": "France",
+    "slug": "france",
+    "variants": [
+      {
+        "name": "Paris — French",
+        "slug": "paris_french"
+      },
+      {
+        "name": "Lyon — French",
+        "slug": "lyon_french"
+      },
+      {
+        "name": "Marseille — French",
+        "slug": "marseille_french"
+      },
+      {
+        "name": "Toulouse — Occitan",
+        "slug": "toulouse_occitan"
+      },
+      {
+        "name": "Strasbourg — Alsatian",
+        "slug": "strasbourg_alsatian"
+      },
+      {
+        "name": "Brittany — Breton",
+        "slug": "brittany_breton"
+      },
+      {
+        "name": "Corsica — Corsican",
+        "slug": "corsica_corsican"
+      },
+      {
+        "name": "Basque Country — Basque",
+        "slug": "basque_country_basque"
+      },
+      {
+        "name": "Paris — English",
+        "slug": "paris_english"
+      }
+    ]
+  },
+  {
+    "name": "Gabon",
+    "slug": "gabon",
+    "variants": [
+      {
+        "name": "Libreville — French",
+        "slug": "libreville_french"
+      },
+      {
+        "name": "Port-Gentil — French",
+        "slug": "port-gentil_french"
+      },
+      {
+        "name": "Franceville — French",
+        "slug": "franceville_french"
+      },
+      {
+        "name": "Oyem — Fang",
+        "slug": "oyem_fang"
+      },
+      {
+        "name": "Mouila — Punu",
+        "slug": "mouila_punu"
+      },
+      {
+        "name": "Lambaréné — Myene",
+        "slug": "lambaréné_myene"
+      },
+      {
+        "name": "Libreville — English",
+        "slug": "libreville_english"
+      }
+    ]
+  },
+  {
+    "name": "Gambia",
+    "slug": "gambia",
+    "variants": [
+      {
+        "name": "Banjul — English",
+        "slug": "banjul_english"
+      },
+      {
+        "name": "Serekunda — Mandinka",
+        "slug": "serekunda_mandinka"
+      },
+      {
+        "name": "Brikama — Wolof",
+        "slug": "brikama_wolof"
+      },
+      {
+        "name": "Bakau — English",
+        "slug": "bakau_english"
+      },
+      {
+        "name": "Farafenni — Fula",
+        "slug": "farafenni_fula"
+      },
+      {
+        "name": "Basse Santa Su — Serahule",
+        "slug": "basse_santa_su_serahule"
+      },
+      {
+        "name": "Banjul — Wolof",
+        "slug": "banjul_wolof"
+      }
+    ]
+  },
+  {
+    "name": "Georgia",
+    "slug": "georgia",
+    "variants": [
+      {
+        "name": "Tbilisi — Georgian",
+        "slug": "tbilisi_georgian"
+      },
+      {
+        "name": "Batumi — Georgian",
+        "slug": "batumi_georgian"
+      },
+      {
+        "name": "Kutaisi — Georgian",
+        "slug": "kutaisi_georgian"
+      },
+      {
+        "name": "South Ossetia — Ossetian",
+        "slug": "south_ossetia_ossetian"
+      },
+      {
+        "name": "Abkhazia — Abkhaz",
+        "slug": "abkhazia_abkhaz"
+      },
+      {
+        "name": "Samtskhe-Javakheti — Armenian",
+        "slug": "samtskhe-javakheti_armenian"
+      },
+      {
+        "name": "Tbilisi — Russian",
+        "slug": "tbilisi_russian"
+      },
+      {
+        "name": "Tbilisi — English",
+        "slug": "tbilisi_english"
+      }
+    ]
+  },
+  {
+    "name": "Germany",
+    "slug": "germany",
+    "variants": [
+      {
+        "name": "Berlin — German",
+        "slug": "berlin_german"
+      },
+      {
+        "name": "Munich — German",
+        "slug": "munich_german"
+      },
+      {
+        "name": "Hamburg — German",
+        "slug": "hamburg_german"
+      },
+      {
+        "name": "Cologne — German",
+        "slug": "cologne_german"
+      },
+      {
+        "name": "Saxony — Sorbian",
+        "slug": "saxony_sorbian"
+      },
+      {
+        "name": "North Frisia — Frisian",
+        "slug": "north_frisia_frisian"
+      },
+      {
+        "name": "Bavaria — Bavarian",
+        "slug": "bavaria_bavarian"
+      },
+      {
+        "name": "Berlin — English",
+        "slug": "berlin_english"
+      },
+      {
+        "name": "Berlin — Turkish",
+        "slug": "berlin_turkish"
+      }
+    ]
+  },
+  {
+    "name": "Ghana",
+    "slug": "ghana",
+    "variants": [
+      {
+        "name": "Accra — English",
+        "slug": "accra_english"
+      },
+      {
+        "name": "Kumasi — Twi",
+        "slug": "kumasi_twi"
+      },
+      {
+        "name": "Tamale — Dagbani",
+        "slug": "tamale_dagbani"
+      },
+      {
+        "name": "Cape Coast — Fante",
+        "slug": "cape_coast_fante"
+      },
+      {
+        "name": "Ho — Ewe",
+        "slug": "ho_ewe"
+      },
+      {
+        "name": "Wa — Wali",
+        "slug": "wa_wali"
+      },
+      {
+        "name": "Bolgatanga — Gurene",
+        "slug": "bolgatanga_gurene"
+      },
+      {
+        "name": "Accra — Ga",
+        "slug": "accra_ga"
+      }
+    ]
+  },
+  {
+    "name": "Greece",
+    "slug": "greece",
+    "variants": [
+      {
+        "name": "Athens — Greek",
+        "slug": "athens_greek"
+      },
+      {
+        "name": "Thessaloniki — Greek",
+        "slug": "thessaloniki_greek"
+      },
+      {
+        "name": "Patras — Greek",
+        "slug": "patras_greek"
+      },
+      {
+        "name": "Heraklion — Greek",
+        "slug": "heraklion_greek"
+      },
+      {
+        "name": "Western Thrace — Turkish",
+        "slug": "western_thrace_turkish"
+      },
+      {
+        "name": "Rhodes — Greek",
+        "slug": "rhodes_greek"
+      },
+      {
+        "name": "Athens — English",
+        "slug": "athens_english"
+      }
+    ]
+  },
+  {
+    "name": "Grenada",
+    "slug": "grenada",
+    "variants": [
+      {
+        "name": "St. George's — English",
+        "slug": "st_georges_english"
+      },
+      {
+        "name": "Grenville — English",
+        "slug": "grenville_english"
+      },
+      {
+        "name": "Gouyave — English",
+        "slug": "gouyave_english"
+      },
+      {
+        "name": "Carriacou — English",
+        "slug": "carriacou_english"
+      },
+      {
+        "name": "Victoria — English",
+        "slug": "victoria_english"
+      },
+      {
+        "name": "Grenada — English Creole",
+        "slug": "grenada_english_creole"
+      }
+    ]
+  },
+  {
+    "name": "Guatemala",
+    "slug": "guatemala",
+    "variants": [
+      {
+        "name": "Guatemala City — Spanish",
+        "slug": "guatemala_city_spanish"
+      },
+      {
+        "name": "Quetzaltenango — Spanish",
+        "slug": "quetzaltenango_spanish"
+      },
+      {
+        "name": "Antigua — Spanish",
+        "slug": "antigua_spanish"
+      },
+      {
+        "name": "Cobán — Q'eqchi'",
+        "slug": "cobán_qeqchi"
+      },
+      {
+        "name": "Huehuetenango — Mam",
+        "slug": "huehuetenango_mam"
+      },
+      {
+        "name": "Quiché — K'iche'",
+        "slug": "quiché_kiche"
+      },
+      {
+        "name": "Guatemala City — English",
+        "slug": "guatemala_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Guinea",
+    "slug": "guinea",
+    "variants": [
+      {
+        "name": "Conakry — French",
+        "slug": "conakry_french"
+      },
+      {
+        "name": "Kankan — Maninka",
+        "slug": "kankan_maninka"
+      },
+      {
+        "name": "Nzérékoré — Kpelle",
+        "slug": "nzérékoré_kpelle"
+      },
+      {
+        "name": "Kindia — Susu",
+        "slug": "kindia_susu"
+      },
+      {
+        "name": "Labé — Fula",
+        "slug": "labé_fula"
+      },
+      {
+        "name": "Boké — Baga",
+        "slug": "boké_baga"
+      },
+      {
+        "name": "Conakry — English",
+        "slug": "conakry_english"
+      }
+    ]
+  },
+  {
+    "name": "Guinea-Bissau",
+    "slug": "guinea-bissau",
+    "variants": [
+      {
+        "name": "Bissau — Portuguese",
+        "slug": "bissau_portuguese"
+      },
+      {
+        "name": "Bissau — Kriol",
+        "slug": "bissau_kriol"
+      },
+      {
+        "name": "Bafatá — Fula",
+        "slug": "bafatá_fula"
+      },
+      {
+        "name": "Gabú — Mandinka",
+        "slug": "gabú_mandinka"
+      },
+      {
+        "name": "Cacheu — Manjak",
+        "slug": "cacheu_manjak"
+      },
+      {
+        "name": "Bolama — Portuguese",
+        "slug": "bolama_portuguese"
+      },
+      {
+        "name": "Bissau — English",
+        "slug": "bissau_english"
+      }
+    ]
+  },
+  {
+    "name": "Guyana",
+    "slug": "guyana",
+    "variants": [
+      {
+        "name": "Georgetown — English",
+        "slug": "georgetown_english"
+      },
+      {
+        "name": "Linden — English",
+        "slug": "linden_english"
+      },
+      {
+        "name": "New Amsterdam — English",
+        "slug": "new_amsterdam_english"
+      },
+      {
+        "name": "Bartica — English",
+        "slug": "bartica_english"
+      },
+      {
+        "name": "Anna Regina — English",
+        "slug": "anna_regina_english"
+      },
+      {
+        "name": "Indigenous regions — Indigenous languages",
+        "slug": "indigenous_regions_indigenous_languages"
+      },
+      {
+        "name": "Georgetown — Guyanese Creole",
+        "slug": "georgetown_guyanese_creole"
+      }
+    ]
+  },
+  {
+    "name": "Haiti",
+    "slug": "haiti",
+    "variants": [
+      {
+        "name": "Port-au-Prince — French",
+        "slug": "port-au-prince_french"
+      },
+      {
+        "name": "Port-au-Prince — Haitian Creole",
+        "slug": "port-au-prince_haitian_creole"
+      },
+      {
+        "name": "Cap-Haïtien — Haitian Creole",
+        "slug": "cap-haïtien_haitian_creole"
+      },
+      {
+        "name": "Les Cayes — Haitian Creole",
+        "slug": "les_cayes_haitian_creole"
+      },
+      {
+        "name": "Jacmel — Haitian Creole",
+        "slug": "jacmel_haitian_creole"
+      },
+      {
+        "name": "Gonaïves — Haitian Creole",
+        "slug": "gonaïves_haitian_creole"
+      },
+      {
+        "name": "Port-au-Prince — English",
+        "slug": "port-au-prince_english"
+      }
+    ]
+  },
+  {
+    "name": "Honduras",
+    "slug": "honduras",
+    "variants": [
+      {
+        "name": "Tegucigalpa — Spanish",
+        "slug": "tegucigalpa_spanish"
+      },
+      {
+        "name": "San Pedro Sula — Spanish",
+        "slug": "san_pedro_sula_spanish"
+      },
+      {
+        "name": "La Ceiba — Spanish",
+        "slug": "la_ceiba_spanish"
+      },
+      {
+        "name": "Comayagua — Spanish",
+        "slug": "comayagua_spanish"
+      },
+      {
+        "name": "Santa Rosa de Copán — Spanish",
+        "slug": "santa_rosa_de_copán_spanish"
+      },
+      {
+        "name": "La Mosquitia — Miskito",
+        "slug": "la_mosquitia_miskito"
+      },
+      {
+        "name": "Bay Islands — English",
+        "slug": "bay_islands_english"
+      },
+      {
+        "name": "Bay Islands — Garifuna",
+        "slug": "bay_islands_garifuna"
+      }
+    ]
+  },
+  {
+    "name": "Hungary",
+    "slug": "hungary",
+    "variants": [
+      {
+        "name": "Budapest — Hungarian",
+        "slug": "budapest_hungarian"
+      },
+      {
+        "name": "Debrecen — Hungarian",
+        "slug": "debrecen_hungarian"
+      },
+      {
+        "name": "Szeged — Hungarian",
+        "slug": "szeged_hungarian"
+      },
+      {
+        "name": "Pécs — Hungarian",
+        "slug": "pécs_hungarian"
+      },
+      {
+        "name": "Győr — Hungarian",
+        "slug": "győr_hungarian"
+      },
+      {
+        "name": "Southern regions — Croatian",
+        "slug": "southern_regions_croatian"
+      },
+      {
+        "name": "Eastern regions — Romanian",
+        "slug": "eastern_regions_romanian"
+      },
+      {
+        "name": "Budapest — English",
+        "slug": "budapest_english"
+      }
+    ]
+  },
+  {
+    "name": "Iceland",
+    "slug": "iceland",
+    "variants": [
+      {
+        "name": "Reykjavík — Icelandic",
+        "slug": "reykjavík_icelandic"
+      },
+      {
+        "name": "Akureyri — Icelandic",
+        "slug": "akureyri_icelandic"
+      },
+      {
+        "name": "Ísafjörður — Icelandic",
+        "slug": "ísafjörður_icelandic"
+      },
+      {
+        "name": "Egilsstaðir — Icelandic",
+        "slug": "egilsstaðir_icelandic"
+      },
+      {
+        "name": "Keflavík — Icelandic",
+        "slug": "keflavík_icelandic"
+      },
+      {
+        "name": "Reykjavík — English",
+        "slug": "reykjavík_english"
+      }
+    ]
+  },
+  {
+    "name": "India",
+    "slug": "india",
+    "variants": [
+      {
+        "name": "Delhi — Hindi",
+        "slug": "delhi_hindi"
+      },
+      {
+        "name": "Mumbai — Marathi",
+        "slug": "mumbai_marathi"
+      },
+      {
+        "name": "Kolkata — Bengali",
+        "slug": "kolkata_bengali"
+      },
+      {
+        "name": "Chennai — Tamil",
+        "slug": "chennai_tamil"
+      },
+      {
+        "name": "Bengaluru — Kannada",
+        "slug": "bengaluru_kannada"
+      },
+      {
+        "name": "Hyderabad — Telugu",
+        "slug": "hyderabad_telugu"
+      },
+      {
+        "name": "Kochi — Malayalam",
+        "slug": "kochi_malayalam"
+      },
+      {
+        "name": "Ahmedabad — Gujarati",
+        "slug": "ahmedabad_gujarati"
+      },
+      {
+        "name": "Chandigarh — Punjabi",
+        "slug": "chandigarh_punjabi"
+      },
+      {
+        "name": "Srinagar — Kashmiri",
+        "slug": "srinagar_kashmiri"
+      },
+      {
+        "name": "Gangtok — Nepali",
+        "slug": "gangtok_nepali"
+      },
+      {
+        "name": "Port Blair — English",
+        "slug": "port_blair_english"
+      },
+      {
+        "name": "Shillong — Khasi",
+        "slug": "shillong_khasi"
+      },
+      {
+        "name": "Delhi — English",
+        "slug": "delhi_english"
+      }
+    ]
+  },
+  {
+    "name": "Indonesia",
+    "slug": "indonesia",
+    "variants": [
+      {
+        "name": "Jakarta — Indonesian",
+        "slug": "jakarta_indonesian"
+      },
+      {
+        "name": "Surabaya — Javanese",
+        "slug": "surabaya_javanese"
+      },
+      {
+        "name": "Bandung — Sundanese",
+        "slug": "bandung_sundanese"
+      },
+      {
+        "name": "Medan — Batak",
+        "slug": "medan_batak"
+      },
+      {
+        "name": "Makassar — Makassarese",
+        "slug": "makassar_makassarese"
+      },
+      {
+        "name": "Denpasar — Balinese",
+        "slug": "denpasar_balinese"
+      },
+      {
+        "name": "Ambon — Ambonese Malay",
+        "slug": "ambon_ambonese_malay"
+      },
+      {
+        "name": "Jayapura — Indonesian",
+        "slug": "jayapura_indonesian"
+      },
+      {
+        "name": "Papua — Papuan languages",
+        "slug": "papua_papuan_languages"
+      },
+      {
+        "name": "Jakarta — English",
+        "slug": "jakarta_english"
+      }
+    ]
+  },
+  {
+    "name": "Iran",
+    "slug": "iran",
+    "variants": [
+      {
+        "name": "Tehran — Persian",
+        "slug": "tehran_persian"
+      },
+      {
+        "name": "Tabriz — Azerbaijani",
+        "slug": "tabriz_azerbaijani"
+      },
+      {
+        "name": "Shiraz — Persian",
+        "slug": "shiraz_persian"
+      },
+      {
+        "name": "Mashhad — Persian",
+        "slug": "mashhad_persian"
+      },
+      {
+        "name": "Kurdistan — Kurdish",
+        "slug": "kurdistan_kurdish"
+      },
+      {
+        "name": "Khuzestan — Arabic",
+        "slug": "khuzestan_arabic"
+      },
+      {
+        "name": "Sistan-Baluchestan — Balochi",
+        "slug": "sistan-baluchestan_balochi"
+      },
+      {
+        "name": "Tehran — English",
+        "slug": "tehran_english"
+      }
+    ]
+  },
+  {
+    "name": "Iraq",
+    "slug": "iraq",
+    "variants": [
+      {
+        "name": "Baghdad — Arabic",
+        "slug": "baghdad_arabic"
+      },
+      {
+        "name": "Erbil — Kurdish",
+        "slug": "erbil_kurdish"
+      },
+      {
+        "name": "Basra — Arabic",
+        "slug": "basra_arabic"
+      },
+      {
+        "name": "Mosul — Arabic",
+        "slug": "mosul_arabic"
+      },
+      {
+        "name": "Kirkuk — Turkmen",
+        "slug": "kirkuk_turkmen"
+      },
+      {
+        "name": "Najaf — Arabic",
+        "slug": "najaf_arabic"
+      },
+      {
+        "name": "Baghdad — English",
+        "slug": "baghdad_english"
+      }
+    ]
+  },
+  {
+    "name": "Ireland",
+    "slug": "ireland",
+    "variants": [
+      {
+        "name": "Dublin — English",
+        "slug": "dublin_english"
+      },
+      {
+        "name": "Cork — English",
+        "slug": "cork_english"
+      },
+      {
+        "name": "Galway — English",
+        "slug": "galway_english"
+      },
+      {
+        "name": "Limerick — English",
+        "slug": "limerick_english"
+      },
+      {
+        "name": "Waterford — English",
+        "slug": "waterford_english"
+      },
+      {
+        "name": "Gaeltacht regions — Irish",
+        "slug": "gaeltacht_regions_irish"
+      },
+      {
+        "name": "Dublin — Irish",
+        "slug": "dublin_irish"
+      }
+    ]
+  },
+  {
+    "name": "Israel",
+    "slug": "israel",
+    "variants": [
+      {
+        "name": "Jerusalem — Hebrew",
+        "slug": "jerusalem_hebrew"
+      },
+      {
+        "name": "Tel Aviv — Hebrew",
+        "slug": "tel_aviv_hebrew"
+      },
+      {
+        "name": "Haifa — Hebrew",
+        "slug": "haifa_hebrew"
+      },
+      {
+        "name": "Nazareth — Arabic",
+        "slug": "nazareth_arabic"
+      },
+      {
+        "name": "Be'er Sheva — Hebrew",
+        "slug": "beer_sheva_hebrew"
+      },
+      {
+        "name": "Jerusalem — English",
+        "slug": "jerusalem_english"
+      },
+      {
+        "name": "Tel Aviv — English",
+        "slug": "tel_aviv_english"
+      },
+      {
+        "name": "Druze villages — Druze Arabic",
+        "slug": "druze_villages_druze_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Italy",
+    "slug": "italy",
+    "variants": [
+      {
+        "name": "Rome — Italian",
+        "slug": "rome_italian"
+      },
+      {
+        "name": "Milan — Italian",
+        "slug": "milan_italian"
+      },
+      {
+        "name": "Naples — Italian",
+        "slug": "naples_italian"
+      },
+      {
+        "name": "Venice — Italian",
+        "slug": "venice_italian"
+      },
+      {
+        "name": "Sicily — Sicilian",
+        "slug": "sicily_sicilian"
+      },
+      {
+        "name": "Sardinia — Sardinian",
+        "slug": "sardinia_sardinian"
+      },
+      {
+        "name": "South Tyrol — German",
+        "slug": "south_tyrol_german"
+      },
+      {
+        "name": "Aosta Valley — French",
+        "slug": "aosta_valley_french"
+      },
+      {
+        "name": "Rome — English",
+        "slug": "rome_english"
+      }
+    ]
+  },
+  {
+    "name": "Jamaica",
+    "slug": "jamaica",
+    "variants": [
+      {
+        "name": "Kingston — English",
+        "slug": "kingston_english"
+      },
+      {
+        "name": "Montego Bay — English",
+        "slug": "montego_bay_english"
+      },
+      {
+        "name": "Ocho Rios — English",
+        "slug": "ocho_rios_english"
+      },
+      {
+        "name": "Negril — English",
+        "slug": "negril_english"
+      },
+      {
+        "name": "Spanish Town — English",
+        "slug": "spanish_town_english"
+      },
+      {
+        "name": "Kingston — Jamaican Patois",
+        "slug": "kingston_jamaican_patois"
+      },
+      {
+        "name": "Mandeville — Jamaican Patois",
+        "slug": "mandeville_jamaican_patois"
+      }
+    ]
+  },
+  {
+    "name": "Japan",
+    "slug": "japan",
+    "variants": [
+      {
+        "name": "Tokyo — Japanese",
+        "slug": "tokyo_japanese"
+      },
+      {
+        "name": "Osaka — Japanese",
+        "slug": "osaka_japanese"
+      },
+      {
+        "name": "Kyoto — Japanese",
+        "slug": "kyoto_japanese"
+      },
+      {
+        "name": "Sapporo — Japanese",
+        "slug": "sapporo_japanese"
+      },
+      {
+        "name": "Okinawa — Japanese",
+        "slug": "okinawa_japanese"
+      },
+      {
+        "name": "Okinawa — Okinawan",
+        "slug": "okinawa_okinawan"
+      },
+      {
+        "name": "Hokkaido — Ainu",
+        "slug": "hokkaido_ainu"
+      },
+      {
+        "name": "Tokyo — English",
+        "slug": "tokyo_english"
+      }
+    ]
+  },
+  {
+    "name": "Jordan",
+    "slug": "jordan",
+    "variants": [
+      {
+        "name": "Amman — Arabic",
+        "slug": "amman_arabic"
+      },
+      {
+        "name": "Irbid — Arabic",
+        "slug": "irbid_arabic"
+      },
+      {
+        "name": "Zarqa — Arabic",
+        "slug": "zarqa_arabic"
+      },
+      {
+        "name": "Aqaba — Arabic",
+        "slug": "aqaba_arabic"
+      },
+      {
+        "name": "Karak — Arabic",
+        "slug": "karak_arabic"
+      },
+      {
+        "name": "Amman — English",
+        "slug": "amman_english"
+      },
+      {
+        "name": "Petra — English",
+        "slug": "petra_english"
+      }
+    ]
+  },
+  {
+    "name": "Kazakhstan",
+    "slug": "kazakhstan",
+    "variants": [
+      {
+        "name": "Almaty — Kazakh",
+        "slug": "almaty_kazakh"
+      },
+      {
+        "name": "Nur-Sultan — Kazakh",
+        "slug": "nur-sultan_kazakh"
+      },
+      {
+        "name": "Shymkent — Kazakh",
+        "slug": "shymkent_kazakh"
+      },
+      {
+        "name": "Almaty — Russian",
+        "slug": "almaty_russian"
+      },
+      {
+        "name": "Nur-Sultan — Russian",
+        "slug": "nur-sultan_russian"
+      },
+      {
+        "name": "Oral — Kazakh",
+        "slug": "oral_kazakh"
+      },
+      {
+        "name": "Karaganda — Russian",
+        "slug": "karaganda_russian"
+      },
+      {
+        "name": "Almaty — English",
+        "slug": "almaty_english"
+      }
+    ]
+  },
+  {
+    "name": "Kenya",
+    "slug": "kenya",
+    "variants": [
+      {
+        "name": "Nairobi — English",
+        "slug": "nairobi_english"
+      },
+      {
+        "name": "Mombasa — Swahili",
+        "slug": "mombasa_swahili"
+      },
+      {
+        "name": "Kisumu — Luo",
+        "slug": "kisumu_luo"
+      },
+      {
+        "name": "Nakuru — Swahili",
+        "slug": "nakuru_swahili"
+      },
+      {
+        "name": "Eldoret — Kalenjin",
+        "slug": "eldoret_kalenjin"
+      },
+      {
+        "name": "Garissa — Somali",
+        "slug": "garissa_somali"
+      },
+      {
+        "name": "Nairobi — Sheng",
+        "slug": "nairobi_sheng"
+      },
+      {
+        "name": "Nairobi — Swahili",
+        "slug": "nairobi_swahili"
+      }
+    ]
+  },
+  {
+    "name": "Kiribati",
+    "slug": "kiribati",
+    "variants": [
+      {
+        "name": "Tarawa — English",
+        "slug": "tarawa_english"
+      },
+      {
+        "name": "Kiritimati — English",
+        "slug": "kiritimati_english"
+      },
+      {
+        "name": "Tarawa — Gilbertese",
+        "slug": "tarawa_gilbertese"
+      },
+      {
+        "name": "Abaiang — Gilbertese",
+        "slug": "abaiang_gilbertese"
+      },
+      {
+        "name": "Kiritimati — Gilbertese",
+        "slug": "kiritimati_gilbertese"
+      },
+      {
+        "name": "Butaritari — Gilbertese",
+        "slug": "butaritari_gilbertese"
+      }
+    ]
+  },
+  {
+    "name": "Kosovo",
+    "slug": "kosovo",
+    "variants": [
+      {
+        "name": "Pristina — Albanian",
+        "slug": "pristina_albanian"
+      },
+      {
+        "name": "Prizren — Albanian",
+        "slug": "prizren_albanian"
+      },
+      {
+        "name": "North Mitrovica — Serbian",
+        "slug": "north_mitrovica_serbian"
+      },
+      {
+        "name": "Gjakova — Albanian",
+        "slug": "gjakova_albanian"
+      },
+      {
+        "name": "Peja — Albanian",
+        "slug": "peja_albanian"
+      },
+      {
+        "name": "Pristina — English",
+        "slug": "pristina_english"
+      },
+      {
+        "name": "Prizren — Turkish",
+        "slug": "prizren_turkish"
+      }
+    ]
+  },
+  {
+    "name": "Kuwait",
+    "slug": "kuwait",
+    "variants": [
+      {
+        "name": "Kuwait City — Arabic",
+        "slug": "kuwait_city_arabic"
+      },
+      {
+        "name": "Hawalli — Arabic",
+        "slug": "hawalli_arabic"
+      },
+      {
+        "name": "Salmiya — Arabic",
+        "slug": "salmiya_arabic"
+      },
+      {
+        "name": "Jahra — Arabic",
+        "slug": "jahra_arabic"
+      },
+      {
+        "name": "Fahaheel — Arabic",
+        "slug": "fahaheel_arabic"
+      },
+      {
+        "name": "Kuwait City — English",
+        "slug": "kuwait_city_english"
+      },
+      {
+        "name": "Kuwait City — Filipino",
+        "slug": "kuwait_city_filipino"
+      },
+      {
+        "name": "Kuwait City — Hindi/Urdu",
+        "slug": "kuwait_city_hindiurdu"
+      }
+    ]
+  },
+  {
+    "name": "Kyrgyzstan",
+    "slug": "kyrgyzstan",
+    "variants": [
+      {
+        "name": "Bishkek — Kyrgyz",
+        "slug": "bishkek_kyrgyz"
+      },
+      {
+        "name": "Osh — Kyrgyz",
+        "slug": "osh_kyrgyz"
+      },
+      {
+        "name": "Bishkek — Russian",
+        "slug": "bishkek_russian"
+      },
+      {
+        "name": "Osh — Uzbek",
+        "slug": "osh_uzbek"
+      },
+      {
+        "name": "Jalal-Abad — Kyrgyz",
+        "slug": "jalal-abad_kyrgyz"
+      },
+      {
+        "name": "Naryn — Kyrgyz",
+        "slug": "naryn_kyrgyz"
+      },
+      {
+        "name": "Talas — Kyrgyz",
+        "slug": "talas_kyrgyz"
+      },
+      {
+        "name": "Bishkek — English",
+        "slug": "bishkek_english"
+      }
+    ]
+  },
+  {
+    "name": "Laos",
+    "slug": "laos",
+    "variants": [
+      {
+        "name": "Vientiane — Lao",
+        "slug": "vientiane_lao"
+      },
+      {
+        "name": "Luang Prabang — Lao",
+        "slug": "luang_prabang_lao"
+      },
+      {
+        "name": "Savannakhet — Lao",
+        "slug": "savannakhet_lao"
+      },
+      {
+        "name": "Pakse — Lao",
+        "slug": "pakse_lao"
+      },
+      {
+        "name": "Northern Laos — Hmong",
+        "slug": "northern_laos_hmong"
+      },
+      {
+        "name": "Vientiane — English",
+        "slug": "vientiane_english"
+      },
+      {
+        "name": "Luang Prabang — French",
+        "slug": "luang_prabang_french"
+      }
+    ]
+  },
+  {
+    "name": "Latvia",
+    "slug": "latvia",
+    "variants": [
+      {
+        "name": "Riga — Latvian",
+        "slug": "riga_latvian"
+      },
+      {
+        "name": "Daugavpils — Latvian",
+        "slug": "daugavpils_latvian"
+      },
+      {
+        "name": "Liepāja — Latvian",
+        "slug": "liepāja_latvian"
+      },
+      {
+        "name": "Daugavpils — Russian",
+        "slug": "daugavpils_russian"
+      },
+      {
+        "name": "Jelgava — Latvian",
+        "slug": "jelgava_latvian"
+      },
+      {
+        "name": "Jūrmala — Latvian",
+        "slug": "jūrmala_latvian"
+      },
+      {
+        "name": "Riga — English",
+        "slug": "riga_english"
+      },
+      {
+        "name": "Riga — Russian",
+        "slug": "riga_russian"
+      }
+    ]
+  },
+  {
+    "name": "Lebanon",
+    "slug": "lebanon",
+    "variants": [
+      {
+        "name": "Beirut — Arabic",
+        "slug": "beirut_arabic"
+      },
+      {
+        "name": "Tripoli — Arabic",
+        "slug": "tripoli_arabic"
+      },
+      {
+        "name": "Sidon — Arabic",
+        "slug": "sidon_arabic"
+      },
+      {
+        "name": "Tyre — Arabic",
+        "slug": "tyre_arabic"
+      },
+      {
+        "name": "Zahle — Arabic",
+        "slug": "zahle_arabic"
+      },
+      {
+        "name": "Beirut — French",
+        "slug": "beirut_french"
+      },
+      {
+        "name": "Beirut — English",
+        "slug": "beirut_english"
+      },
+      {
+        "name": "Beirut — Armenian",
+        "slug": "beirut_armenian"
+      }
+    ]
+  },
+  {
+    "name": "Lesotho",
+    "slug": "lesotho",
+    "variants": [
+      {
+        "name": "Maseru — English",
+        "slug": "maseru_english"
+      },
+      {
+        "name": "Maseru — Sesotho",
+        "slug": "maseru_sesotho"
+      },
+      {
+        "name": "Teyateyaneng — Sesotho",
+        "slug": "teyateyaneng_sesotho"
+      },
+      {
+        "name": "Mafeteng — Sesotho",
+        "slug": "mafeteng_sesotho"
+      },
+      {
+        "name": "Mohale's Hoek — Sesotho",
+        "slug": "mohales_hoek_sesotho"
+      },
+      {
+        "name": "Leribe — Sesotho",
+        "slug": "leribe_sesotho"
+      }
+    ]
+  },
+  {
+    "name": "Liberia",
+    "slug": "liberia",
+    "variants": [
+      {
+        "name": "Monrovia — English",
+        "slug": "monrovia_english"
+      },
+      {
+        "name": "Monrovia — Liberian English",
+        "slug": "monrovia_liberian_english"
+      },
+      {
+        "name": "Gbarnga — Kpelle",
+        "slug": "gbarnga_kpelle"
+      },
+      {
+        "name": "Buchanan — Bassa",
+        "slug": "buchanan_bassa"
+      },
+      {
+        "name": "Voinjama — Loma",
+        "slug": "voinjama_loma"
+      },
+      {
+        "name": "Zwedru — Krahn",
+        "slug": "zwedru_krahn"
+      },
+      {
+        "name": "Harper — Kru",
+        "slug": "harper_kru"
+      }
+    ]
+  },
+  {
+    "name": "Libya",
+    "slug": "libya",
+    "variants": [
+      {
+        "name": "Tripoli — Arabic",
+        "slug": "tripoli_arabic"
+      },
+      {
+        "name": "Benghazi — Arabic",
+        "slug": "benghazi_arabic"
+      },
+      {
+        "name": "Misrata — Arabic",
+        "slug": "misrata_arabic"
+      },
+      {
+        "name": "Sabha — Arabic",
+        "slug": "sabha_arabic"
+      },
+      {
+        "name": "Zawiya — Arabic",
+        "slug": "zawiya_arabic"
+      },
+      {
+        "name": "Tripoli — English",
+        "slug": "tripoli_english"
+      },
+      {
+        "name": "Southern Libya — Tuareg",
+        "slug": "southern_libya_tuareg"
+      },
+      {
+        "name": "Eastern Libya — Berber",
+        "slug": "eastern_libya_berber"
+      }
+    ]
+  },
+  {
+    "name": "Liechtenstein",
+    "slug": "liechtenstein",
+    "variants": [
+      {
+        "name": "Vaduz — German",
+        "slug": "vaduz_german"
+      },
+      {
+        "name": "Schaan — German",
+        "slug": "schaan_german"
+      },
+      {
+        "name": "Balzers — German",
+        "slug": "balzers_german"
+      },
+      {
+        "name": "Triesen — German",
+        "slug": "triesen_german"
+      },
+      {
+        "name": "Eschen — German",
+        "slug": "eschen_german"
+      },
+      {
+        "name": "Vaduz — Swiss German",
+        "slug": "vaduz_swiss_german"
+      },
+      {
+        "name": "Vaduz — English",
+        "slug": "vaduz_english"
+      }
+    ]
+  },
+  {
+    "name": "Lithuania",
+    "slug": "lithuania",
+    "variants": [
+      {
+        "name": "Vilnius — Lithuanian",
+        "slug": "vilnius_lithuanian"
+      },
+      {
+        "name": "Kaunas — Lithuanian",
+        "slug": "kaunas_lithuanian"
+      },
+      {
+        "name": "Klaipėda — Lithuanian",
+        "slug": "klaipėda_lithuanian"
+      },
+      {
+        "name": "Šiauliai — Lithuanian",
+        "slug": "šiauliai_lithuanian"
+      },
+      {
+        "name": "Panevėžys — Lithuanian",
+        "slug": "panevėžys_lithuanian"
+      },
+      {
+        "name": "Vilnius — Russian",
+        "slug": "vilnius_russian"
+      },
+      {
+        "name": "Vilnius — Polish",
+        "slug": "vilnius_polish"
+      },
+      {
+        "name": "Vilnius — English",
+        "slug": "vilnius_english"
+      }
+    ]
+  },
+  {
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "variants": [
+      {
+        "name": "Luxembourg City — Luxembourgish",
+        "slug": "luxembourg_city_luxembourgish"
+      },
+      {
+        "name": "Luxembourg City — French",
+        "slug": "luxembourg_city_french"
+      },
+      {
+        "name": "Luxembourg City — German",
+        "slug": "luxembourg_city_german"
+      },
+      {
+        "name": "Esch-sur-Alzette — Luxembourgish",
+        "slug": "esch-sur-alzette_luxembourgish"
+      },
+      {
+        "name": "Differdange — French",
+        "slug": "differdange_french"
+      },
+      {
+        "name": "Dudelange — Luxembourgish",
+        "slug": "dudelange_luxembourgish"
+      },
+      {
+        "name": "Luxembourg City — Portuguese",
+        "slug": "luxembourg_city_portuguese"
+      },
+      {
+        "name": "Luxembourg City — English",
+        "slug": "luxembourg_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Madagascar",
+    "slug": "madagascar",
+    "variants": [
+      {
+        "name": "Antananarivo — Malagasy",
+        "slug": "antananarivo_malagasy"
+      },
+      {
+        "name": "Antananarivo — French",
+        "slug": "antananarivo_french"
+      },
+      {
+        "name": "Toamasina — Malagasy",
+        "slug": "toamasina_malagasy"
+      },
+      {
+        "name": "Mahajanga — Malagasy",
+        "slug": "mahajanga_malagasy"
+      },
+      {
+        "name": "Toliara — Malagasy",
+        "slug": "toliara_malagasy"
+      },
+      {
+        "name": "Antsiranana — Malagasy",
+        "slug": "antsiranana_malagasy"
+      },
+      {
+        "name": "Antananarivo — English",
+        "slug": "antananarivo_english"
+      }
+    ]
+  },
+  {
+    "name": "Malawi",
+    "slug": "malawi",
+    "variants": [
+      {
+        "name": "Lilongwe — English",
+        "slug": "lilongwe_english"
+      },
+      {
+        "name": "Blantyre — Chichewa",
+        "slug": "blantyre_chichewa"
+      },
+      {
+        "name": "Mzuzu — Tumbuka",
+        "slug": "mzuzu_tumbuka"
+      },
+      {
+        "name": "Zomba — Chichewa",
+        "slug": "zomba_chichewa"
+      },
+      {
+        "name": "Kasungu — Chichewa",
+        "slug": "kasungu_chichewa"
+      },
+      {
+        "name": "Mangochi — Yao",
+        "slug": "mangochi_yao"
+      },
+      {
+        "name": "Karonga — Ngonde",
+        "slug": "karonga_ngonde"
+      }
+    ]
+  },
+  {
+    "name": "Malaysia",
+    "slug": "malaysia",
+    "variants": [
+      {
+        "name": "Kuala Lumpur — Malay",
+        "slug": "kuala_lumpur_malay"
+      },
+      {
+        "name": "Penang — English",
+        "slug": "penang_english"
+      },
+      {
+        "name": "Johor Bahru — Malay",
+        "slug": "johor_bahru_malay"
+      },
+      {
+        "name": "Kuching — Malay",
+        "slug": "kuching_malay"
+      },
+      {
+        "name": "Kota Kinabalu — Malay",
+        "slug": "kota_kinabalu_malay"
+      },
+      {
+        "name": "Ipoh — Chinese",
+        "slug": "ipoh_chinese"
+      },
+      {
+        "name": "Kelantan — Kelantanese Malay",
+        "slug": "kelantan_kelantanese_malay"
+      },
+      {
+        "name": "Sabah — Kadazan/Dusun",
+        "slug": "sabah_kadazandusun"
+      },
+      {
+        "name": "Sarawak — Iban",
+        "slug": "sarawak_iban"
+      },
+      {
+        "name": "Kuala Lumpur — Tamil",
+        "slug": "kuala_lumpur_tamil"
+      }
+    ]
+  },
+  {
+    "name": "Maldives",
+    "slug": "maldives",
+    "variants": [
+      {
+        "name": "Malé — Dhivehi",
+        "slug": "malé_dhivehi"
+      },
+      {
+        "name": "Malé — English",
+        "slug": "malé_english"
+      },
+      {
+        "name": "Addu City — Dhivehi",
+        "slug": "addu_city_dhivehi"
+      },
+      {
+        "name": "Kulhudhuffushi — Dhivehi",
+        "slug": "kulhudhuffushi_dhivehi"
+      },
+      {
+        "name": "Fuvahmulah — Dhivehi",
+        "slug": "fuvahmulah_dhivehi"
+      },
+      {
+        "name": "Thinadhoo — Dhivehi",
+        "slug": "thinadhoo_dhivehi"
+      },
+      {
+        "name": "Tourist resorts — English",
+        "slug": "tourist_resorts_english"
+      }
+    ]
+  },
+  {
+    "name": "Mali",
+    "slug": "mali",
+    "variants": [
+      {
+        "name": "Bamako — French",
+        "slug": "bamako_french"
+      },
+      {
+        "name": "Bamako — Bambara",
+        "slug": "bamako_bambara"
+      },
+      {
+        "name": "Sikasso — Bambara",
+        "slug": "sikasso_bambara"
+      },
+      {
+        "name": "Mopti — Fulfulde",
+        "slug": "mopti_fulfulde"
+      },
+      {
+        "name": "Timbuktu — Tuareg",
+        "slug": "timbuktu_tuareg"
+      },
+      {
+        "name": "Gao — Songhay",
+        "slug": "gao_songhay"
+      },
+      {
+        "name": "Kayes — Soninke",
+        "slug": "kayes_soninke"
+      },
+      {
+        "name": "Bamako — English",
+        "slug": "bamako_english"
+      }
+    ]
+  },
+  {
+    "name": "Malta",
+    "slug": "malta",
+    "variants": [
+      {
+        "name": "Valletta — Maltese",
+        "slug": "valletta_maltese"
+      },
+      {
+        "name": "Valletta — English",
+        "slug": "valletta_english"
+      },
+      {
+        "name": "St. Julian's — English",
+        "slug": "st_julians_english"
+      },
+      {
+        "name": "Sliema — English",
+        "slug": "sliema_english"
+      },
+      {
+        "name": "Gozo — Maltese",
+        "slug": "gozo_maltese"
+      },
+      {
+        "name": "Mdina — Maltese",
+        "slug": "mdina_maltese"
+      },
+      {
+        "name": "Birgu — Maltese",
+        "slug": "birgu_maltese"
+      },
+      {
+        "name": "Valletta — Italian",
+        "slug": "valletta_italian"
+      }
+    ]
+  },
+  {
+    "name": "Marshall Islands",
+    "slug": "marshall_islands",
+    "variants": [
+      {
+        "name": "Majuro — Marshallese",
+        "slug": "majuro_marshallese"
+      },
+      {
+        "name": "Majuro — English",
+        "slug": "majuro_english"
+      },
+      {
+        "name": "Ebeye — Marshallese",
+        "slug": "ebeye_marshallese"
+      },
+      {
+        "name": "Kwajalein — Marshallese",
+        "slug": "kwajalein_marshallese"
+      },
+      {
+        "name": "Jaluit — Marshallese",
+        "slug": "jaluit_marshallese"
+      },
+      {
+        "name": "Wotje — Marshallese",
+        "slug": "wotje_marshallese"
+      }
+    ]
+  },
+  {
+    "name": "Mauritania",
+    "slug": "mauritania",
+    "variants": [
+      {
+        "name": "Nouakchott — Arabic",
+        "slug": "nouakchott_arabic"
+      },
+      {
+        "name": "Nouakchott — French",
+        "slug": "nouakchott_french"
+      },
+      {
+        "name": "Nouadhibou — Arabic",
+        "slug": "nouadhibou_arabic"
+      },
+      {
+        "name": "Kiffa — Hassaniya Arabic",
+        "slug": "kiffa_hassaniya_arabic"
+      },
+      {
+        "name": "Southern regions — Pulaar",
+        "slug": "southern_regions_pulaar"
+      },
+      {
+        "name": "Eastern regions — Soninke",
+        "slug": "eastern_regions_soninke"
+      },
+      {
+        "name": "Nouakchott — Wolof",
+        "slug": "nouakchott_wolof"
+      },
+      {
+        "name": "Nouakchott — English",
+        "slug": "nouakchott_english"
+      }
+    ]
+  },
+  {
+    "name": "Mauritius",
+    "slug": "mauritius",
+    "variants": [
+      {
+        "name": "Port Louis — Mauritian Creole",
+        "slug": "port_louis_mauritian_creole"
+      },
+      {
+        "name": "Port Louis — English",
+        "slug": "port_louis_english"
+      },
+      {
+        "name": "Curepipe — French",
+        "slug": "curepipe_french"
+      },
+      {
+        "name": "Quatre Bornes — Mauritian Creole",
+        "slug": "quatre_bornes_mauritian_creole"
+      },
+      {
+        "name": "Vacoas — Mauritian Creole",
+        "slug": "vacoas_mauritian_creole"
+      },
+      {
+        "name": "Mahebourg — Mauritian Creole",
+        "slug": "mahebourg_mauritian_creole"
+      },
+      {
+        "name": "Northern regions — Bhojpuri",
+        "slug": "northern_regions_bhojpuri"
+      },
+      {
+        "name": "Port Louis — Hindi",
+        "slug": "port_louis_hindi"
+      }
+    ]
+  },
+  {
+    "name": "Mexico",
+    "slug": "mexico",
+    "variants": [
+      {
+        "name": "Mexico City — Spanish",
+        "slug": "mexico_city_spanish"
+      },
+      {
+        "name": "Guadalajara — Spanish",
+        "slug": "guadalajara_spanish"
+      },
+      {
+        "name": "Monterrey — Spanish",
+        "slug": "monterrey_spanish"
+      },
+      {
+        "name": "Mérida — Spanish",
+        "slug": "mérida_spanish"
+      },
+      {
+        "name": "Oaxaca — Spanish",
+        "slug": "oaxaca_spanish"
+      },
+      {
+        "name": "Chiapas — Tzotzil",
+        "slug": "chiapas_tzotzil"
+      },
+      {
+        "name": "Yucatán — Maya",
+        "slug": "yucatán_maya"
+      },
+      {
+        "name": "Northern Mexico — English",
+        "slug": "northern_mexico_english"
+      },
+      {
+        "name": "Mexico City — English",
+        "slug": "mexico_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Micronesia",
+    "slug": "micronesia",
+    "variants": [
+      {
+        "name": "Palikir — English",
+        "slug": "palikir_english"
+      },
+      {
+        "name": "Kolonia — English",
+        "slug": "kolonia_english"
+      },
+      {
+        "name": "Weno — Chuukese",
+        "slug": "weno_chuukese"
+      },
+      {
+        "name": "Colonia — Yapese",
+        "slug": "colonia_yapese"
+      },
+      {
+        "name": "Tofol — Kosraean",
+        "slug": "tofol_kosraean"
+      },
+      {
+        "name": "Pohnpei — Pohnpeian",
+        "slug": "pohnpei_pohnpeian"
+      },
+      {
+        "name": "Micronesia — English",
+        "slug": "micronesia_english"
+      }
+    ]
+  },
+  {
+    "name": "Moldova",
+    "slug": "moldova",
+    "variants": [
+      {
+        "name": "Chișinău — Romanian",
+        "slug": "chișinău_romanian"
+      },
+      {
+        "name": "Bălți — Romanian",
+        "slug": "bălți_romanian"
+      },
+      {
+        "name": "Tiraspol — Russian",
+        "slug": "tiraspol_russian"
+      },
+      {
+        "name": "Comrat — Gagauz",
+        "slug": "comrat_gagauz"
+      },
+      {
+        "name": "Cahul — Romanian",
+        "slug": "cahul_romanian"
+      },
+      {
+        "name": "Chișinău — Russian",
+        "slug": "chișinău_russian"
+      },
+      {
+        "name": "Chișinău — English",
+        "slug": "chișinău_english"
+      },
+      {
+        "name": "Transnistria — Ukrainian",
+        "slug": "transnistria_ukrainian"
+      }
+    ]
+  },
+  {
+    "name": "Monaco",
+    "slug": "monaco",
+    "variants": [
+      {
+        "name": "Monaco — French",
+        "slug": "monaco_french"
+      },
+      {
+        "name": "Monte Carlo — French",
+        "slug": "monte_carlo_french"
+      },
+      {
+        "name": "La Condamine — French",
+        "slug": "la_condamine_french"
+      },
+      {
+        "name": "Fontvieille — French",
+        "slug": "fontvieille_french"
+      },
+      {
+        "name": "Monaco-Ville — French",
+        "slug": "monaco-ville_french"
+      },
+      {
+        "name": "Monaco — English",
+        "slug": "monaco_english"
+      },
+      {
+        "name": "Monaco — Italian",
+        "slug": "monaco_italian"
+      },
+      {
+        "name": "Monte Carlo — English",
+        "slug": "monte_carlo_english"
+      }
+    ]
+  },
+  {
+    "name": "Mongolia",
+    "slug": "mongolia",
+    "variants": [
+      {
+        "name": "Ulaanbaatar — Mongolian",
+        "slug": "ulaanbaatar_mongolian"
+      },
+      {
+        "name": "Darkhan — Mongolian",
+        "slug": "darkhan_mongolian"
+      },
+      {
+        "name": "Erdenet — Mongolian",
+        "slug": "erdenet_mongolian"
+      },
+      {
+        "name": "Bayan-Ölgii — Kazakh",
+        "slug": "bayan-ölgii_kazakh"
+      },
+      {
+        "name": "Khovd — Mongolian",
+        "slug": "khovd_mongolian"
+      },
+      {
+        "name": "Ulaanbaatar — English",
+        "slug": "ulaanbaatar_english"
+      },
+      {
+        "name": "Gobi Desert — Mongolian",
+        "slug": "gobi_desert_mongolian"
+      },
+      {
+        "name": "Nomadic regions — Mongolian",
+        "slug": "nomadic_regions_mongolian"
+      }
+    ]
+  },
+  {
+    "name": "Montenegro",
+    "slug": "montenegro",
+    "variants": [
+      {
+        "name": "Podgorica — Montenegrin",
+        "slug": "podgorica_montenegrin"
+      },
+      {
+        "name": "Budva — Montenegrin",
+        "slug": "budva_montenegrin"
+      },
+      {
+        "name": "Nikšić — Montenegrin",
+        "slug": "nikšić_montenegrin"
+      },
+      {
+        "name": "Kotor — Montenegrin",
+        "slug": "kotor_montenegrin"
+      },
+      {
+        "name": "Herceg Novi — Montenegrin",
+        "slug": "herceg_novi_montenegrin"
+      },
+      {
+        "name": "Ulcinj — Albanian",
+        "slug": "ulcinj_albanian"
+      }
+    ]
+  },
+  {
+    "name": "Morocco",
+    "slug": "morocco",
+    "variants": [
+      {
+        "name": "Casablanca — Arabic",
+        "slug": "casablanca_arabic"
+      },
+      {
+        "name": "Rabat — Arabic",
+        "slug": "rabat_arabic"
+      },
+      {
+        "name": "Marrakech — Arabic",
+        "slug": "marrakech_arabic"
+      },
+      {
+        "name": "Fez — Arabic",
+        "slug": "fez_arabic"
+      },
+      {
+        "name": "Tangier — Arabic",
+        "slug": "tangier_arabic"
+      },
+      {
+        "name": "Rif Mountains — Berber (Tarifit)",
+        "slug": "rif_mountains_berber_tarifit"
+      },
+      {
+        "name": "Atlas Mountains — Berber (Tamazight)",
+        "slug": "atlas_mountains_berber_tamazight"
+      },
+      {
+        "name": "Souss — Berber (Tashelhit)",
+        "slug": "souss_berber_tashelhit"
+      },
+      {
+        "name": "Casablanca — French",
+        "slug": "casablanca_french"
+      },
+      {
+        "name": "Marrakech — English",
+        "slug": "marrakech_english"
+      }
+    ]
+  },
+  {
+    "name": "Mozambique",
+    "slug": "mozambique",
+    "variants": [
+      {
+        "name": "Maputo — Portuguese",
+        "slug": "maputo_portuguese"
+      },
+      {
+        "name": "Beira — Portuguese",
+        "slug": "beira_portuguese"
+      },
+      {
+        "name": "Nampula — Portuguese",
+        "slug": "nampula_portuguese"
+      },
+      {
+        "name": "Quelimane — Portuguese",
+        "slug": "quelimane_portuguese"
+      },
+      {
+        "name": "Tete — Nyungwe",
+        "slug": "tete_nyungwe"
+      },
+      {
+        "name": "Gaza — Tsonga",
+        "slug": "gaza_tsonga"
+      },
+      {
+        "name": "Cabo Delgado — Makonde",
+        "slug": "cabo_delgado_makonde"
+      },
+      {
+        "name": "Maputo — English",
+        "slug": "maputo_english"
+      }
+    ]
+  },
+  {
+    "name": "Myanmar (Burma)",
+    "slug": "myanmar_burma",
+    "variants": [
+      {
+        "name": "Yangon — Burmese",
+        "slug": "yangon_burmese"
+      },
+      {
+        "name": "Mandalay — Burmese",
+        "slug": "mandalay_burmese"
+      },
+      {
+        "name": "Naypyidaw — Burmese",
+        "slug": "naypyidaw_burmese"
+      },
+      {
+        "name": "Shan State — Shan",
+        "slug": "shan_state_shan"
+      },
+      {
+        "name": "Kachin State — Kachin",
+        "slug": "kachin_state_kachin"
+      },
+      {
+        "name": "Rakhine State — Rakhine",
+        "slug": "rakhine_state_rakhine"
+      },
+      {
+        "name": "Chin State — Chin",
+        "slug": "chin_state_chin"
+      },
+      {
+        "name": "Yangon — English",
+        "slug": "yangon_english"
+      }
+    ]
+  },
+  {
+    "name": "Namibia",
+    "slug": "namibia",
+    "variants": [
+      {
+        "name": "Windhoek — English",
+        "slug": "windhoek_english"
+      },
+      {
+        "name": "Swakopmund — German",
+        "slug": "swakopmund_german"
+      },
+      {
+        "name": "Walvis Bay — Afrikaans",
+        "slug": "walvis_bay_afrikaans"
+      },
+      {
+        "name": "Oshakati — Oshiwambo",
+        "slug": "oshakati_oshiwambo"
+      },
+      {
+        "name": "Rundu — Rukwangali",
+        "slug": "rundu_rukwangali"
+      },
+      {
+        "name": "Katima Mulilo — Silozi",
+        "slug": "katima_mulilo_silozi"
+      },
+      {
+        "name": "Keetmanshoop — Khoekhoegowab",
+        "slug": "keetmanshoop_khoekhoegowab"
+      },
+      {
+        "name": "Windhoek — Afrikaans",
+        "slug": "windhoek_afrikaans"
+      }
+    ]
+  },
+  {
+    "name": "Nauru",
+    "slug": "nauru",
+    "variants": [
+      {
+        "name": "Yaren — Nauruan",
+        "slug": "yaren_nauruan"
+      },
+      {
+        "name": "Yaren — English",
+        "slug": "yaren_english"
+      },
+      {
+        "name": "Aiwo — Nauruan",
+        "slug": "aiwo_nauruan"
+      },
+      {
+        "name": "Boe — Nauruan",
+        "slug": "boe_nauruan"
+      },
+      {
+        "name": "Denigomodu — Nauruan",
+        "slug": "denigomodu_nauruan"
+      },
+      {
+        "name": "Meneng — Nauruan",
+        "slug": "meneng_nauruan"
+      },
+      {
+        "name": "Nauru — English",
+        "slug": "nauru_english"
+      }
+    ]
+  },
+  {
+    "name": "Nepal",
+    "slug": "nepal",
+    "variants": [
+      {
+        "name": "Kathmandu — Nepali",
+        "slug": "kathmandu_nepali"
+      },
+      {
+        "name": "Pokhara — Nepali",
+        "slug": "pokhara_nepali"
+      },
+      {
+        "name": "Lalitpur — Newari",
+        "slug": "lalitpur_newari"
+      },
+      {
+        "name": "Bhaktapur — Newari",
+        "slug": "bhaktapur_newari"
+      },
+      {
+        "name": "Birgunj — Bhojpuri",
+        "slug": "birgunj_bhojpuri"
+      },
+      {
+        "name": "Janakpur — Maithili",
+        "slug": "janakpur_maithili"
+      },
+      {
+        "name": "Dharan — Limbu",
+        "slug": "dharan_limbu"
+      },
+      {
+        "name": "Kathmandu — English",
+        "slug": "kathmandu_english"
+      }
+    ]
+  },
+  {
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "variants": [
+      {
+        "name": "Amsterdam — Dutch",
+        "slug": "amsterdam_dutch"
+      },
+      {
+        "name": "Rotterdam — Dutch",
+        "slug": "rotterdam_dutch"
+      },
+      {
+        "name": "Utrecht — Dutch",
+        "slug": "utrecht_dutch"
+      },
+      {
+        "name": "The Hague — Dutch",
+        "slug": "the_hague_dutch"
+      },
+      {
+        "name": "Eindhoven — Dutch",
+        "slug": "eindhoven_dutch"
+      },
+      {
+        "name": "Friesland — Frisian",
+        "slug": "friesland_frisian"
+      },
+      {
+        "name": "Limburg — Limburgish",
+        "slug": "limburg_limburgish"
+      },
+      {
+        "name": "Amsterdam — English",
+        "slug": "amsterdam_english"
+      }
+    ]
+  },
+  {
+    "name": "New Zealand",
+    "slug": "new_zealand",
+    "variants": [
+      {
+        "name": "Auckland — English",
+        "slug": "auckland_english"
+      },
+      {
+        "name": "Wellington — English",
+        "slug": "wellington_english"
+      },
+      {
+        "name": "Christchurch — English",
+        "slug": "christchurch_english"
+      },
+      {
+        "name": "Hamilton — English",
+        "slug": "hamilton_english"
+      },
+      {
+        "name": "Dunedin — English",
+        "slug": "dunedin_english"
+      },
+      {
+        "name": "Rotorua — Māori",
+        "slug": "rotorua_māori"
+      },
+      {
+        "name": "Northland — Māori",
+        "slug": "northland_māori"
+      },
+      {
+        "name": "South Island — English",
+        "slug": "south_island_english"
+      }
+    ]
+  },
+  {
+    "name": "Nicaragua",
+    "slug": "nicaragua",
+    "variants": [
+      {
+        "name": "Managua — Spanish",
+        "slug": "managua_spanish"
+      },
+      {
+        "name": "León — Spanish",
+        "slug": "león_spanish"
+      },
+      {
+        "name": "Granada — Spanish",
+        "slug": "granada_spanish"
+      },
+      {
+        "name": "Matagalpa — Spanish",
+        "slug": "matagalpa_spanish"
+      },
+      {
+        "name": "Bluefields — English",
+        "slug": "bluefields_english"
+      },
+      {
+        "name": "Puerto Cabezas — Miskito",
+        "slug": "puerto_cabezas_miskito"
+      },
+      {
+        "name": "RAAN — Mayangna",
+        "slug": "raan_mayangna"
+      },
+      {
+        "name": "Managua — English",
+        "slug": "managua_english"
+      }
+    ]
+  },
+  {
+    "name": "Niger",
+    "slug": "niger",
+    "variants": [
+      {
+        "name": "Niamey — French",
+        "slug": "niamey_french"
+      },
+      {
+        "name": "Niamey — Zarma",
+        "slug": "niamey_zarma"
+      },
+      {
+        "name": "Zinder — Hausa",
+        "slug": "zinder_hausa"
+      },
+      {
+        "name": "Maradi — Hausa",
+        "slug": "maradi_hausa"
+      },
+      {
+        "name": "Agadez — Tuareg",
+        "slug": "agadez_tuareg"
+      },
+      {
+        "name": "Diffa — Kanuri",
+        "slug": "diffa_kanuri"
+      },
+      {
+        "name": "Tahoua — Fulfulde",
+        "slug": "tahoua_fulfulde"
+      },
+      {
+        "name": "Niamey — English",
+        "slug": "niamey_english"
+      }
+    ]
+  },
+  {
+    "name": "Nigeria",
+    "slug": "nigeria",
+    "variants": [
+      {
+        "name": "Lagos — English",
+        "slug": "lagos_english"
+      },
+      {
+        "name": "Abuja — English",
+        "slug": "abuja_english"
+      },
+      {
+        "name": "Kano — Hausa",
+        "slug": "kano_hausa"
+      },
+      {
+        "name": "Ibadan — Yoruba",
+        "slug": "ibadan_yoruba"
+      },
+      {
+        "name": "Port Harcourt — English",
+        "slug": "port_harcourt_english"
+      },
+      {
+        "name": "Enugu — Igbo",
+        "slug": "enugu_igbo"
+      },
+      {
+        "name": "Benin City — Edo",
+        "slug": "benin_city_edo"
+      },
+      {
+        "name": "Kaduna — Hausa",
+        "slug": "kaduna_hausa"
+      },
+      {
+        "name": "Sokoto — Fulfulde",
+        "slug": "sokoto_fulfulde"
+      },
+      {
+        "name": "Lagos — Nigerian Pidgin",
+        "slug": "lagos_nigerian_pidgin"
+      }
+    ]
+  },
+  {
+    "name": "North Korea",
+    "slug": "north_korea",
+    "variants": [
+      {
+        "name": "Pyongyang — Korean",
+        "slug": "pyongyang_korean"
+      },
+      {
+        "name": "Wonsan — Korean",
+        "slug": "wonsan_korean"
+      },
+      {
+        "name": "Hamhung — Korean",
+        "slug": "hamhung_korean"
+      },
+      {
+        "name": "Chongjin — Korean",
+        "slug": "chongjin_korean"
+      },
+      {
+        "name": "Sinuiju — Korean",
+        "slug": "sinuiju_korean"
+      },
+      {
+        "name": "Pyongyang — English",
+        "slug": "pyongyang_english"
+      },
+      {
+        "name": "North Korea — English",
+        "slug": "north_korea_english"
+      },
+      {
+        "name": "Pyongyang — Chinese",
+        "slug": "pyongyang_chinese"
+      }
+    ]
+  },
+  {
+    "name": "North Macedonia",
+    "slug": "north_macedonia",
+    "variants": [
+      {
+        "name": "Skopje — Macedonian",
+        "slug": "skopje_macedonian"
+      },
+      {
+        "name": "Bitola — Macedonian",
+        "slug": "bitola_macedonian"
+      },
+      {
+        "name": "Tetovo — Albanian",
+        "slug": "tetovo_albanian"
+      },
+      {
+        "name": "Kumanovo — Macedonian",
+        "slug": "kumanovo_macedonian"
+      },
+      {
+        "name": "Ohrid — Macedonian",
+        "slug": "ohrid_macedonian"
+      },
+      {
+        "name": "Prilep — Macedonian",
+        "slug": "prilep_macedonian"
+      },
+      {
+        "name": "Skopje — English",
+        "slug": "skopje_english"
+      },
+      {
+        "name": "Tetovo — Turkish",
+        "slug": "tetovo_turkish"
+      }
+    ]
+  },
+  {
+    "name": "Norway",
+    "slug": "norway",
+    "variants": [
+      {
+        "name": "Oslo — Norwegian",
+        "slug": "oslo_norwegian"
+      },
+      {
+        "name": "Bergen — Norwegian",
+        "slug": "bergen_norwegian"
+      },
+      {
+        "name": "Trondheim — Norwegian",
+        "slug": "trondheim_norwegian"
+      },
+      {
+        "name": "Stavanger — Norwegian",
+        "slug": "stavanger_norwegian"
+      },
+      {
+        "name": "Tromsø — Norwegian",
+        "slug": "tromsø_norwegian"
+      },
+      {
+        "name": "Finnmark — Sámi",
+        "slug": "finnmark_sámi"
+      },
+      {
+        "name": "Oslo — English",
+        "slug": "oslo_english"
+      },
+      {
+        "name": "Northern Norway — Kven",
+        "slug": "northern_norway_kven"
+      }
+    ]
+  },
+  {
+    "name": "Oman",
+    "slug": "oman",
+    "variants": [
+      {
+        "name": "Muscat — Arabic",
+        "slug": "muscat_arabic"
+      },
+      {
+        "name": "Salalah — Arabic",
+        "slug": "salalah_arabic"
+      },
+      {
+        "name": "Nizwa — Arabic",
+        "slug": "nizwa_arabic"
+      },
+      {
+        "name": "Sohar — Arabic",
+        "slug": "sohar_arabic"
+      },
+      {
+        "name": "Sur — Arabic",
+        "slug": "sur_arabic"
+      },
+      {
+        "name": "Dhofar — Jebali",
+        "slug": "dhofar_jebali"
+      },
+      {
+        "name": "Muscat — English",
+        "slug": "muscat_english"
+      },
+      {
+        "name": "Muscat — Balochi",
+        "slug": "muscat_balochi"
+      }
+    ]
+  },
+  {
+    "name": "Pakistan",
+    "slug": "pakistan",
+    "variants": [
+      {
+        "name": "Karachi — Urdu",
+        "slug": "karachi_urdu"
+      },
+      {
+        "name": "Lahore — Urdu",
+        "slug": "lahore_urdu"
+      },
+      {
+        "name": "Islamabad — Urdu",
+        "slug": "islamabad_urdu"
+      },
+      {
+        "name": "Peshawar — Pashto",
+        "slug": "peshawar_pashto"
+      },
+      {
+        "name": "Quetta — Balochi",
+        "slug": "quetta_balochi"
+      },
+      {
+        "name": "Multan — Saraiki",
+        "slug": "multan_saraiki"
+      },
+      {
+        "name": "Faisalabad — Punjabi",
+        "slug": "faisalabad_punjabi"
+      },
+      {
+        "name": "Hyderabad — Sindhi",
+        "slug": "hyderabad_sindhi"
+      },
+      {
+        "name": "Gilgit — Shina",
+        "slug": "gilgit_shina"
+      },
+      {
+        "name": "Karachi — English",
+        "slug": "karachi_english"
+      }
+    ]
+  },
+  {
+    "name": "Palau",
+    "slug": "palau",
+    "variants": [
+      {
+        "name": "Koror — Palauan",
+        "slug": "koror_palauan"
+      },
+      {
+        "name": "Koror — English",
+        "slug": "koror_english"
+      },
+      {
+        "name": "Melekeok — Palauan",
+        "slug": "melekeok_palauan"
+      },
+      {
+        "name": "Airai — Palauan",
+        "slug": "airai_palauan"
+      },
+      {
+        "name": "Peleliu — Palauan",
+        "slug": "peleliu_palauan"
+      },
+      {
+        "name": "Angaur — Palauan",
+        "slug": "angaur_palauan"
+      },
+      {
+        "name": "Palau — English",
+        "slug": "palau_english"
+      }
+    ]
+  },
+  {
+    "name": "Palestine",
+    "slug": "palestine",
+    "variants": [
+      {
+        "name": "Ramallah — Arabic",
+        "slug": "ramallah_arabic"
+      },
+      {
+        "name": "Gaza City — Arabic",
+        "slug": "gaza_city_arabic"
+      },
+      {
+        "name": "Nablus — Arabic",
+        "slug": "nablus_arabic"
+      },
+      {
+        "name": "Hebron — Arabic",
+        "slug": "hebron_arabic"
+      },
+      {
+        "name": "Bethlehem — Arabic",
+        "slug": "bethlehem_arabic"
+      },
+      {
+        "name": "Jerusalem (East) — Arabic",
+        "slug": "jerusalem_east_arabic"
+      },
+      {
+        "name": "Ramallah — English",
+        "slug": "ramallah_english"
+      },
+      {
+        "name": "Gaza City — English",
+        "slug": "gaza_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Panama",
+    "slug": "panama",
+    "variants": [
+      {
+        "name": "Panama City — Spanish",
+        "slug": "panama_city_spanish"
+      },
+      {
+        "name": "Colón — Spanish",
+        "slug": "colón_spanish"
+      },
+      {
+        "name": "David — Spanish",
+        "slug": "david_spanish"
+      },
+      {
+        "name": "Santiago — Spanish",
+        "slug": "santiago_spanish"
+      },
+      {
+        "name": "Guna Yala — Guna",
+        "slug": "guna_yala_guna"
+      },
+      {
+        "name": "Bocas del Toro — English",
+        "slug": "bocas_del_toro_english"
+      },
+      {
+        "name": "Emberá-Wounaan — Emberá",
+        "slug": "emberá-wounaan_emberá"
+      },
+      {
+        "name": "Panama City — English",
+        "slug": "panama_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Papua New Guinea",
+    "slug": "papua_new_guinea",
+    "variants": [
+      {
+        "name": "Port Moresby — English",
+        "slug": "port_moresby_english"
+      },
+      {
+        "name": "Lae — English",
+        "slug": "lae_english"
+      },
+      {
+        "name": "Mount Hagen — English",
+        "slug": "mount_hagen_english"
+      },
+      {
+        "name": "Madang — Tok Pisin",
+        "slug": "madang_tok_pisin"
+      },
+      {
+        "name": "Goroka — Tok Pisin",
+        "slug": "goroka_tok_pisin"
+      },
+      {
+        "name": "Kokopo — Kuanua",
+        "slug": "kokopo_kuanua"
+      },
+      {
+        "name": "Alotau — Tok Pisin",
+        "slug": "alotau_tok_pisin"
+      },
+      {
+        "name": "Highlands — Huli",
+        "slug": "highlands_huli"
+      }
+    ]
+  },
+  {
+    "name": "Paraguay",
+    "slug": "paraguay",
+    "variants": [
+      {
+        "name": "Asunción — Spanish",
+        "slug": "asunción_spanish"
+      },
+      {
+        "name": "Ciudad del Este — Spanish",
+        "slug": "ciudad_del_este_spanish"
+      },
+      {
+        "name": "Encarnación — Spanish",
+        "slug": "encarnación_spanish"
+      },
+      {
+        "name": "Luque — Spanish",
+        "slug": "luque_spanish"
+      },
+      {
+        "name": "Asunción — Guaraní",
+        "slug": "asunción_guaraní"
+      },
+      {
+        "name": "Caaguazú — Guaraní",
+        "slug": "caaguazú_guaraní"
+      },
+      {
+        "name": "San Lorenzo — Spanish",
+        "slug": "san_lorenzo_spanish"
+      },
+      {
+        "name": "Coronel Oviedo — Guaraní/Spanish",
+        "slug": "coronel_oviedo_guaraníspanish"
+      }
+    ]
+  },
+  {
+    "name": "Peru",
+    "slug": "peru",
+    "variants": [
+      {
+        "name": "Lima — Spanish",
+        "slug": "lima_spanish"
+      },
+      {
+        "name": "Arequipa — Spanish",
+        "slug": "arequipa_spanish"
+      },
+      {
+        "name": "Cusco — Spanish",
+        "slug": "cusco_spanish"
+      },
+      {
+        "name": "Trujillo — Spanish",
+        "slug": "trujillo_spanish"
+      },
+      {
+        "name": "Cusco — Quechua",
+        "slug": "cusco_quechua"
+      },
+      {
+        "name": "Puno — Aymara",
+        "slug": "puno_aymara"
+      },
+      {
+        "name": "Iquitos — Spanish",
+        "slug": "iquitos_spanish"
+      },
+      {
+        "name": "Amazonian regions — Indigenous languages",
+        "slug": "amazonian_regions_indigenous_languages"
+      }
+    ]
+  },
+  {
+    "name": "Philippines",
+    "slug": "philippines",
+    "variants": [
+      {
+        "name": "Manila — Filipino",
+        "slug": "manila_filipino"
+      },
+      {
+        "name": "Cebu — Cebuano",
+        "slug": "cebu_cebuano"
+      },
+      {
+        "name": "Davao — Filipino",
+        "slug": "davao_filipino"
+      },
+      {
+        "name": "Iloilo — Hiligaynon",
+        "slug": "iloilo_hiligaynon"
+      },
+      {
+        "name": "Baguio — Ilocano",
+        "slug": "baguio_ilocano"
+      },
+      {
+        "name": "Legazpi — Bicolano",
+        "slug": "legazpi_bicolano"
+      },
+      {
+        "name": "Zamboanga — Chavacano",
+        "slug": "zamboanga_chavacano"
+      },
+      {
+        "name": "Cotabato — Maguindanaon",
+        "slug": "cotabato_maguindanaon"
+      },
+      {
+        "name": "Manila — English",
+        "slug": "manila_english"
+      }
+    ]
+  },
+  {
+    "name": "Poland",
+    "slug": "poland",
+    "variants": [
+      {
+        "name": "Warsaw — Polish",
+        "slug": "warsaw_polish"
+      },
+      {
+        "name": "Kraków — Polish",
+        "slug": "kraków_polish"
+      },
+      {
+        "name": "Wrocław — Polish",
+        "slug": "wrocław_polish"
+      },
+      {
+        "name": "Poznań — Polish",
+        "slug": "poznań_polish"
+      },
+      {
+        "name": "Gdańsk — Polish",
+        "slug": "gdańsk_polish"
+      },
+      {
+        "name": "Katowice — Silesian",
+        "slug": "katowice_silesian"
+      },
+      {
+        "name": "Białystok — Polish",
+        "slug": "białystok_polish"
+      },
+      {
+        "name": "Warsaw — English",
+        "slug": "warsaw_english"
+      }
+    ]
+  },
+  {
+    "name": "Portugal",
+    "slug": "portugal",
+    "variants": [
+      {
+        "name": "Lisbon — Portuguese",
+        "slug": "lisbon_portuguese"
+      },
+      {
+        "name": "Porto — Portuguese",
+        "slug": "porto_portuguese"
+      },
+      {
+        "name": "Faro — Portuguese",
+        "slug": "faro_portuguese"
+      },
+      {
+        "name": "Braga — Portuguese",
+        "slug": "braga_portuguese"
+      },
+      {
+        "name": "Coimbra — Portuguese",
+        "slug": "coimbra_portuguese"
+      },
+      {
+        "name": "Miranda do Douro — Mirandese",
+        "slug": "miranda_do_douro_mirandese"
+      },
+      {
+        "name": "Lisbon — English",
+        "slug": "lisbon_english"
+      },
+      {
+        "name": "Madeira — Portuguese",
+        "slug": "madeira_portuguese"
+      }
+    ]
+  },
+  {
+    "name": "Qatar",
+    "slug": "qatar",
+    "variants": [
+      {
+        "name": "Doha — Arabic",
+        "slug": "doha_arabic"
+      },
+      {
+        "name": "Al Rayyan — Arabic",
+        "slug": "al_rayyan_arabic"
+      },
+      {
+        "name": "Al Wakrah — Arabic",
+        "slug": "al_wakrah_arabic"
+      },
+      {
+        "name": "Al Khor — Arabic",
+        "slug": "al_khor_arabic"
+      },
+      {
+        "name": "Lusail — Arabic",
+        "slug": "lusail_arabic"
+      },
+      {
+        "name": "Doha — English",
+        "slug": "doha_english"
+      },
+      {
+        "name": "Doha — Urdu",
+        "slug": "doha_urdu"
+      },
+      {
+        "name": "Doha — Filipino",
+        "slug": "doha_filipino"
+      }
+    ]
+  },
+  {
+    "name": "Romania",
+    "slug": "romania",
+    "variants": [
+      {
+        "name": "Bucharest — Romanian",
+        "slug": "bucharest_romanian"
+      },
+      {
+        "name": "Cluj-Napoca — Romanian",
+        "slug": "cluj-napoca_romanian"
+      },
+      {
+        "name": "Timișoara — Romanian",
+        "slug": "timișoara_romanian"
+      },
+      {
+        "name": "Iași — Romanian",
+        "slug": "iași_romanian"
+      },
+      {
+        "name": "Constanța — Romanian",
+        "slug": "constanța_romanian"
+      },
+      {
+        "name": "Brașov — Romanian",
+        "slug": "brașov_romanian"
+      },
+      {
+        "name": "Székely Land — Hungarian",
+        "slug": "székely_land_hungarian"
+      },
+      {
+        "name": "Bucharest — English",
+        "slug": "bucharest_english"
+      }
+    ]
+  },
+  {
+    "name": "Russia",
+    "slug": "russia",
+    "variants": [
+      {
+        "name": "Moscow — Russian",
+        "slug": "moscow_russian"
+      },
+      {
+        "name": "Saint Petersburg — Russian",
+        "slug": "saint_petersburg_russian"
+      },
+      {
+        "name": "Novosibirsk — Russian",
+        "slug": "novosibirsk_russian"
+      },
+      {
+        "name": "Yekaterinburg — Russian",
+        "slug": "yekaterinburg_russian"
+      },
+      {
+        "name": "Kazan — Tatar",
+        "slug": "kazan_tatar"
+      },
+      {
+        "name": "Yakutsk — Yakut",
+        "slug": "yakutsk_yakut"
+      },
+      {
+        "name": "Vladivostok — Russian",
+        "slug": "vladivostok_russian"
+      },
+      {
+        "name": "Grozny — Chechen",
+        "slug": "grozny_chechen"
+      },
+      {
+        "name": "Moscow — English",
+        "slug": "moscow_english"
+      }
+    ]
+  },
+  {
+    "name": "Rwanda",
+    "slug": "rwanda",
+    "variants": [
+      {
+        "name": "Kigali — Kinyarwanda",
+        "slug": "kigali_kinyarwanda"
+      },
+      {
+        "name": "Kigali — English",
+        "slug": "kigali_english"
+      },
+      {
+        "name": "Huye — Kinyarwanda",
+        "slug": "huye_kinyarwanda"
+      },
+      {
+        "name": "Musanze — Kinyarwanda",
+        "slug": "musanze_kinyarwanda"
+      },
+      {
+        "name": "Rubavu — Kinyarwanda",
+        "slug": "rubavu_kinyarwanda"
+      },
+      {
+        "name": "Nyagatare — Kinyarwanda",
+        "slug": "nyagatare_kinyarwanda"
+      },
+      {
+        "name": "Kigali — French",
+        "slug": "kigali_french"
+      },
+      {
+        "name": "Kigali — Swahili",
+        "slug": "kigali_swahili"
+      }
+    ]
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "slug": "saint_kitts_and_nevis",
+    "variants": [
+      {
+        "name": "Basseterre — English",
+        "slug": "basseterre_english"
+      },
+      {
+        "name": "Charlestown — English",
+        "slug": "charlestown_english"
+      },
+      {
+        "name": "Dieppe Bay — English",
+        "slug": "dieppe_bay_english"
+      },
+      {
+        "name": "Sandy Point — English",
+        "slug": "sandy_point_english"
+      },
+      {
+        "name": "Gingerland — English",
+        "slug": "gingerland_english"
+      },
+      {
+        "name": "St. Kitts — English",
+        "slug": "st_kitts_english"
+      },
+      {
+        "name": "Nevis — English",
+        "slug": "nevis_english"
+      },
+      {
+        "name": "St. Kitts — St. Kitts Creole",
+        "slug": "st_kitts_st_kitts_creole"
+      }
+    ]
+  },
+  {
+    "name": "Saint Lucia",
+    "slug": "saint_lucia",
+    "variants": [
+      {
+        "name": "Castries — English",
+        "slug": "castries_english"
+      },
+      {
+        "name": "Soufrière — English",
+        "slug": "soufrière_english"
+      },
+      {
+        "name": "Vieux Fort — English",
+        "slug": "vieux_fort_english"
+      },
+      {
+        "name": "Gros Islet — English",
+        "slug": "gros_islet_english"
+      },
+      {
+        "name": "Dennery — English",
+        "slug": "dennery_english"
+      },
+      {
+        "name": "Micoud — English",
+        "slug": "micoud_english"
+      },
+      {
+        "name": "Castries — Saint Lucian Creole",
+        "slug": "castries_saint_lucian_creole"
+      },
+      {
+        "name": "Vieux Fort — Saint Lucian Creole",
+        "slug": "vieux_fort_saint_lucian_creole"
+      }
+    ]
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "slug": "saint_vincent_and_the_grenadines",
+    "variants": [
+      {
+        "name": "Kingstown — English",
+        "slug": "kingstown_english"
+      },
+      {
+        "name": "Arnos Vale — English",
+        "slug": "arnos_vale_english"
+      },
+      {
+        "name": "Calliaqua — English",
+        "slug": "calliaqua_english"
+      },
+      {
+        "name": "Bequia — English",
+        "slug": "bequia_english"
+      },
+      {
+        "name": "Georgetown — English",
+        "slug": "georgetown_english"
+      },
+      {
+        "name": "Mustique — English",
+        "slug": "mustique_english"
+      },
+      {
+        "name": "Kingstown — Vincentian Creole",
+        "slug": "kingstown_vincentian_creole"
+      }
+    ]
+  },
+  {
+    "name": "Samoa",
+    "slug": "samoa",
+    "variants": [
+      {
+        "name": "Apia — Samoan",
+        "slug": "apia_samoan"
+      },
+      {
+        "name": "Apia — English",
+        "slug": "apia_english"
+      },
+      {
+        "name": "Savaii — Samoan",
+        "slug": "savaii_samoan"
+      },
+      {
+        "name": "Salelologa — Samoan",
+        "slug": "salelologa_samoan"
+      },
+      {
+        "name": "Vaitele — Samoan",
+        "slug": "vaitele_samoan"
+      },
+      {
+        "name": "Falealili — Samoan",
+        "slug": "falealili_samoan"
+      },
+      {
+        "name": "Samoa — English",
+        "slug": "samoa_english"
+      }
+    ]
+  },
+  {
+    "name": "San Marino",
+    "slug": "san_marino",
+    "variants": [
+      {
+        "name": "San Marino City — Italian",
+        "slug": "san_marino_city_italian"
+      },
+      {
+        "name": "Serravalle — Italian",
+        "slug": "serravalle_italian"
+      },
+      {
+        "name": "Borgo Maggiore — Italian",
+        "slug": "borgo_maggiore_italian"
+      },
+      {
+        "name": "Domagnano — Italian",
+        "slug": "domagnano_italian"
+      },
+      {
+        "name": "Fiorentino — Italian",
+        "slug": "fiorentino_italian"
+      },
+      {
+        "name": "Acquaviva — Italian",
+        "slug": "acquaviva_italian"
+      },
+      {
+        "name": "San Marino — English",
+        "slug": "san_marino_english"
+      }
+    ]
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "slug": "são_tomé_and_príncipe",
+    "variants": [
+      {
+        "name": "São Tomé — Portuguese",
+        "slug": "são_tomé_portuguese"
+      },
+      {
+        "name": "Santo António — Portuguese",
+        "slug": "santo_antónio_portuguese"
+      },
+      {
+        "name": "Neves — Portuguese",
+        "slug": "neves_portuguese"
+      },
+      {
+        "name": "Santana — Portuguese",
+        "slug": "santana_portuguese"
+      },
+      {
+        "name": "Trindade — Portuguese",
+        "slug": "trindade_portuguese"
+      },
+      {
+        "name": "São Tomé — Forro Creole",
+        "slug": "são_tomé_forro_creole"
+      },
+      {
+        "name": "São Tomé — English",
+        "slug": "são_tomé_english"
+      },
+      {
+        "name": "Príncipe — Portuguese",
+        "slug": "príncipe_portuguese"
+      }
+    ]
+  },
+  {
+    "name": "Saudi Arabia",
+    "slug": "saudi_arabia",
+    "variants": [
+      {
+        "name": "Riyadh — Arabic",
+        "slug": "riyadh_arabic"
+      },
+      {
+        "name": "Jeddah — Arabic",
+        "slug": "jeddah_arabic"
+      },
+      {
+        "name": "Mecca — Arabic",
+        "slug": "mecca_arabic"
+      },
+      {
+        "name": "Medina — Arabic",
+        "slug": "medina_arabic"
+      },
+      {
+        "name": "Dammam — Arabic",
+        "slug": "dammam_arabic"
+      },
+      {
+        "name": "Eastern Province — Arabic",
+        "slug": "eastern_province_arabic"
+      },
+      {
+        "name": "Riyadh — English",
+        "slug": "riyadh_english"
+      },
+      {
+        "name": "Jeddah — English",
+        "slug": "jeddah_english"
+      },
+      {
+        "name": "Dhahran — Filipino",
+        "slug": "dhahran_filipino"
+      },
+      {
+        "name": "Riyadh — Urdu/Hindi",
+        "slug": "riyadh_urduhindi"
+      }
+    ]
+  },
+  {
+    "name": "Senegal",
+    "slug": "senegal",
+    "variants": [
+      {
+        "name": "Dakar — French",
+        "slug": "dakar_french"
+      },
+      {
+        "name": "Dakar — Wolof",
+        "slug": "dakar_wolof"
+      },
+      {
+        "name": "Thiès — Wolof",
+        "slug": "thiès_wolof"
+      },
+      {
+        "name": "Saint-Louis — French",
+        "slug": "saint-louis_french"
+      },
+      {
+        "name": "Touba — Wolof",
+        "slug": "touba_wolof"
+      },
+      {
+        "name": "Ziguinchor — Diola",
+        "slug": "ziguinchor_diola"
+      },
+      {
+        "name": "Tambacounda — Pulaar",
+        "slug": "tambacounda_pulaar"
+      },
+      {
+        "name": "Dakar — English",
+        "slug": "dakar_english"
+      }
+    ]
+  },
+  {
+    "name": "Serbia",
+    "slug": "serbia",
+    "variants": [
+      {
+        "name": "Belgrade — Serbian",
+        "slug": "belgrade_serbian"
+      },
+      {
+        "name": "Novi Sad — Serbian",
+        "slug": "novi_sad_serbian"
+      },
+      {
+        "name": "Niš — Serbian",
+        "slug": "niš_serbian"
+      },
+      {
+        "name": "Kragujevac — Serbian",
+        "slug": "kragujevac_serbian"
+      },
+      {
+        "name": "Subotica — Hungarian",
+        "slug": "subotica_hungarian"
+      },
+      {
+        "name": "Novi Pazar — Bosnian",
+        "slug": "novi_pazar_bosnian"
+      },
+      {
+        "name": "Bujanovac — Albanian",
+        "slug": "bujanovac_albanian"
+      },
+      {
+        "name": "Belgrade — English",
+        "slug": "belgrade_english"
+      }
+    ]
+  },
+  {
+    "name": "Seychelles",
+    "slug": "seychelles",
+    "variants": [
+      {
+        "name": "Victoria — English",
+        "slug": "victoria_english"
+      },
+      {
+        "name": "Victoria — Seychellois Creole",
+        "slug": "victoria_seychellois_creole"
+      },
+      {
+        "name": "Praslin — English",
+        "slug": "praslin_english"
+      },
+      {
+        "name": "La Digue — Seychellois Creole",
+        "slug": "la_digue_seychellois_creole"
+      },
+      {
+        "name": "Anse Royale — Seychellois Creole",
+        "slug": "anse_royale_seychellois_creole"
+      },
+      {
+        "name": "Beau Vallon — English",
+        "slug": "beau_vallon_english"
+      },
+      {
+        "name": "Victoria — French",
+        "slug": "victoria_french"
+      },
+      {
+        "name": "Seychelles — English",
+        "slug": "seychelles_english"
+      }
+    ]
+  },
+  {
+    "name": "Sierra Leone",
+    "slug": "sierra_leone",
+    "variants": [
+      {
+        "name": "Freetown — English",
+        "slug": "freetown_english"
+      },
+      {
+        "name": "Freetown — Krio",
+        "slug": "freetown_krio"
+      },
+      {
+        "name": "Bo — Mende",
+        "slug": "bo_mende"
+      },
+      {
+        "name": "Kenema — Mende",
+        "slug": "kenema_mende"
+      },
+      {
+        "name": "Makeni — Temne",
+        "slug": "makeni_temne"
+      },
+      {
+        "name": "Koidu — Kono",
+        "slug": "koidu_kono"
+      }
+    ]
+  },
+  {
+    "name": "Singapore",
+    "slug": "singapore",
+    "variants": [
+      {
+        "name": "Singapore — English",
+        "slug": "singapore_english"
+      },
+      {
+        "name": "Singapore — Mandarin",
+        "slug": "singapore_mandarin"
+      },
+      {
+        "name": "Singapore — Malay",
+        "slug": "singapore_malay"
+      },
+      {
+        "name": "Singapore — Tamil",
+        "slug": "singapore_tamil"
+      },
+      {
+        "name": "Singapore — Singlish",
+        "slug": "singapore_singlish"
+      },
+      {
+        "name": "Singapore — Hokkien",
+        "slug": "singapore_hokkien"
+      }
+    ]
+  },
+  {
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "variants": [
+      {
+        "name": "Bratislava — Slovak",
+        "slug": "bratislava_slovak"
+      },
+      {
+        "name": "Košice — Slovak",
+        "slug": "košice_slovak"
+      },
+      {
+        "name": "Prešov — Slovak",
+        "slug": "prešov_slovak"
+      },
+      {
+        "name": "Žilina — Slovak",
+        "slug": "žilina_slovak"
+      },
+      {
+        "name": "Banská Bystrica — Slovak",
+        "slug": "banská_bystrica_slovak"
+      },
+      {
+        "name": "Komárno — Hungarian",
+        "slug": "komárno_hungarian"
+      },
+      {
+        "name": "Bratislava — English",
+        "slug": "bratislava_english"
+      },
+      {
+        "name": "Eastern Slovakia — Rusyn",
+        "slug": "eastern_slovakia_rusyn"
+      }
+    ]
+  },
+  {
+    "name": "Slovenia",
+    "slug": "slovenia",
+    "variants": [
+      {
+        "name": "Ljubljana — Slovene",
+        "slug": "ljubljana_slovene"
+      },
+      {
+        "name": "Maribor — Slovene",
+        "slug": "maribor_slovene"
+      },
+      {
+        "name": "Celje — Slovene",
+        "slug": "celje_slovene"
+      },
+      {
+        "name": "Koper — Slovene",
+        "slug": "koper_slovene"
+      },
+      {
+        "name": "Novo Mesto — Slovene",
+        "slug": "novo_mesto_slovene"
+      },
+      {
+        "name": "Murska Sobota — Hungarian",
+        "slug": "murska_sobota_hungarian"
+      },
+      {
+        "name": "Koper/Capodistria — Italian",
+        "slug": "kopercapodistria_italian"
+      },
+      {
+        "name": "Ljubljana — English",
+        "slug": "ljubljana_english"
+      }
+    ]
+  },
+  {
+    "name": "Solomon Islands",
+    "slug": "solomon_islands",
+    "variants": [
+      {
+        "name": "Honiara — English",
+        "slug": "honiara_english"
+      },
+      {
+        "name": "Honiara — Pijin",
+        "slug": "honiara_pijin"
+      },
+      {
+        "name": "Auki — Pijin",
+        "slug": "auki_pijin"
+      },
+      {
+        "name": "Gizo — English",
+        "slug": "gizo_english"
+      },
+      {
+        "name": "Kirakira — Pijin",
+        "slug": "kirakira_pijin"
+      },
+      {
+        "name": "Munda — English",
+        "slug": "munda_english"
+      },
+      {
+        "name": "Lata — Pijin",
+        "slug": "lata_pijin"
+      }
+    ]
+  },
+  {
+    "name": "Somalia",
+    "slug": "somalia",
+    "variants": [
+      {
+        "name": "Mogadishu — Somali",
+        "slug": "mogadishu_somali"
+      },
+      {
+        "name": "Hargeisa — Somali",
+        "slug": "hargeisa_somali"
+      },
+      {
+        "name": "Kismayo — Somali",
+        "slug": "kismayo_somali"
+      },
+      {
+        "name": "Bosaso — Somali",
+        "slug": "bosaso_somali"
+      },
+      {
+        "name": "Berbera — Somali",
+        "slug": "berbera_somali"
+      },
+      {
+        "name": "Mogadishu — Arabic",
+        "slug": "mogadishu_arabic"
+      },
+      {
+        "name": "Mogadishu — English",
+        "slug": "mogadishu_english"
+      },
+      {
+        "name": "Somaliland — English",
+        "slug": "somaliland_english"
+      }
+    ]
+  },
+  {
+    "name": "South Africa",
+    "slug": "south_africa",
+    "variants": [
+      {
+        "name": "Johannesburg — English",
+        "slug": "johannesburg_english"
+      },
+      {
+        "name": "Cape Town — English",
+        "slug": "cape_town_english"
+      },
+      {
+        "name": "Durban — English",
+        "slug": "durban_english"
+      },
+      {
+        "name": "Pretoria — Afrikaans",
+        "slug": "pretoria_afrikaans"
+      },
+      {
+        "name": "Soweto — Zulu",
+        "slug": "soweto_zulu"
+      },
+      {
+        "name": "Bloemfontein — Sesotho",
+        "slug": "bloemfontein_sesotho"
+      },
+      {
+        "name": "Port Elizabeth — Xhosa",
+        "slug": "port_elizabeth_xhosa"
+      },
+      {
+        "name": "East London — Xhosa",
+        "slug": "east_london_xhosa"
+      },
+      {
+        "name": "Polokwane — Sepedi",
+        "slug": "polokwane_sepedi"
+      },
+      {
+        "name": "Nelspruit — Siswati",
+        "slug": "nelspruit_siswati"
+      },
+      {
+        "name": "Kimberley — Tswana",
+        "slug": "kimberley_tswana"
+      },
+      {
+        "name": "Johannesburg — Afrikaans",
+        "slug": "johannesburg_afrikaans"
+      }
+    ]
+  },
+  {
+    "name": "South Korea",
+    "slug": "south_korea",
+    "variants": [
+      {
+        "name": "Seoul — Korean",
+        "slug": "seoul_korean"
+      },
+      {
+        "name": "Busan — Korean",
+        "slug": "busan_korean"
+      },
+      {
+        "name": "Incheon — Korean",
+        "slug": "incheon_korean"
+      },
+      {
+        "name": "Daegu — Korean",
+        "slug": "daegu_korean"
+      },
+      {
+        "name": "Daejeon — Korean",
+        "slug": "daejeon_korean"
+      },
+      {
+        "name": "Gwangju — Korean",
+        "slug": "gwangju_korean"
+      },
+      {
+        "name": "Ulsan — Korean",
+        "slug": "ulsan_korean"
+      },
+      {
+        "name": "Jeju — Korean",
+        "slug": "jeju_korean"
+      },
+      {
+        "name": "Seoul — English",
+        "slug": "seoul_english"
+      },
+      {
+        "name": "Busan — English",
+        "slug": "busan_english"
+      }
+    ]
+  },
+  {
+    "name": "South Sudan",
+    "slug": "south_sudan",
+    "variants": [
+      {
+        "name": "Juba — English",
+        "slug": "juba_english"
+      },
+      {
+        "name": "Juba — Arabic",
+        "slug": "juba_arabic"
+      },
+      {
+        "name": "Wau — Dinka",
+        "slug": "wau_dinka"
+      },
+      {
+        "name": "Malakal — Nuer",
+        "slug": "malakal_nuer"
+      },
+      {
+        "name": "Yei — Bari",
+        "slug": "yei_bari"
+      },
+      {
+        "name": "Torit — Lotuko",
+        "slug": "torit_lotuko"
+      },
+      {
+        "name": "Juba — Juba Arabic",
+        "slug": "juba_juba_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Spain",
+    "slug": "spain",
+    "variants": [
+      {
+        "name": "Madrid — Spanish",
+        "slug": "madrid_spanish"
+      },
+      {
+        "name": "Barcelona — Catalan",
+        "slug": "barcelona_catalan"
+      },
+      {
+        "name": "Valencia — Spanish",
+        "slug": "valencia_spanish"
+      },
+      {
+        "name": "Seville — Spanish",
+        "slug": "seville_spanish"
+      },
+      {
+        "name": "Bilbao — Basque",
+        "slug": "bilbao_basque"
+      },
+      {
+        "name": "Santiago de Compostela — Galician",
+        "slug": "santiago_de_compostela_galician"
+      },
+      {
+        "name": "Las Palmas — Spanish",
+        "slug": "las_palmas_spanish"
+      },
+      {
+        "name": "Palma de Mallorca — Catalan",
+        "slug": "palma_de_mallorca_catalan"
+      },
+      {
+        "name": "Madrid — English",
+        "slug": "madrid_english"
+      },
+      {
+        "name": "Barcelona — English",
+        "slug": "barcelona_english"
+      }
+    ]
+  },
+  {
+    "name": "Sri Lanka",
+    "slug": "sri_lanka",
+    "variants": [
+      {
+        "name": "Colombo — Sinhala",
+        "slug": "colombo_sinhala"
+      },
+      {
+        "name": "Jaffna — Tamil",
+        "slug": "jaffna_tamil"
+      },
+      {
+        "name": "Kandy — Sinhala",
+        "slug": "kandy_sinhala"
+      },
+      {
+        "name": "Galle — Sinhala",
+        "slug": "galle_sinhala"
+      },
+      {
+        "name": "Batticaloa — Tamil",
+        "slug": "batticaloa_tamil"
+      },
+      {
+        "name": "Trincomalee — Tamil",
+        "slug": "trincomalee_tamil"
+      },
+      {
+        "name": "Colombo — English",
+        "slug": "colombo_english"
+      },
+      {
+        "name": "Negombo — English",
+        "slug": "negombo_english"
+      }
+    ]
+  },
+  {
+    "name": "Sudan",
+    "slug": "sudan",
+    "variants": [
+      {
+        "name": "Khartoum — Arabic",
+        "slug": "khartoum_arabic"
+      },
+      {
+        "name": "Omdurman — Arabic",
+        "slug": "omdurman_arabic"
+      },
+      {
+        "name": "Port Sudan — Arabic",
+        "slug": "port_sudan_arabic"
+      },
+      {
+        "name": "Kassala — Beja",
+        "slug": "kassala_beja"
+      },
+      {
+        "name": "Nyala — Fur",
+        "slug": "nyala_fur"
+      },
+      {
+        "name": "El Fasher — Zaghawa",
+        "slug": "el_fasher_zaghawa"
+      },
+      {
+        "name": "Khartoum — English",
+        "slug": "khartoum_english"
+      },
+      {
+        "name": "El Obeid — Arabic",
+        "slug": "el_obeid_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Suriname",
+    "slug": "suriname",
+    "variants": [
+      {
+        "name": "Paramaribo — Dutch",
+        "slug": "paramaribo_dutch"
+      },
+      {
+        "name": "Paramaribo — Sranan Tongo",
+        "slug": "paramaribo_sranan_tongo"
+      },
+      {
+        "name": "Nieuw Nickerie — Hindi",
+        "slug": "nieuw_nickerie_hindi"
+      },
+      {
+        "name": "Lelydorp — Javanese",
+        "slug": "lelydorp_javanese"
+      },
+      {
+        "name": "Moengo — Saamakatongo",
+        "slug": "moengo_saamakatongo"
+      },
+      {
+        "name": "Paramaribo — English",
+        "slug": "paramaribo_english"
+      },
+      {
+        "name": "Brokopondo — Ndyuka",
+        "slug": "brokopondo_ndyuka"
+      },
+      {
+        "name": "Albina — Saamakatongo",
+        "slug": "albina_saamakatongo"
+      }
+    ]
+  },
+  {
+    "name": "Sweden",
+    "slug": "sweden",
+    "variants": [
+      {
+        "name": "Stockholm — Swedish",
+        "slug": "stockholm_swedish"
+      },
+      {
+        "name": "Gothenburg — Swedish",
+        "slug": "gothenburg_swedish"
+      },
+      {
+        "name": "Malmö — Swedish",
+        "slug": "malmö_swedish"
+      },
+      {
+        "name": "Uppsala — Swedish",
+        "slug": "uppsala_swedish"
+      },
+      {
+        "name": "Luleå — Swedish",
+        "slug": "luleå_swedish"
+      },
+      {
+        "name": "Kiruna — Sámi",
+        "slug": "kiruna_sámi"
+      },
+      {
+        "name": "Stockholm — English",
+        "slug": "stockholm_english"
+      },
+      {
+        "name": "Malmö — Arabic",
+        "slug": "malmö_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Switzerland",
+    "slug": "switzerland",
+    "variants": [
+      {
+        "name": "Zurich — German",
+        "slug": "zurich_german"
+      },
+      {
+        "name": "Geneva — French",
+        "slug": "geneva_french"
+      },
+      {
+        "name": "Basel — German",
+        "slug": "basel_german"
+      },
+      {
+        "name": "Lugano — Italian",
+        "slug": "lugano_italian"
+      },
+      {
+        "name": "Bern — German",
+        "slug": "bern_german"
+      },
+      {
+        "name": "Lausanne — French",
+        "slug": "lausanne_french"
+      },
+      {
+        "name": "Fribourg — French",
+        "slug": "fribourg_french"
+      },
+      {
+        "name": "Chur — Romansh",
+        "slug": "chur_romansh"
+      },
+      {
+        "name": "Zurich — English",
+        "slug": "zurich_english"
+      },
+      {
+        "name": "Geneva — English",
+        "slug": "geneva_english"
+      }
+    ]
+  },
+  {
+    "name": "Syria",
+    "slug": "syria",
+    "variants": [
+      {
+        "name": "Damascus — Arabic",
+        "slug": "damascus_arabic"
+      },
+      {
+        "name": "Aleppo — Arabic",
+        "slug": "aleppo_arabic"
+      },
+      {
+        "name": "Homs — Arabic",
+        "slug": "homs_arabic"
+      },
+      {
+        "name": "Latakia — Arabic",
+        "slug": "latakia_arabic"
+      },
+      {
+        "name": "Qamishli — Kurdish",
+        "slug": "qamishli_kurdish"
+      },
+      {
+        "name": "Sweida — Arabic",
+        "slug": "sweida_arabic"
+      },
+      {
+        "name": "Damascus — English",
+        "slug": "damascus_english"
+      },
+      {
+        "name": "Tartus — Arabic",
+        "slug": "tartus_arabic"
+      }
+    ]
+  },
+  {
+    "name": "Taiwan",
+    "slug": "taiwan",
+    "variants": [
+      {
+        "name": "Taipei — Mandarin",
+        "slug": "taipei_mandarin"
+      },
+      {
+        "name": "Kaohsiung — Mandarin",
+        "slug": "kaohsiung_mandarin"
+      },
+      {
+        "name": "Taichung — Mandarin",
+        "slug": "taichung_mandarin"
+      },
+      {
+        "name": "Tainan — Taiwanese Hokkien",
+        "slug": "tainan_taiwanese_hokkien"
+      },
+      {
+        "name": "Hualien — Mandarin",
+        "slug": "hualien_mandarin"
+      },
+      {
+        "name": "Taitung — Amis",
+        "slug": "taitung_amis"
+      },
+      {
+        "name": "Taipei — English",
+        "slug": "taipei_english"
+      },
+      {
+        "name": "New Taipei — Hakka",
+        "slug": "new_taipei_hakka"
+      }
+    ]
+  },
+  {
+    "name": "Tajikistan",
+    "slug": "tajikistan",
+    "variants": [
+      {
+        "name": "Dushanbe — Tajik",
+        "slug": "dushanbe_tajik"
+      },
+      {
+        "name": "Khujand — Tajik",
+        "slug": "khujand_tajik"
+      },
+      {
+        "name": "Kulob — Tajik",
+        "slug": "kulob_tajik"
+      },
+      {
+        "name": "Dushanbe — Russian",
+        "slug": "dushanbe_russian"
+      },
+      {
+        "name": "Khorugh — Shughni",
+        "slug": "khorugh_shughni"
+      },
+      {
+        "name": "Bokhtar — Tajik",
+        "slug": "bokhtar_tajik"
+      },
+      {
+        "name": "Dushanbe — English",
+        "slug": "dushanbe_english"
+      },
+      {
+        "name": "Khujand — Russian",
+        "slug": "khujand_russian"
+      }
+    ]
+  },
+  {
+    "name": "Tanzania",
+    "slug": "tanzania",
+    "variants": [
+      {
+        "name": "Dar es Salaam — Swahili",
+        "slug": "dar_es_salaam_swahili"
+      },
+      {
+        "name": "Zanzibar — Swahili",
+        "slug": "zanzibar_swahili"
+      },
+      {
+        "name": "Mwanza — Swahili",
+        "slug": "mwanza_swahili"
+      },
+      {
+        "name": "Arusha — Swahili",
+        "slug": "arusha_swahili"
+      },
+      {
+        "name": "Dodoma — Swahili",
+        "slug": "dodoma_swahili"
+      },
+      {
+        "name": "Mbeya — Nyakyusa",
+        "slug": "mbeya_nyakyusa"
+      },
+      {
+        "name": "Kigoma — Ha",
+        "slug": "kigoma_ha"
+      },
+      {
+        "name": "Dar es Salaam — English",
+        "slug": "dar_es_salaam_english"
+      }
+    ]
+  },
+  {
+    "name": "Thailand",
+    "slug": "thailand",
+    "variants": [
+      {
+        "name": "Bangkok — Thai",
+        "slug": "bangkok_thai"
+      },
+      {
+        "name": "Chiang Mai — Thai",
+        "slug": "chiang_mai_thai"
+      },
+      {
+        "name": "Phuket — Thai",
+        "slug": "phuket_thai"
+      },
+      {
+        "name": "Pattaya — Thai",
+        "slug": "pattaya_thai"
+      },
+      {
+        "name": "Isaan — Isaan",
+        "slug": "isaan_isaan"
+      },
+      {
+        "name": "Chiang Rai — Northern Thai",
+        "slug": "chiang_rai_northern_thai"
+      },
+      {
+        "name": "Southern Thailand — Southern Thai",
+        "slug": "southern_thailand_southern_thai"
+      },
+      {
+        "name": "Bangkok — English",
+        "slug": "bangkok_english"
+      }
+    ]
+  },
+  {
+    "name": "Timor-Leste",
+    "slug": "timor-leste",
+    "variants": [
+      {
+        "name": "Dili — Tetum",
+        "slug": "dili_tetum"
+      },
+      {
+        "name": "Dili — Portuguese",
+        "slug": "dili_portuguese"
+      },
+      {
+        "name": "Baucau — Tetum",
+        "slug": "baucau_tetum"
+      },
+      {
+        "name": "Same — Mambai",
+        "slug": "same_mambai"
+      },
+      {
+        "name": "Oecusse — Baikeno",
+        "slug": "oecusse_baikeno"
+      },
+      {
+        "name": "Suai — Tetum",
+        "slug": "suai_tetum"
+      },
+      {
+        "name": "Dili — English",
+        "slug": "dili_english"
+      },
+      {
+        "name": "Dili — Indonesian",
+        "slug": "dili_indonesian"
+      }
+    ]
+  },
+  {
+    "name": "Togo",
+    "slug": "togo",
+    "variants": [
+      {
+        "name": "Lomé — French",
+        "slug": "lomé_french"
+      },
+      {
+        "name": "Sokodé — Tem",
+        "slug": "sokodé_tem"
+      },
+      {
+        "name": "Kara — Kabyé",
+        "slug": "kara_kabyé"
+      },
+      {
+        "name": "Kpalimé — Ewe",
+        "slug": "kpalimé_ewe"
+      },
+      {
+        "name": "Dapaong — Moba",
+        "slug": "dapaong_moba"
+      },
+      {
+        "name": "Tsévié — Ewe",
+        "slug": "tsévié_ewe"
+      },
+      {
+        "name": "Lomé — Ewe",
+        "slug": "lomé_ewe"
+      },
+      {
+        "name": "Lomé — English",
+        "slug": "lomé_english"
+      }
+    ]
+  },
+  {
+    "name": "Tonga",
+    "slug": "tonga",
+    "variants": [
+      {
+        "name": "Nukuʻalofa — Tongan",
+        "slug": "nukuʻalofa_tongan"
+      },
+      {
+        "name": "Nukuʻalofa — English",
+        "slug": "nukuʻalofa_english"
+      },
+      {
+        "name": "Neiafu — Tongan",
+        "slug": "neiafu_tongan"
+      },
+      {
+        "name": "Haʻapai — Tongan",
+        "slug": "haʻapai_tongan"
+      },
+      {
+        "name": "'Eua — Tongan",
+        "slug": "eua_tongan"
+      },
+      {
+        "name": "Niuatoputapu — Tongan",
+        "slug": "niuatoputapu_tongan"
+      }
+    ]
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "slug": "trinidad_and_tobago",
+    "variants": [
+      {
+        "name": "Port of Spain — English",
+        "slug": "port_of_spain_english"
+      },
+      {
+        "name": "San Fernando — English",
+        "slug": "san_fernando_english"
+      },
+      {
+        "name": "Arima — English",
+        "slug": "arima_english"
+      },
+      {
+        "name": "Scarborough — English",
+        "slug": "scarborough_english"
+      },
+      {
+        "name": "Chaguanas — English",
+        "slug": "chaguanas_english"
+      },
+      {
+        "name": "Point Fortin — English",
+        "slug": "point_fortin_english"
+      },
+      {
+        "name": "Port of Spain — Trinidadian Creole",
+        "slug": "port_of_spain_trinidadian_creole"
+      },
+      {
+        "name": "Tobago — Trinidadian Creole",
+        "slug": "tobago_trinidadian_creole"
+      }
+    ]
+  },
+  {
+    "name": "Tunisia",
+    "slug": "tunisia",
+    "variants": [
+      {
+        "name": "Tunis — Arabic",
+        "slug": "tunis_arabic"
+      },
+      {
+        "name": "Sfax — Arabic",
+        "slug": "sfax_arabic"
+      },
+      {
+        "name": "Sousse — Arabic",
+        "slug": "sousse_arabic"
+      },
+      {
+        "name": "Kairouan — Arabic",
+        "slug": "kairouan_arabic"
+      },
+      {
+        "name": "Bizerte — Arabic",
+        "slug": "bizerte_arabic"
+      },
+      {
+        "name": "Djerba — Berber",
+        "slug": "djerba_berber"
+      },
+      {
+        "name": "Tunis — French",
+        "slug": "tunis_french"
+      },
+      {
+        "name": "Tunis — English",
+        "slug": "tunis_english"
+      }
+    ]
+  },
+  {
+    "name": "Turkey",
+    "slug": "turkey",
+    "variants": [
+      {
+        "name": "Istanbul — Turkish",
+        "slug": "istanbul_turkish"
+      },
+      {
+        "name": "Ankara — Turkish",
+        "slug": "ankara_turkish"
+      },
+      {
+        "name": "Izmir — Turkish",
+        "slug": "izmir_turkish"
+      },
+      {
+        "name": "Antalya — Turkish",
+        "slug": "antalya_turkish"
+      },
+      {
+        "name": "Diyarbakır — Kurdish",
+        "slug": "diyarbakır_kurdish"
+      },
+      {
+        "name": "Trabzon — Turkish",
+        "slug": "trabzon_turkish"
+      },
+      {
+        "name": "Bursa — Turkish",
+        "slug": "bursa_turkish"
+      },
+      {
+        "name": "Istanbul — English",
+        "slug": "istanbul_english"
+      }
+    ]
+  },
+  {
+    "name": "Turkmenistan",
+    "slug": "turkmenistan",
+    "variants": [
+      {
+        "name": "Ashgabat — Turkmen",
+        "slug": "ashgabat_turkmen"
+      },
+      {
+        "name": "Mary — Turkmen",
+        "slug": "mary_turkmen"
+      },
+      {
+        "name": "Turkmenabat — Turkmen",
+        "slug": "turkmenabat_turkmen"
+      },
+      {
+        "name": "Dashoguz — Turkmen",
+        "slug": "dashoguz_turkmen"
+      },
+      {
+        "name": "Balkanabat — Turkmen",
+        "slug": "balkanabat_turkmen"
+      },
+      {
+        "name": "Ashgabat — Russian",
+        "slug": "ashgabat_russian"
+      },
+      {
+        "name": "Ashgabat — English",
+        "slug": "ashgabat_english"
+      },
+      {
+        "name": "Turkmenistan — English",
+        "slug": "turkmenistan_english"
+      }
+    ]
+  },
+  {
+    "name": "Tuvalu",
+    "slug": "tuvalu",
+    "variants": [
+      {
+        "name": "Funafuti — Tuvaluan",
+        "slug": "funafuti_tuvaluan"
+      },
+      {
+        "name": "Funafuti — English",
+        "slug": "funafuti_english"
+      },
+      {
+        "name": "Vaitupu — Tuvaluan",
+        "slug": "vaitupu_tuvaluan"
+      },
+      {
+        "name": "Nukufetau — Tuvaluan",
+        "slug": "nukufetau_tuvaluan"
+      },
+      {
+        "name": "Nanumea — Tuvaluan",
+        "slug": "nanumea_tuvaluan"
+      },
+      {
+        "name": "Nui — Tuvaluan",
+        "slug": "nui_tuvaluan"
+      },
+      {
+        "name": "Tuvalu — English",
+        "slug": "tuvalu_english"
+      }
+    ]
+  },
+  {
+    "name": "Uganda",
+    "slug": "uganda",
+    "variants": [
+      {
+        "name": "Kampala — English",
+        "slug": "kampala_english"
+      },
+      {
+        "name": "Kampala — Luganda",
+        "slug": "kampala_luganda"
+      },
+      {
+        "name": "Gulu — Acholi",
+        "slug": "gulu_acholi"
+      },
+      {
+        "name": "Mbarara — Runyankore",
+        "slug": "mbarara_runyankore"
+      },
+      {
+        "name": "Jinja — Lusoga",
+        "slug": "jinja_lusoga"
+      },
+      {
+        "name": "Fort Portal — Rutooro",
+        "slug": "fort_portal_rutooro"
+      },
+      {
+        "name": "Arua — Lugbara",
+        "slug": "arua_lugbara"
+      },
+      {
+        "name": "Soroti — Ateso",
+        "slug": "soroti_ateso"
+      }
+    ]
+  },
+  {
+    "name": "Ukraine",
+    "slug": "ukraine",
+    "variants": [
+      {
+        "name": "Kyiv — Ukrainian",
+        "slug": "kyiv_ukrainian"
+      },
+      {
+        "name": "Lviv — Ukrainian",
+        "slug": "lviv_ukrainian"
+      },
+      {
+        "name": "Odesa — Ukrainian",
+        "slug": "odesa_ukrainian"
+      },
+      {
+        "name": "Kharkiv — Ukrainian",
+        "slug": "kharkiv_ukrainian"
+      },
+      {
+        "name": "Dnipro — Ukrainian",
+        "slug": "dnipro_ukrainian"
+      },
+      {
+        "name": "Donetsk — Russian",
+        "slug": "donetsk_russian"
+      },
+      {
+        "name": "Crimea — Russian",
+        "slug": "crimea_russian"
+      },
+      {
+        "name": "Zakarpattia — Hungarian",
+        "slug": "zakarpattia_hungarian"
+      },
+      {
+        "name": "Kyiv — English",
+        "slug": "kyiv_english"
+      }
+    ]
+  },
+  {
+    "name": "United Arab Emirates",
+    "slug": "united_arab_emirates",
+    "variants": [
+      {
+        "name": "Dubai — Arabic",
+        "slug": "dubai_arabic"
+      },
+      {
+        "name": "Abu Dhabi — Arabic",
+        "slug": "abu_dhabi_arabic"
+      },
+      {
+        "name": "Sharjah — Arabic",
+        "slug": "sharjah_arabic"
+      },
+      {
+        "name": "Ajman — Arabic",
+        "slug": "ajman_arabic"
+      },
+      {
+        "name": "Ras Al Khaimah — Arabic",
+        "slug": "ras_al_khaimah_arabic"
+      },
+      {
+        "name": "Dubai — English",
+        "slug": "dubai_english"
+      },
+      {
+        "name": "Abu Dhabi — English",
+        "slug": "abu_dhabi_english"
+      },
+      {
+        "name": "Dubai — Hindi/Urdu",
+        "slug": "dubai_hindiurdu"
+      },
+      {
+        "name": "Dubai — Filipino",
+        "slug": "dubai_filipino"
+      },
+      {
+        "name": "Sharjah — Malayalam",
+        "slug": "sharjah_malayalam"
+      }
+    ]
+  },
+  {
+    "name": "United Kingdom",
+    "slug": "united_kingdom",
+    "variants": [
+      {
+        "name": "London — English",
+        "slug": "london_english"
+      },
+      {
+        "name": "Edinburgh — English",
+        "slug": "edinburgh_english"
+      },
+      {
+        "name": "Cardiff — Welsh",
+        "slug": "cardiff_welsh"
+      },
+      {
+        "name": "Belfast — English",
+        "slug": "belfast_english"
+      },
+      {
+        "name": "Manchester — English",
+        "slug": "manchester_english"
+      },
+      {
+        "name": "Birmingham — English",
+        "slug": "birmingham_english"
+      },
+      {
+        "name": "Glasgow — Scots",
+        "slug": "glasgow_scots"
+      },
+      {
+        "name": "Inverness — Scottish Gaelic",
+        "slug": "inverness_scottish_gaelic"
+      },
+      {
+        "name": "Bangor — Welsh",
+        "slug": "bangor_welsh"
+      },
+      {
+        "name": "Liverpool — English",
+        "slug": "liverpool_english"
+      },
+      {
+        "name": "Newcastle — English",
+        "slug": "newcastle_english"
+      },
+      {
+        "name": "Cornwall — Cornish",
+        "slug": "cornwall_cornish"
+      }
+    ]
+  },
+  {
+    "name": "United States",
+    "slug": "united_states",
+    "variants": [
+      {
+        "name": "New York — English",
+        "slug": "new_york_english"
+      },
+      {
+        "name": "Los Angeles — English",
+        "slug": "los_angeles_english"
+      },
+      {
+        "name": "Chicago — English",
+        "slug": "chicago_english"
+      },
+      {
+        "name": "Miami — Spanish",
+        "slug": "miami_spanish"
+      },
+      {
+        "name": "Houston — English",
+        "slug": "houston_english"
+      },
+      {
+        "name": "San Francisco — English",
+        "slug": "san_francisco_english"
+      },
+      {
+        "name": "New Orleans — English",
+        "slug": "new_orleans_english"
+      },
+      {
+        "name": "Honolulu — Hawaiian",
+        "slug": "honolulu_hawaiian"
+      },
+      {
+        "name": "Puerto Rico — Spanish",
+        "slug": "puerto_rico_spanish"
+      },
+      {
+        "name": "Navajo Nation — Navajo",
+        "slug": "navajo_nation_navajo"
+      },
+      {
+        "name": "Alaska — Yupik",
+        "slug": "alaska_yupik"
+      },
+      {
+        "name": "South Texas — Tex-Mex",
+        "slug": "south_texas_tex-mex"
+      },
+      {
+        "name": "Louisiana — Cajun French",
+        "slug": "louisiana_cajun_french"
+      },
+      {
+        "name": "Maine — French",
+        "slug": "maine_french"
+      }
+    ]
+  },
+  {
+    "name": "Uruguay",
+    "slug": "uruguay",
+    "variants": [
+      {
+        "name": "Montevideo — Spanish",
+        "slug": "montevideo_spanish"
+      },
+      {
+        "name": "Salto — Spanish",
+        "slug": "salto_spanish"
+      },
+      {
+        "name": "Paysandú — Spanish",
+        "slug": "paysandú_spanish"
+      },
+      {
+        "name": "Rivera — Portuguese",
+        "slug": "rivera_portuguese"
+      },
+      {
+        "name": "Maldonado — Spanish",
+        "slug": "maldonado_spanish"
+      },
+      {
+        "name": "Colonia del Sacramento — Spanish",
+        "slug": "colonia_del_sacramento_spanish"
+      },
+      {
+        "name": "Melo — Spanish",
+        "slug": "melo_spanish"
+      },
+      {
+        "name": "Montevideo — English",
+        "slug": "montevideo_english"
+      }
+    ]
+  },
+  {
+    "name": "Uzbekistan",
+    "slug": "uzbekistan",
+    "variants": [
+      {
+        "name": "Tashkent — Uzbek",
+        "slug": "tashkent_uzbek"
+      },
+      {
+        "name": "Samarkand — Uzbek",
+        "slug": "samarkand_uzbek"
+      },
+      {
+        "name": "Bukhara — Uzbek",
+        "slug": "bukhara_uzbek"
+      },
+      {
+        "name": "Namangan — Uzbek",
+        "slug": "namangan_uzbek"
+      },
+      {
+        "name": "Nukus — Karakalpak",
+        "slug": "nukus_karakalpak"
+      },
+      {
+        "name": "Tashkent — Russian",
+        "slug": "tashkent_russian"
+      },
+      {
+        "name": "Fergana — Uzbek",
+        "slug": "fergana_uzbek"
+      },
+      {
+        "name": "Tashkent — English",
+        "slug": "tashkent_english"
+      }
+    ]
+  },
+  {
+    "name": "Vanuatu",
+    "slug": "vanuatu",
+    "variants": [
+      {
+        "name": "Port Vila — Bislama",
+        "slug": "port_vila_bislama"
+      },
+      {
+        "name": "Port Vila — English",
+        "slug": "port_vila_english"
+      },
+      {
+        "name": "Luganville — Bislama",
+        "slug": "luganville_bislama"
+      },
+      {
+        "name": "Malekula — Bislama",
+        "slug": "malekula_bislama"
+      },
+      {
+        "name": "Tanna — Bislama",
+        "slug": "tanna_bislama"
+      },
+      {
+        "name": "Pentecost — Sa",
+        "slug": "pentecost_sa"
+      },
+      {
+        "name": "Port Vila — French",
+        "slug": "port_vila_french"
+      },
+      {
+        "name": "Vanuatu — English",
+        "slug": "vanuatu_english"
+      }
+    ]
+  },
+  {
+    "name": "Vatican City",
+    "slug": "vatican_city",
+    "variants": [
+      {
+        "name": "Vatican City — Italian",
+        "slug": "vatican_city_italian"
+      },
+      {
+        "name": "Vatican City — Latin",
+        "slug": "vatican_city_latin"
+      },
+      {
+        "name": "Vatican City — English",
+        "slug": "vatican_city_english"
+      },
+      {
+        "name": "Vatican City — Spanish",
+        "slug": "vatican_city_spanish"
+      },
+      {
+        "name": "Vatican City — French",
+        "slug": "vatican_city_french"
+      },
+      {
+        "name": "Vatican City — German",
+        "slug": "vatican_city_german"
+      },
+      {
+        "name": "Vatican City — Polish",
+        "slug": "vatican_city_polish"
+      }
+    ]
+  },
+  {
+    "name": "Venezuela",
+    "slug": "venezuela",
+    "variants": [
+      {
+        "name": "Caracas — Spanish",
+        "slug": "caracas_spanish"
+      },
+      {
+        "name": "Maracaibo — Spanish",
+        "slug": "maracaibo_spanish"
+      },
+      {
+        "name": "Valencia — Spanish",
+        "slug": "valencia_spanish"
+      },
+      {
+        "name": "Barquisimeto — Spanish",
+        "slug": "barquisimeto_spanish"
+      },
+      {
+        "name": "Ciudad Guayana — Spanish",
+        "slug": "ciudad_guayana_spanish"
+      },
+      {
+        "name": "Mérida — Spanish",
+        "slug": "mérida_spanish"
+      },
+      {
+        "name": "Delta Amacuro — Warao",
+        "slug": "delta_amacuro_warao"
+      },
+      {
+        "name": "Amazonas — Yanomami",
+        "slug": "amazonas_yanomami"
+      },
+      {
+        "name": "Caracas — English",
+        "slug": "caracas_english"
+      }
+    ]
+  },
+  {
+    "name": "Vietnam",
+    "slug": "vietnam",
+    "variants": [
+      {
+        "name": "Hanoi — Vietnamese",
+        "slug": "hanoi_vietnamese"
+      },
+      {
+        "name": "Ho Chi Minh City — Vietnamese",
+        "slug": "ho_chi_minh_city_vietnamese"
+      },
+      {
+        "name": "Da Nang — Vietnamese",
+        "slug": "da_nang_vietnamese"
+      },
+      {
+        "name": "Hue — Vietnamese",
+        "slug": "hue_vietnamese"
+      },
+      {
+        "name": "Sapa — Hmong",
+        "slug": "sapa_hmong"
+      },
+      {
+        "name": "Central Highlands — Ede",
+        "slug": "central_highlands_ede"
+      },
+      {
+        "name": "Mekong Delta — Khmer",
+        "slug": "mekong_delta_khmer"
+      },
+      {
+        "name": "Hanoi — English",
+        "slug": "hanoi_english"
+      },
+      {
+        "name": "Ho Chi Minh City — English",
+        "slug": "ho_chi_minh_city_english"
+      }
+    ]
+  },
+  {
+    "name": "Yemen",
+    "slug": "yemen",
+    "variants": [
+      {
+        "name": "Sana'a — Arabic",
+        "slug": "sanaa_arabic"
+      },
+      {
+        "name": "Aden — Arabic",
+        "slug": "aden_arabic"
+      },
+      {
+        "name": "Taiz — Arabic",
+        "slug": "taiz_arabic"
+      },
+      {
+        "name": "Mukalla — Arabic",
+        "slug": "mukalla_arabic"
+      },
+      {
+        "name": "Socotra — Socotri",
+        "slug": "socotra_socotri"
+      },
+      {
+        "name": "Hadhramaut — Arabic",
+        "slug": "hadhramaut_arabic"
+      },
+      {
+        "name": "Sa'ada — Arabic",
+        "slug": "saada_arabic"
+      },
+      {
+        "name": "Sana'a — English",
+        "slug": "sanaa_english"
+      }
+    ]
+  },
+  {
+    "name": "Zambia",
+    "slug": "zambia",
+    "variants": [
+      {
+        "name": "Lusaka — English",
+        "slug": "lusaka_english"
+      },
+      {
+        "name": "Ndola — Bemba",
+        "slug": "ndola_bemba"
+      },
+      {
+        "name": "Kitwe — Bemba",
+        "slug": "kitwe_bemba"
+      },
+      {
+        "name": "Livingstone — Tonga",
+        "slug": "livingstone_tonga"
+      },
+      {
+        "name": "Chipata — Nyanja",
+        "slug": "chipata_nyanja"
+      },
+      {
+        "name": "Mongu — Lozi",
+        "slug": "mongu_lozi"
+      },
+      {
+        "name": "Kasama — Bemba",
+        "slug": "kasama_bemba"
+      },
+      {
+        "name": "Lusaka — Nyanja",
+        "slug": "lusaka_nyanja"
+      }
+    ]
+  },
+  {
+    "name": "Zimbabwe",
+    "slug": "zimbabwe",
+    "variants": [
+      {
+        "name": "Harare — English",
+        "slug": "harare_english"
+      },
+      {
+        "name": "Bulawayo — Ndebele",
+        "slug": "bulawayo_ndebele"
+      },
+      {
+        "name": "Mutare — Shona",
+        "slug": "mutare_shona"
+      },
+      {
+        "name": "Gweru — Shona",
+        "slug": "gweru_shona"
+      },
+      {
+        "name": "Masvingo — Shona",
+        "slug": "masvingo_shona"
+      },
+      {
+        "name": "Victoria Falls — Tonga",
+        "slug": "victoria_falls_tonga"
+      },
+      {
+        "name": "Kariba — Shona",
+        "slug": "kariba_shona"
+      },
+      {
+        "name": "Harare — Shona",
+        "slug": "harare_shona"
+      }
+    ]
+  },
+  {
+    "name": "Global",
+    "slug": "global",
+    "variants": []
+  }
+]

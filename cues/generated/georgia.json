@@ -1,0 +1,19 @@
+{
+  "region": "georgia",
+  "variant": null,
+  "cues": [
+    "daily structure includes work/school/rest days, observe Sunday as a day of rest",
+    "routine activities filmed at home, during commutes, in local markets",
+    "mealtime phrases like 'sakhli' (home) or 'khachapuri' (cheese bread) in Georgian",
+    "time markers such as 'morning', 'afternoon', 'evening' in local context",
+    "code-switching between Georgian and Russian or English in narration",
+    "subtitles often used for clarity, especially in mixed-language content",
+    "culturally sensitive filming, respecting privacy in public and private spaces",
+    "focus on mundane tasks like cooking, cleaning, shopping, and family interactions",
+    "use of local settings like cafes, parks, and churches for daily activities",
+    "silent vlogs may show daily life without narration, emphasizing visual storytelling"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:55:55+00:00"
+}

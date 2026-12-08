@@ -1,0 +1,19 @@
+{
+  "region": "france",
+  "variant": null,
+  "cues": [
+    "Weekday vs. weekend routines; school days vs. leisure",
+    "Common settings: home, public transport, local markets",
+    "Daily meals: 'petit déjeuner', 'déjeuner', 'dîner' mentions",
+    "Time markers: 'ce matin', 'cet après-midi', 'ce soir'",
+    "Filming norms: casual narration, occasional silence, subtitles",
+    "Privacy considerations: filming in public vs. private spaces",
+    "Routine activities: grocery shopping, commuting, family time",
+    "Cultural practices: Sunday family meals, Friday evening rituals",
+    "Use of local language phrases; code-switching with English",
+    "Mundane tasks: cleaning, cooking, daily errands"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:54:08+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "region": "kazakhstan",
+  "variant": null,
+  "cues": [
+    "daily structure: work/school/rest days, especially Sunday as a day off",
+    "routine activities: commuting to work/school, shopping at bazaars",
+    "common settings: home, local markets, parks, mosques",
+    "time markers: phrases like 'саламатсыз ба' (hello) in morning routines",
+    "mealtime phrases: 'ас болсын' (enjoy your meal) during lunch/dinner",
+    "platform norms: use of Kazakh/Russian code-switching in narration",
+    "silent vlogs less common; preference for narration or subtitles",
+    "cultural filming constraints: respect for privacy in public spaces",
+    "mundane routine: daily chores, family interactions, leisure activities",
+    "emphasis on community: interactions with neighbors or local vendors"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:17:30+00:00"
+}

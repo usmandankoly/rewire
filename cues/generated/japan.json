@@ -1,0 +1,19 @@
+{
+  "region": "japan",
+  "variant": null,
+  "cues": [
+    "shows daily work/school schedule, e.g., 'shukujitsu' (weekday)",
+    "includes home activities: cooking, cleaning, family time",
+    "features local commute: train stations, bus rides, walking",
+    "captures meals: breakfast, lunch, dinner with local food names",
+    "uses time markers: 'asa' (morning), 'hiru' (afternoon), 'ban' (evening)",
+    "documents shopping at local markets or convenience stores",
+    "includes cultural practices: visiting shrines, seasonal festivals",
+    "narration in Japanese with English subtitles or code-switching",
+    "maintains privacy norms: faces blurred, no personal identifiers",
+    "focus on mundane tasks: laundry, grocery shopping, daily chores"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:16:06+00:00"
+}

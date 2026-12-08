@@ -1,0 +1,19 @@
+{
+  "region": "iran",
+  "variant": null,
+  "cues": [
+    "Weekday vs. weekend activities; Friday as a rest day",
+    "Home settings: cooking, family interactions, daily chores",
+    "Commute scenes: public transport, walking in streets",
+    "Market visits: local bazaars, grocery shopping routines",
+    "Prayer times: mentions of Salat, mosque visits",
+    "Time markers: 'صبح' (morning), 'ظهر' (noon), 'شب' (night)",
+    "Meal phrases: 'ناهار' (lunch), 'شام' (dinner), 'صبحانه' (breakfast)",
+    "Use of Persian language with occasional English code-switching",
+    "Filming in public spaces respecting privacy norms",
+    "Focus on mundane tasks: laundry, cleaning, errands"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:11:11+00:00"
+}
