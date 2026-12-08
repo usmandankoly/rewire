@@ -2,7 +2,7 @@
 
 This file lists every file of the REWIRE data deposit, so that the deposit's completeness can be checked publicly without the personal data being public. It carries names, sizes, row counts and SHA-256 hashes only: no video identifier, transcript line or per-video value. The files released in the code repository itself, which do carry video identifiers, are listed under *Released in the code repository*.
 
-The complete deposit is held at **`<DATA_DOI>`** and was available to the journal's reviewers through a confidential review link. Access conditions are set at that repository.
+The complete deposit is held by the authors and is not published. The files that hold no video text are released in this repository (below); video text is not redistributed (see the README's Data section).
 
 - Files: 20908 (19276 of them transcripts, listed by folder below)
 - Total size: 5,147,958,579 bytes (5.15 GB); of which `RESTRICTED_personal_data/`: 5,087,642,613 bytes (5.09 GB)

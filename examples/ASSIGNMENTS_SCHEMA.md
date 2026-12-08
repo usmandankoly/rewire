@@ -3,9 +3,8 @@
 `assignments_example.csv` is SYNTHETIC: it was drawn by the study's own
 `rewire.design.assignments.draw` for the invented videos of `videos.csv`
 (`python -B examples/make_sample.py`). The study's real file,
-`artifacts/assignments.csv` (19,349 rows, one per sampled video), holds video
-identifiers and is in the data deposit only; its SHA-256 is in
-`data/DATA_INVENTORY.md`.
+`artifacts/assignments.csv` (19,349 rows, one per sampled video), is released
+in this repository; its SHA-256 is in `data/DATA_INVENTORY.md`.
 
 | Column | Type | Meaning |
 |---|---|---|

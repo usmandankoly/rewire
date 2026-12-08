@@ -154,14 +154,17 @@ The released study data that hold no video text are in this repository:
 | `tables/power.csv`, `tables/language_resource_by_stratum.csv` | the power calculation and the language-resource class of each stratum |
 | `docs/provenance/checks/` | the human manual speech and language check (free-text notes withheld) and the screener concordance check ([README](docs/provenance/checks/README.md)) |
 
-Video text is personal data under the study's ethics statement and is not in
-this repository. The full data deposit, at **`<DATA_DOI>`**, also holds the
-transcripts, the video metadata and the models' justifications under restricted
-access. [`data/DATA_INVENTORY.md`](data/DATA_INVENTORY.md) lists every file of
-that deposit with its size, row count and SHA-256, so anyone can check the
-deposit file by file.
+Video text (titles, descriptions, tags and transcripts) is personal data under
+the study's ethics statement and is not redistributed. The models'
+justifications can quote video text; they are provided by the corresponding
+author on request, for non-commercial research and without redistribution.
+[`data/DATA_INVENTORY.md`](data/DATA_INVENTORY.md) lists every file of the
+study's complete data holding, released or not, with its size, row count and
+SHA-256.
 
 ## Citation and licence
 
-Cite with [`CITATION.cff`](CITATION.cff). The code is released under the MIT
+This repository, code and released data together, is archived on Zenodo:
+[doi:10.5281/zenodo.24986673](https://doi.org/10.5281/zenodo.24986673). Cite
+with [`CITATION.cff`](CITATION.cff). The code is released under the MIT
 licence: see [`LICENSE`](LICENSE).
