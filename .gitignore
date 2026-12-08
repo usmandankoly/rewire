@@ -37,6 +37,7 @@ logs/
 models/
 sample/*
 !sample/final_sample.csv
+!sample/final_sample_manifest.csv
 examples/output/
 *.parquet
 *.xlsx
