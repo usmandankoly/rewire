@@ -1,0 +1,32 @@
+{
+ "output": "language_resource_by_stratum.csv",
+ "output_sha256": "0a27d29407fba410baa62f740b7ce28a8ff2dfb27b68e08c6769bb0a61cffab9",
+ "written_at": "2026-11-15T00:36:45+00:00",
+ "stage": "measures",
+ "inputs": [
+  {
+   "path": "measures/cfst.csv",
+   "sha256": "0ef3c1e3db5060615efafa0e917854f95f1a0e960115b14893654bbecab12160"
+  },
+  {
+   "path": "measures/language_resource.csv",
+   "sha256": "f3895c3bed4c8fa447684e6a873ec7f898e9be5bdea86b1d47ec7c5bd4f4163d"
+  },
+  {
+   "path": "measures/local_languages.csv",
+   "sha256": "3dadb09f31c45ceefb73334bca113dc6d48a986bbdd3fcc04ccfc02f2f01acbd"
+  }
+ ],
+ "settings": {},
+ "python": "3.12.3",
+ "machine": "aarch64",
+ "packages": {
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "pyarrow": "24.0.0",
+  "scipy": "1.18.1",
+  "tiktoken": "0.13.0",
+  "pyyaml": "6.0.3"
+ },
+ "uv_lock_sha256": "236b96f49e53c234b163834a587de3801cd9e834bcecf795af99f85a8eb34d71"
+}

@@ -1,0 +1,24 @@
+{
+ "output": "assignments.csv",
+ "output_sha256": "73323e439258d5b0f9b17b3eddb90fd25d201b23edd839bf47ec46c56368c4de",
+ "written_at": "2026-11-14T23:34:47+00:00",
+ "stage": "design",
+ "inputs": [
+  {
+   "path": "sample/final_sample.csv",
+   "sha256": "e2847d4512b7953ff1eac99825fb8e606cdd0927a5bb41e3cc019a420cbdbaf3"
+  }
+ ],
+ "settings": {},
+ "python": "3.12.3",
+ "machine": "aarch64",
+ "packages": {
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "pyarrow": "24.0.0",
+  "scipy": "1.18.1",
+  "tiktoken": "0.13.0",
+  "pyyaml": "6.0.3"
+ },
+ "uv_lock_sha256": "236b96f49e53c234b163834a587de3801cd9e834bcecf795af99f85a8eb34d71"
+}

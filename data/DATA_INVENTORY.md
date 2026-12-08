@@ -1,6 +1,6 @@
 # Data inventory
 
-This file lists every file of the REWIRE data deposit, so that the deposit's completeness can be checked publicly without the personal data being public. It carries names, sizes, row counts and SHA-256 hashes only: no video identifier, transcript line or per-video value.
+This file lists every file of the REWIRE data deposit, so that the deposit's completeness can be checked publicly without the personal data being public. It carries names, sizes, row counts and SHA-256 hashes only: no video identifier, transcript line or per-video value. The files released in the code repository itself, which do carry video identifiers, are listed under *Released in the code repository*.
 
 The complete deposit is held at **`<DATA_DOI>`** and was available to the journal's reviewers through a confidential review link. Access conditions are set at that repository.
 
@@ -1701,6 +1701,27 @@ Row counts: data rows (header excluded) for CSV and XLSX (all sheets), records f
 | `RESTRICTED_personal_data/data/raw/transcripts/positives/kenya/` | 347 | 2,223,422 | `d5f29bfd8bfe3bad1b048f161a6e630f38956cc35c45bb9a816f7eabe5d28630` |
 | `RESTRICTED_personal_data/data/raw/transcripts/positives/latvia/` | 232 | 2,803,662 | `304092a42bc5aadf487443ef223b02c9cd1fd0c324604bd618273009fe2b43e5` |
 | `RESTRICTED_personal_data/data/raw/transcripts/positives_extra/_probe/` | 1 | 26 | `5d7c84d827030d0a6a21812f5d084171ca7a4b67732dc3543065093fc95c0a99` |
+
+## Released in the code repository
+
+Since 8 December 2026 the files below are also held in the `rewire` GitHub repository, at the path given. They hold no video text: identifiers, labels and derived fields only. The copied files are byte-identical to their deposit counterparts (same SHA-256). The classification-record tables are extracted from the deposit's call logs and are not in the deposit; `artifacts/classification_records/README.md` describes the extraction and names each source log by its SHA-256.
+
+| Repository path | Deposit path | What it is | Bytes | Rows | SHA-256 |
+|---|---|---|---:|---:|---|
+| `sample/final_sample.csv` | `sample/final_sample.csv` | the final sample: one row per video, with stratum, reference decision, sampling order, retrieval status and arm | 2,972,204 | 19,349 | `e2847d4512b7953ff1eac99825fb8e606cdd0927a5bb41e3cc019a420cbdbaf3` |
+| `artifacts/assignments.csv` | `artifacts/assignments.csv` | wording and alternative-country assignment of every video | 881,369 | 19,349 | `73323e439258d5b0f9b17b3eddb90fd25d201b23edd839bf47ec46c56368c4de` |
+| `artifacts/assignments.csv.provenance.json` | `artifacts/assignments.csv.provenance.json` | provenance record of the assignments | 622 |  | `d7d5a587dc0b625f4dd1d58a6cc071961f37947f95818ea1453c5f7aff3a50d2` |
+| `tables/power.csv` | `tables/power.csv` | the power calculation | 839 | 6 | `ff275a5bb56409a74ff98acaf207db521241d895077f506ceae81b2e4525006b` |
+| `tables/power.csv.provenance.json` | `tables/power.csv.provenance.json` | provenance record of the power calculation | 613 |  | `6d0dd1159448eb6508a3e181c9eac1d26c6eb2c306c1046147499be92a8c92de` |
+| `tables/language_resource_by_stratum.csv` | `tables/language_resource_by_stratum.csv` | language-resource class (Joshi et al. 2020) of each stratum | 796 | 27 | `0a27d29407fba410baa62f740b7ce28a8ff2dfb27b68e08c6769bb0a61cffab9` |
+| `tables/language_resource_by_stratum.csv.provenance.json` | `tables/language_resource_by_stratum.csv.provenance.json` | provenance record of the language-resource table | 901 |  | `a94a3e76896517998ef4d8bb7d2ef9db03d936be59e32063e084a98429c64aee` |
+| `docs/provenance/checks/concordance_by_region.csv` | `RESTRICTED_personal_data/docs/provenance/checks/concordance_by_region.csv` | annotator agreement (agreement, kappa) by region; counts only | 61 | 1 | `4bd80375ec9bfec7023fdf06b0fe21a54e2da6e2c36d7d24d168745c6c523155` |
+| `artifacts/classification_records/deepseek-v4.1-flash.csv` | extracted from `RESTRICTED_personal_data/artifacts/calls_deepseek-v4.1-flash.jsonl` | classification records: prompt, wording, run, model, returned identifier, label, failure type | 22,315,631 | 194,993 | `230a6f7f4bc03aefa1badf39b8cf4f09ea62ab95aaf9519aa28af017b003968c` |
+| `artifacts/classification_records/gpt-4o-mini.csv` | extracted from `RESTRICTED_personal_data/artifacts/calls_gpt-4o-mini.jsonl` | classification records: prompt, wording, run, model, returned identifier, label, failure type | 19,676,179 | 195,051 | `eb98ca60330e4aa78033ea872fe76115bf4e1ce351eb8d09b1fc47db7e837d6a` |
+| `artifacts/classification_records/llama-3.3-70b.csv` | extracted from `RESTRICTED_personal_data/artifacts/calls_llama-3.3-70b.jsonl` | classification records: prompt, wording, run, model, returned identifier, label, failure type | 22,395,294 | 197,267 | `d859cd97c840f037c788489fe5953bf9706a5cbf6790f28563abc4f8725546e4` |
+| `artifacts/classification_records/qwen3.5-35b-a3b.csv` | extracted from `RESTRICTED_personal_data/artifacts/calls_qwen3.5-35b-a3b.jsonl` | classification records: prompt, wording, run, model, returned identifier, label, failure type | 20,873,677 | 206,330 | `e0c837e2f0116b4c798aaa0ea23e1a02fbb91cf2450162e0da74a2ec080110b3` |
+
+Already in the repository before this release: the CFₛₜ values and language-resource classes (`measures/`) and the freeze fingerprints of the analysis plan (`freeze/fingerprints.json`). No assertion-coding records exist: the assertion coder was budgeted for after the run and has not been run.
 
 ## Not in the deposit
 

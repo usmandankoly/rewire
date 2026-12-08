@@ -1,0 +1,24 @@
+{
+ "output": "power.csv",
+ "output_sha256": "ff275a5bb56409a74ff98acaf207db521241d895077f506ceae81b2e4525006b",
+ "written_at": "2026-11-15T00:59:15+00:00",
+ "stage": "design",
+ "inputs": [
+  {
+   "path": "config/analysis.yaml",
+   "sha256": "5352de6bd95351678929486d91d3d7571a7a793d5a141ea2f51c3e24d3cb1e4b"
+  }
+ ],
+ "settings": {},
+ "python": "3.12.3",
+ "machine": "aarch64",
+ "packages": {
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "pyarrow": "24.0.0",
+  "scipy": "1.18.1",
+  "tiktoken": "0.13.0",
+  "pyyaml": "6.0.3"
+ },
+ "uv_lock_sha256": "236b96f49e53c234b163834a587de3801cd9e834bcecf795af99f85a8eb34d71"
+}

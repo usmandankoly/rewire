@@ -17,18 +17,26 @@ venv_*/
 *.pem
 cookies*.txt
 
-# Study data and outputs: never in git (the data deposit holds them)
+# Study data and outputs: in the data deposit, except the released files below
 deposit/
 data/*
 !data/DATA_INVENTORY.md
-artifacts/
+artifacts/*
+!artifacts/assignments.csv
+!artifacts/assignments.csv.provenance.json
+!artifacts/classification_records/
 results/
-tables/
+tables/*
+!tables/power.csv
+!tables/power.csv.provenance.json
+!tables/language_resource_by_stratum.csv
+!tables/language_resource_by_stratum.csv.provenance.json
 figures/
 release/
 logs/
 models/
-sample/
+sample/*
+!sample/final_sample.csv
 examples/output/
 *.parquet
 *.xlsx

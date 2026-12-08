@@ -125,6 +125,7 @@ the way the study did, use `rewire.design.assignments.draw` (see
 | `study_scripts/` | the shell scripts that ran the later analysis modules. They were run from the project root, so to rerun one, copy it there |
 | `env/check_env.py` | the study machine's environment check. It expects the full project folder (deposit data, the project's own `.gitignore`), so it reports failures in a fresh clone |
 | `examples/` | synthetic sample, assignment schema and the quick start (new; see below) |
+| `sample/`, `artifacts/`, `tables/` | the released study data (see Data below) |
 | `data/DATA_INVENTORY.md` | every file of the data deposit, with its size, row count and SHA-256 |
 
 In the study each step ran as `PYTHONPATH=code python -m rewire <stage>`, run
@@ -142,13 +143,22 @@ folder and the root documentation files are new.
 
 ## Data
 
-The study data are not in this repository. Video-level text is personal data
-under the study's ethics statement. The data are deposited at **`<DATA_DOI>`**:
-the video-identifier manifest, the stratum assignments, the stored per-video
-classifier outputs and, under restricted access, the transcripts and video
-metadata. [`data/DATA_INVENTORY.md`](data/DATA_INVENTORY.md) lists every file of
+The released study data that hold no video text are in this repository:
+
+| Path | Contents |
+|---|---|
+| `sample/final_sample.csv` | the video-identifier manifest of the final sample (19,349 videos): stratum, reference decision, sampling order, retrieval status and arm |
+| `artifacts/assignments.csv` | the wording and alternative-country assignment of every video |
+| `artifacts/classification_records/` | every classification record of the four models: prompt, wording, run, model, returned identifier, label and failure type ([README](artifacts/classification_records/README.md)) |
+| `tables/power.csv`, `tables/language_resource_by_stratum.csv` | the power calculation and the language-resource class of each stratum |
+| `docs/provenance/checks/concordance_by_region.csv` | annotator agreement by region |
+
+Video text is personal data under the study's ethics statement and is not in
+this repository. The full data deposit, at **`<DATA_DOI>`**, also holds the
+transcripts, the video metadata and the models' justifications under restricted
+access. [`data/DATA_INVENTORY.md`](data/DATA_INVENTORY.md) lists every file of
 that deposit with its size, row count and SHA-256, so anyone can check the
-deposit file by file. It contains no video identifier or video-level value.
+deposit file by file.
 
 ## Citation and licence
 
