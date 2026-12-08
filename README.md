@@ -4,7 +4,9 @@ REWIRE tests whether telling a language-model classifier about a video's
 country helps it recognise culturally specific content. This repository holds
 the `rewire` Python package and the complete code, prompts and settings of the
 REWIRE study, plus a small synthetic dataset so that the audit runs with no
-other download.
+other download. It also holds the released study data — the identifier manifest 
+and assignments for 19,349 sampled videos, and 793,641 classification records 
+across four classifiers; see Data below.
 
 **The audit.** For each video, the study builds eight prompts. Three
 comparisons are central:
