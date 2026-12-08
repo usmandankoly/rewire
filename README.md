@@ -149,11 +149,15 @@ folder and the root documentation files are new.
 Part of the study data is released in this repository:
 
 * `sample/final_sample.csv` and `sample/final_sample_manifest.csv` — the video-identifier manifest for the 19,349 sampled videos, with reference labels, strata, channels, collection dates and input checksums
+* `sample/ranked_positives.csv`, `sample/ranked_negatives.csv`, `sample/ranked_negatives_550.csv` and `sample/draw_settings.json` — the seeded sampling orders and the draw settings (seed 20261105); every column is released
 * `artifacts/assignments.csv` — the stratum, wording and alternative-country assignment of every sampled video
 * `artifacts/classification_records/` — 793,641 classification records across four classifiers: prompt, wording, run, model, returned identifier, label and failure type
-* `measures/`, `tables/`, `freeze/` and `docs/provenance/checks/` — country-level measures, the power calculation, the analysis-plan fingerprints, and the annotation records with the free-text column withheld
+* `measures/`, `tables/` and `freeze/` — country-level measures, the power calculation and the analysis-plan fingerprints
+* `docs/provenance/checks/` — the annotation records with the free-text column withheld, and the screener concordance check
+* `cues/generated/` — the 17 generated cue files with their catalogue and fingerprints (`cues/generated_fingerprints.sha256`)
 
 Not released: video text, transcripts, titles and the master metadata file, because the copyright exception under which they were copied does not permit redistribution (Supplementary Note 2). Model justifications can quote video text and are available under controlled access from the corresponding author, for non-commercial research and without redistribution.
+
 `data/DATA_INVENTORY.md` lists every file of the full study record with its size, row count and SHA-256, so it can be verified file by file against the published hashes.
 
 ## Citation and licence

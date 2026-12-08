@@ -38,6 +38,10 @@ models/
 sample/*
 !sample/final_sample.csv
 !sample/final_sample_manifest.csv
+!sample/ranked_positives.csv
+!sample/ranked_negatives.csv
+!sample/ranked_negatives_550.csv
+!sample/draw_settings.json
 examples/output/
 *.parquet
 *.xlsx

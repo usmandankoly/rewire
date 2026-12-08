@@ -1,0 +1,13 @@
+{
+  "cmd": "draw",
+  "master": "scripts/master.parquet",
+  "out": "rewire_sample",
+  "m": 500,
+  "buffer": 50,
+  "cap": 1000000,
+  "pos_buffer": 10,
+  "asr_per_stratum": 550,
+  "asr_target": 500,
+  "seed": 20261105,
+  "pos_transcripts": "transcripts"
+}
