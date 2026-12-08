@@ -4,9 +4,9 @@ This file lists every file of the REWIRE data deposit, so that the deposit's com
 
 The complete deposit is held at **`<DATA_DOI>`** and was available to the journal's reviewers through a confidential review link. Access conditions are set at that repository.
 
-- Files: 20910 (19276 of them transcripts, listed by folder below)
-- Total size: 5,148,239,815 bytes (5.15 GB); of which `RESTRICTED_personal_data/`: 5,087,141,186 bytes (5.09 GB)
-- SHA-256 of the deposit's `CHECKSUMS.sha256`: `bcfcf0e69ab9a7c97c80c8dc67f09ede23959bbed19906234ab8bd97e7460762`
+- Files: 20908 (19276 of them transcripts, listed by folder below)
+- Total size: 5,147,958,579 bytes (5.15 GB); of which `RESTRICTED_personal_data/`: 5,087,642,613 bytes (5.09 GB)
+- SHA-256 of the deposit's `CHECKSUMS.sha256`: `9e3885d5feb1b976e490638936799c95c7b63f058c1f6a333521ae17205853c9`
 
 ## How to verify
 
@@ -44,11 +44,9 @@ Row counts: data rows (header excluded) for CSV and XLSX (all sheets), records f
 | `RESTRICTED_personal_data/artifacts/calls_llama-3.3-70b.jsonl.bak-20261120_013946` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 12,679,608 | 10,172 | `8843c6557d9d23afc35ecdcd8d6a6d1eb2ea22ff489b693e771465be30f23705` |
 | `RESTRICTED_personal_data/artifacts/calls_llama-3.3-70b.jsonl.bak-20261120_194632` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 247,517,719 | 195,667 | `5e3fefc2311fbff9b83bfd66f212d77af61615832b54023f72a37bf28aa5f693` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_deepseek-v4.1-flash.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 232,189 | 300 | `dad5ae6ee76f5103153f4567e2dcb32604dbc45f4f5de7093d8e9d8b51e0b899` |
-| `RESTRICTED_personal_data/artifacts/calls_preflight_deepseek-v4.1-flash.jsonl.bak-20261119_113203` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 141,218 | 200 | `e9e9dedd4d36f994f5b73f6f7d1a859166a2b6f1fc9b5fbba091aebb60db0778` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_gpt-4o-mini.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 52,549 | 50 | `76c10b8002b3ae2aaf68a2bb036d7c96ede922d2346e1cd67bec7e44e10965b3` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_llama-3.3-70b.coreweave-fp16.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 237,200 | 300 | `8aa9fb10d5c0d416d4416c5984fb65fffe7e2f9ef24179bfc9595005fbc628b1` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_llama-3.3-70b.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 64,360 | 50 | `bd64eac9d026ee9d8bc46d4badff80409d490002aef8b3c39c7b7d4d96f0f377` |
-| `RESTRICTED_personal_data/artifacts/calls_preflight_llama-3.3-70b.jsonl.bak-20261119_113203` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 140,018 | 200 | `82afd78df8a23affa5b81ba35a57d0bcebb9cc41a8f72de368ac7bd86508c730` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_qwen3.5-35b-a3b.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 217,058 | 300 | `5a7059c92fbf4df277b50cd60ca2e90921b033a24c0159756824759d6ac88957` |
 | `RESTRICTED_personal_data/artifacts/calls_preflight_qwen3.5-35b-a3b.jsonl.bak-20261118_134850` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 120,423 | 200 | `c294e95e3eda5ca2309c056cae7a6029728d568cf949593b1f17c93446bca475` |
 | `RESTRICTED_personal_data/artifacts/calls_qwen3.5-35b-a3b.jsonl` | per-call classifier output log (labels and justifications); .bak files are superseded snapshots | 254,291,611 | 206,330 | `67dfc08c76451e24f67900fd60cf111d20bb29bf05426787adc3987679ce08b2` |
@@ -72,9 +70,10 @@ Row counts: data rows (header excluded) for CSV and XLSX (all sheets), records f
 | `RESTRICTED_personal_data/artifacts/smoke/calls_mockB.jsonl` | smoke-test outputs on synthetic data (restricted only because they hold a justification field) | 49,272,739 | 75,074 | `36f439e9e31065514cd3bf753028904ade1fd684dfafc1c9cb0047e893212733` |
 | `RESTRICTED_personal_data/artifacts/smoke/scores_A.parquet` | smoke-test outputs on synthetic data (restricted only because they hold a justification field) | 62,182 | 21,600 | `9bfc37e992f67c0535021e95907006036ce339bc960d9713ed6d2da5e7fbcbb5` |
 | `RESTRICTED_personal_data/artifacts/smoke/scores_B.parquet` | smoke-test outputs on synthetic data (restricted only because they hold a justification field) | 62,895 | 21,600 | `e592f2279f3956b9fd2674817c42e29a9d9e177cbf567eedca00ec9234425635` |
-| `RESTRICTED_personal_data/audit/handoff/REWIRE_final_results_raw_source_audit_UPDATED.xlsx` | raw-source audit workbook (restricted because it has a Title column) | 526,388 | 0 | `36ce03c9941d43187c8fb87df2a93d7e7f3db9b44c8cc450dce4df0fcc7724d6` |
-| `RESTRICTED_personal_data/audit/inputs/REWIRE_final_results_raw_source_audit_20261122.xlsx` | raw-source audit workbook (restricted because it has a Title column) | 210,720 | 0 | `1e4fa4a5ae2e4532e3d700bd20724a880cb011be084ed58428eb959934b93ceb` |
-| `RESTRICTED_personal_data/audit/raw_source_audit_20261122/REWIRE_final_results_raw_source_audit_UPDATED.xlsx` | raw-source audit workbook (restricted because it has a Title column) | 526,388 | 0 | `36ce03c9941d43187c8fb87df2a93d7e7f3db9b44c8cc450dce4df0fcc7724d6` |
+| `RESTRICTED_personal_data/audit/handoff/REWIRE_AUDIT_HANDOFF.zip` | raw-source audit workbook, or the audit hand-off ZIP containing it (restricted because the workbook has a Title column) | 782,663 |  | `82b962ad8d596e137b4874521fc8b3d6124d1be3adf4418ce9b97e625f216586` |
+| `RESTRICTED_personal_data/audit/handoff/REWIRE_final_results_raw_source_audit_UPDATED.xlsx` | raw-source audit workbook, or the audit hand-off ZIP containing it (restricted because the workbook has a Title column) | 526,388 | 0 | `36ce03c9941d43187c8fb87df2a93d7e7f3db9b44c8cc450dce4df0fcc7724d6` |
+| `RESTRICTED_personal_data/audit/inputs/REWIRE_final_results_raw_source_audit_20261122.xlsx` | raw-source audit workbook, or the audit hand-off ZIP containing it (restricted because the workbook has a Title column) | 210,720 | 0 | `1e4fa4a5ae2e4532e3d700bd20724a880cb011be084ed58428eb959934b93ceb` |
+| `RESTRICTED_personal_data/audit/raw_source_audit_20261122/REWIRE_final_results_raw_source_audit_UPDATED.xlsx` | raw-source audit workbook, or the audit hand-off ZIP containing it (restricted because the workbook has a Title column) | 526,388 | 0 | `36ce03c9941d43187c8fb87df2a93d7e7f3db9b44c8cc450dce4df0fcc7724d6` |
 | `RESTRICTED_personal_data/backups/qwen_preflight_20261118/calls_preflight_qwen3.5-35b-a3b.jsonl` | preflight backup holding justifications | 217,058 | 300 | `5a7059c92fbf4df277b50cd60ca2e90921b033a24c0159756824759d6ac88957` |
 | `RESTRICTED_personal_data/data/raw/CHECKSUMS.sha256` | project checksums of the raw data | 2,295,836 |  | `3925d6d31a906c01e104c70b06f6bfa58804f0d470f229892e316d0e149d1317` |
 | `RESTRICTED_personal_data/data/raw/master/master.parquet` | screened master file of collected videos and its dictionary (video metadata) | 129,867,399 | 107,990 | `a13630220be8c3af540f3a46597676d8868e5795d204ce32c09dbc1e76a2fde2` |
@@ -1205,7 +1204,6 @@ Row counts: data rows (header excluded) for CSV and XLSX (all sheets), records f
 | `audit/final_evidence/selective_llama-3.3-70b.json.provenance.json` | raw-source traceability audit and final evidence | 1,043 |  | `fe9a83bd4e99c8c32002d31f91676037482617e6f75ba313bdd02422be8fbcb4` |
 | `audit/final_evidence/selective_qwen3.5-35b-a3b.json` | raw-source traceability audit and final evidence | 10,222 |  | `de08e7fbb2e74648d86ea19408d01b9af4f07dfe14378f52fe4c566eb815d491` |
 | `audit/final_evidence/selective_qwen3.5-35b-a3b.json.provenance.json` | raw-source traceability audit and final evidence | 1,049 |  | `8264a10f8287131fc57dc504c16ee2ca3b52a1c5ae80bea6f8f10a2d5288fac0` |
-| `audit/handoff/REWIRE_AUDIT_HANDOFF.zip` | raw-source traceability audit and final evidence | 782,663 |  | `82b962ad8d596e137b4874521fc8b3d6124d1be3adf4418ce9b97e625f216586` |
 | `audit/handoff/SHA256SUMS.txt` | raw-source traceability audit and final evidence | 754 |  | `a2cb6e01bfd4fabb6a3751b2577b7f13a2a8e0746eaf0f729992907060f9d218` |
 | `audit/handoff/analysis_deepseek-v4.1-flash.json` | raw-source traceability audit and final evidence | 9,106 |  | `9c163b81b45be920a53e839fd4fa447c250b33db0820ab2698155fca42c77426` |
 | `audit/handoff/analysis_deepseek-v4.1-flash.json.provenance.json` | raw-source traceability audit and final evidence | 1,034 |  | `35647f61fcda13641f139475ffa1804cd9527d3fc3b8e4242cc93cb5c2d7ffef` |
