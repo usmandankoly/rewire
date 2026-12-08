@@ -1,0 +1,132 @@
+# Analysis settings. Every number the statistics code uses is read from here.
+# Source of each value is the Methods or the Supplementary Information (SM = Supplementary Methods).
+
+alpha_one_sided: 0.025            # Methods, Statistical analysis, Multiplicity
+interval_level: 0.95              # Methods, Uncertainty
+bootstrap_replicates: 10000       # Methods, Uncertainty
+bootstrap_chunk: 500              # replicates multiplied at once (memory only; does not change results)
+permutations: 10000               # Methods, Tests (cultural-distance test)
+specificity_margin: 0.01          # Methods, Tests: specificity may fall by at most 1 percentage point
+planning_effect: 0.05             # Methods, Decision rules, Size
+min_nonzero_language_gap: 7       # Methods, Multiplicity: fewer -> language-gap test is descriptive
+min_distinct_distance_values: 3   # Methods, Tests: cultural-distance test needs three distinct values
+across_models_minimum: 3          # Methods, Decision rules, Across models: "a claim is made
+                                  # about REWIRE in general only if it holds in every confirmatory
+                                  # model, and in at least three". Added 21 Nov 2026 to carry a
+                                  # registered number that had never been encoded; no existing key
+                                  # is changed and no registered estimate or decision moves.
+
+calibration:                      # SM9, Calibration
+  null_datasets: 10000
+  swap_probability: 0.5
+  accept_low: 0.022
+  accept_high: 0.028
+  sign_flips: 10000
+
+sdt:                              # SM9, Discrimination and threshold
+  half_observation: 0.5           # a rate of exactly 0 or 1 is moved by half an observation
+
+references:                       # Methods, Measures: the three reference classifiers
+  positive_probability: 0.5       # the random classifier calls a video positive with this probability
+
+# POST HOC. Not registered. Written on 19 November 2026 after examining GPT-4o-mini's
+# registered results, and before any result existed for Qwen, Llama or DeepSeek. That
+# ordering is not prospective pre-specification -- the plan follows one model of four,
+# and all four are one study -- but it fixes and dates what will be examined in the
+# other three. The registered tests, thresholds and decisions are untouched.
+exploratory:
+  specified_on: "2026-11-19"      # quoted: an unquoted date becomes a date object and
+                                  # every JSON record this plan enters would refuse to write
+  motivated_by: gpt-4o-mini
+  alpha_one_sided: 0.025          # the registered alpha, applied within each family below
+  contrasts:                      # Holm over these three; the recall difference carries the P value
+    X1:
+      name: "Country label, cue text held constant"
+      a: mismatched_cue
+      b: wrong_country
+      question: >-
+        Both prompts carry the alternative country's cue text; they differ only in which
+        country the framing sentence and the block header name. The difference is therefore
+        the effect of the country named, with the regional evidence held constant.
+    X2:
+      name: "Cue file against matched-length filler"
+      a: full_rewire
+      b: neutral_filler
+      question: >-
+        Whether the regional cue file does more than occupy the same number of tokens as
+        unrelated text.
+    X3:
+      name: "Cue block beyond the country framing"
+      a: full_rewire
+      b: definition_country
+      question: >-
+        Whether adding the cue block improves on the definition and country framing alone.
+  ungated_family: [T1, T2, T3, T4, T5, T6]   # Holm over the registered six, without the gate
+
+# Methods, Decision rules: "Recognition, not bias towards positive calls: a gain in
+# the definition step, the framing step or the cue-file test counts as better
+# recognition only if d' rises (95% interval excluding zero); if only c moves, it is
+# reported as a shift towards positive calls."
+#
+# The registered rule names three steps and no others, so the registered list holds
+# exactly the tests whose registered names are those three. A test checks that pairing
+# against the names in `tests` below, so this list cannot drift from the Methods.
+#
+# The extensions are NOT registered. They apply the same measure to the remaining
+# experimental tests and to the dated exploratory contrasts, and are reported
+# separately from the three above.
+recognition:
+  registered_steps: [T2, T3, T1]      # the definition step, the framing step, the cue-file test
+  extension_steps: [T4, T5, T6]
+  extension_contrasts: [X1, X2, X3]
+  extension_specified_on: "2026-11-20"   # quoted: an unquoted date becomes a date object
+                                         # and every JSON record this plan enters refuses to write
+
+# Supplementary Methods 4, Manipulation check: "The expected answer is none for
+# the plain and definition-only prompts, the alternative country for the
+# wrong-country prompt, and the video's country for the other five." Written out
+# here rather than in code so the rule can be read without reading Python, and
+# so the matcher refuses a prompt this table does not cover.
+manipulation:
+  framing:
+    plain: none                   # no country framing at all
+    definition: none             # definition only, still no framing
+    definition_country: own
+    full_rewire: own
+    generic_guidance: own
+    mismatched_cue: own          # the framing names the video's country; only the cues differ
+    wrong_country: alternative   # framing and cues both name the alternative
+    neutral_filler: own
+
+tradeoff_prevalences: [0.01, 0.05, 0.078]   # Methods, Measures, Practical trade-off
+tradeoff_per: 1000
+
+power:                            # Methods, Sample size; SM10 (stated planning assumptions)
+  discordance_negatives: 0.08
+  discordance_positives: 0.30
+  within_channel_correlation: 0.30
+  recall_gain: 0.05
+  specificity_change: 0.0
+  channel_term_negatives: 1.952   # sum(m^2)/sum(m) - 1, measured on the final sample (14 Nov 2026)
+  channel_term_positives: 0.984   # the as-drawn terms 1.797 and 0.972 are kept in config/frame.yaml
+  negatives_per_stratum: 500
+  first_holm_threshold: 0.005
+  equivalence_margin: 0.03
+  scenarios:
+    - {name: "Assumed inputs"}
+    - {name: "Within-channel correlation 0.40", within_channel_correlation: 0.40}
+    - {name: "Discordance on negatives 0.10", discordance_negatives: 0.10}
+    - {name: "Discordance on positives 0.35", discordance_positives: 0.35}
+    - {name: "True specificity loss of 0.25 points", specificity_change: -0.0025}
+    - {name: "Recall gain of 3 points instead of 5", recall_gain: 0.03}
+
+# Tests (matrix rows T1-T8). Prompt names are those used in code.
+tests:
+  T1: {name: "Cue-file test", a: full_rewire, b: generic_guidance, family: experimental, primary: true}
+  T2: {name: "Definition step", a: definition, b: plain, family: experimental}
+  T3: {name: "Framing step", a: definition_country, b: definition, family: experimental}
+  T4: {name: "Total gain", a: full_rewire, b: plain, family: experimental}
+  T5: {name: "Country match", a: full_rewire, b: mismatched_cue, family: experimental}
+  T6: {name: "Wrong country", a: full_rewire, b: wrong_country, family: experimental}
+  T7: {name: "Cultural distance", prompt: definition, family: observational}
+  T8: {name: "Language gap", prompt: definition, family: observational}

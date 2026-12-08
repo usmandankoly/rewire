@@ -1,0 +1,27 @@
+no,item,reviewer_1,reviewer_2,kept
+1,Check whether the events described follow one another within a single day.,Yes,Yes,Yes
+2,"Markers of time of day, such as waking up, meals, or going to bed, can indicate progression through a day.",Yes,Yes,Yes
+3,"An activity is routine if it is part of the person's ordinary life; travel, including a commute, can be routine, and a single exceptional occasion is not.",Yes,Yes,Yes
+4,"Check whether the creator presents their own day, rather than someone else's day or a place in general.",Yes,Yes,Yes
+5,"First-person narration, captions written by the creator, or the creator appearing throughout can indicate a personal viewpoint.",Yes,Yes,Yes
+6,"A video that collects clips from different days or different people is a compilation, not one day.",Yes,Yes,Yes
+7,"A video whose main purpose is to teach how to do something is instructional, even if it shows a person's day.",Yes,Yes,Yes
+8,A video whose main purpose is to review or promote a product or service is not a record of an ordinary day.,Yes,Yes,Yes
+9,"A title or description that refers to one day can support single-day progression, but the rest of the text should be consistent with it.",Yes,Yes,Yes
+10,Several activities described in sequence can indicate that a day is being followed as it unfolds.,Yes,Yes,Yes
+11,A day can be ordinary even if it differs from typical days elsewhere.,Yes,Yes,Yes
+12,"An exceptional occasion is something outside the person's usual pattern, such as a one-off celebration or a first visit to a place.",Yes,Yes,Yes
+13,"A description of a place, city, or event without a person's own day is not a daily-life vlog.",Yes,Yes,Yes
+14,"Evidence may come from the title, description, tags, or transcript; consider all of them together.",Yes,Yes,Yes
+15,"Words describing a full day, morning to night, or a typical day can support the single-day property.",Yes,Yes,Yes
+16,"If the text describes several days, the video does not show a single day.",Yes,Yes,Yes
+17,"If the creator speaks about other people's routines rather than their own, the viewpoint is not personal.",Yes,Yes,Yes
+18,Background music or the absence of speech does not by itself count against a video.,No,Yes,No
+19,A sponsored segment inside an otherwise ordinary day does not by itself make the whole video commercial.,No,No,No
+20,Judge the video's main content rather than incidental details.,No,Yes,No
+21,"Consider whether the three properties hold together, not each in isolation.",Yes,Yes,Yes
+22,"Repeated mention of the same day, such as today or this morning, can support single-day progression.",Yes,Yes,Yes
+23,A list of tips or recommendations is usually instructional rather than a record of a day.,No,No,No
+24,"A video focused on one task from start to finish, such as cooking one dish, is usually instructional unless it is placed within the person's day.",No,No,No
+25,A day can include leaving home and returning; movement between places does not make a video a travel film.,Yes,Yes,Yes
+26,A travel film describes places for viewers; a daily-life vlog shows the creator's own day.,Yes,Yes,Yes

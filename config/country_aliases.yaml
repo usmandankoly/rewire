@@ -1,0 +1,41 @@
+# Supplementary Methods 4, Manipulation check: "An answer is normalised and
+# matched against the expected country's name and a fixed list of aliases."
+#
+# The registered text requires a FIXED list and does not give one, so this file
+# is it, written on 20 November 2026 before any manipulation answer existed.
+# Each entry is matched as a whole phrase against the normalised answer: lower
+# case, punctuation stripped, whitespace collapsed. The display name in
+# config/frame.yaml always counts and is not repeated here.
+#
+# Included: the official long form, forms in common use, and the adjectival
+# form, because an answer of "Japanese" names Japan. Not included: cities,
+# regions, languages, or any form that names a different country.
+#
+# A deliberate limitation: an answer naming a country OUTSIDE this study's
+# seventeen cannot be told from an answer naming no country at all. Such an
+# answer matches nothing, is counted incorrect, and is reported under
+# `unmatched` rather than silently as "no country".
+countries:
+  Australia: [commonwealth of australia, australian]
+  Azerbaijan: [republic of azerbaijan, azerbaijani, azeri]
+  Bangladesh: [peoples republic of bangladesh, bangladeshi]
+  Canada: [canadian]
+  China: [peoples republic of china, prc, mainland china, chinese]
+  Denmark: [kingdom of denmark, danish]
+  Egypt: [arab republic of egypt, egyptian]
+  Estonia: [republic of estonia, estonian]
+  France: [french republic, french]
+  Georgia: [republic of georgia, georgian, georgia the country]
+  India: [republic of india, bharat, indian]
+  Indonesia: [republic of indonesia, indonesian]
+  Iran: [islamic republic of iran, persia, iranian, persian]
+  Japan: [nippon, nihon, japanese]
+  Kazakhstan: [republic of kazakhstan, kazakh, kazakhstani]
+  Kenya: [republic of kenya, kenyan]
+  Latvia: [republic of latvia, latvian]
+
+# Answers that correctly report that no country was named. Matched against the
+# whole normalised answer, not as a phrase inside it, so "none of Japan's
+# regions" is not read as "none".
+no_country: ["", none, no country, no country is named, not named, nothing,
+             no specific country, none named, n/a, na, null]

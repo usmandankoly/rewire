@@ -1,0 +1,19 @@
+# List prices per million tokens, in US dollars, as read on the providers'
+# pages on 15 November 2026 (sources in docs/provenance/prices_sources.md).
+# The budget stage multiplies these by the token counts of the stored inputs.
+# Output tokens are not known before the run: the budget reports a planning
+# figure at `assumed_output_tokens` per call and an upper bound at the cap.
+currency: USD
+read_on: "2026-11-15"
+assumed_output_tokens: 150         # planning assumption: a label and a one-paragraph justification
+classifiers:
+  gpt-4o-mini:        {input: 0.15, output: 0.60}    # OpenAI, dated snapshot gpt-4o-mini-2024-07-18
+  # Read from OpenRouter's own catalogue on 19 November 2026, not from a page:
+  # DeepInfra serves meta-llama/llama-3.3-70b-instruct at fp8 with a 131,072
+  # context for 0.10 in and 0.32 out, against CoreWeave's flat 0.71. On this
+  # study's tokens that is $45.06 rather than $274.61.
+  llama-3.3-70b:      {input: 0.10, output: 0.32}    # OpenRouter, DeepInfra fp8 endpoint
+  deepseek-v4.1-flash: {input: 0.13, output: 0.65}   # OpenRouter, CoreWeave endpoint
+  qwen3.5-35b-a3b:    {input: 0.00, output: 0.00}    # served on this machine; no price to pay
+coder:
+  gpt-6-sol:          {input: 2.00, output: 10.00}   # OpenAI

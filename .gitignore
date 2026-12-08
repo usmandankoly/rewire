@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+venv_*/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+cookies*.txt
+
+# Study data and outputs: never in git (the data deposit holds them)
+deposit/
+data/*
+!data/DATA_INVENTORY.md
+artifacts/
+results/
+tables/
+figures/
+release/
+logs/
+models/
+sample/
+examples/output/
+*.parquet
+*.xlsx
+*.zip
+
+# Large media
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.pt
+*.bin
+*.xls
+*.pkl
+*.feather
+*.sqlite

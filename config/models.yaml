@@ -1,0 +1,109 @@
+# Model configuration. Drafted 15 November 2026 from Supplementary Table 2 and
+# Supplementary Methods 4; the frozen file of 21 October stayed on the project
+# PC. No API key is ever stored here: keys come from the environment variables
+# OPENAI_API_KEY, ANTHROPIC_API_KEY and OPENROUTER_API_KEY.
+# Claude Sonnet 5.5 was replaced by a locally served open-weight model on
+# 15 November 2026, before the freeze, on cost: at one run per cell it was
+# $926.81 of a $1,298.90 grid, against $0 on this machine. The set is now one
+# closed model and three open-weight models from four developers, and the cue
+# files' author (GPT-4o-mini) is still in it, so the transfer claim stands; the
+# second closed model is lost, and the Methods say so.
+approved_on: "2026-11-15"         # approved by the PI in the working session; the classify stage refuses while null
+order: [gpt-4o-mini, llama-3.3-70b, deepseek-v4.1-flash, qwen3.5-35b-a3b]
+classifiers:
+  gpt-4o-mini:
+    api: openai
+    model: gpt-4o-mini-2024-07-18
+    context_limit_tokens: 128000                      # provider page, 15 Nov 2026
+    sampling: {temperature: 1.0, top_p: 1.0}          # the API defaults, sent explicitly
+    concurrency: 8                             # conservative against the account's rate limit [R]
+  llama-3.3-70b:
+    api: openrouter
+    model: meta-llama/llama-3.3-70b-instruct
+    context_limit_tokens: 131072                      # OpenRouter model page, 15 Nov 2026
+    # Changed from CoreWeave fp16 on 19 November 2026, on cost, before any
+    # result for this model had been computed. OpenRouter's catalogue lists one
+    # slug for this model and six providers for it; DeepInfra is the only one
+    # serving it at a tenth of CoreWeave's input price, states its quantisation,
+    # carries the full 131,072 context and accepts every parameter sent here.
+    # fp8 is not a new condition for this study: deepseek-v4.1-flash has been
+    # registered at fp8 since the freeze. allow_fallbacks stays false, so a
+    # provider that stops serving this quantisation fails the call rather than
+    # routing the study somewhere unrecorded.
+    provider: {only: [deepinfra], allow_fallbacks: false, precision: fp8}
+    sampling: {temperature: 0.6, top_p: 0.9}          # released generation configuration
+    upstream: {repository: 6f6073b4, weights: 519c70cd}
+    # Raised from 8 to 48 on 20 November 2026 on a measurement, not a guess:
+    # rewire_probe_hosted_throughput.py through this model's own client and
+    # provider pin settled 0.56 calls/s at 8 slots, 1.45 at 32 and 1.91 at 48,
+    # with no rate-limited response at any level. At 8 slots the grid needed 96
+    # hours a model; at 48 it needs 28. The 22:30-23:40 throttle on 19 November
+    # happened AT 8 slots, so it was not caused by concurrency; it is a sustained
+    # limit of some kind, and a two-minute probe cannot see one. The first hour
+    # after this change is watched, and the watchdog stops the grid at 60 missing.
+    concurrency: 48                            # measured; see the note above [R]
+  deepseek-v4.1-flash:
+    api: openrouter
+    model: deepseek/deepseek-v4.1-flash
+    context_limit_tokens: 1000000                     # OpenRouter model page, 15 Nov 2026
+    provider: {only: [coreweave], allow_fallbacks: false, precision: fp8}
+    sampling: {temperature: 1.0, top_p: 0.95}         # model card
+    reasoning: {effort: none}
+    upstream: {repository: 314113f8, weights: 678ae2a2}
+    # Raised from 8 to 48 on 20 November 2026 on a measurement, not a guess:
+    # rewire_probe_hosted_throughput.py through this model's own client and
+    # provider pin settled 0.56 calls/s at 8 slots, 1.45 at 32 and 1.91 at 48,
+    # with no rate-limited response at any level. At 8 slots the grid needed 96
+    # hours a model; at 48 it needs 28. The 22:30-23:40 throttle on 19 November
+    # happened AT 8 slots, so it was not caused by concurrency; it is a sustained
+    # limit of some kind, and a two-minute probe cannot see one. The first hour
+    # after this change is watched, and the watchdog stops the grid at 60 missing.
+    concurrency: 48                            # measured; see the note above [R]
+  qwen3.5-35b-a3b:
+    api: local                                        # served on this machine; see config/serving.yaml
+    model: Qwen/Qwen3.5-35B-A3B                       # confirmed on the Hub, 15 Nov 2026: Apache-2.0,
+                                                      # 36.0B total with 3B active, BF16, ungated
+    context_limit_tokens: 32768                       # the serving limit, not the model's maximum
+    sampling: {temperature: 1.0, top_p: 0.95, top_k: 20}   # the released generation_config.json,
+                                                      # read from the Hub on 16 November 2026 and sent
+                                                      # explicitly, as the other models' values are
+                                                      # (do_sample true is the default and is not sent)
+    # This model's chat template emits a chain of thought unless told not to,
+    # and it emits it as ordinary content, not in a separate reasoning field.
+    # Measured on 18 November 2026 on one preflight prompt: left to itself it
+    # spent all 512 tokens of the registered cap on "Thinking Process:" and the
+    # answer never arrived (finish_reason length, 0 of 50 preflight outputs
+    # valid, 150 of 200 attempts cut off); given 3,000 tokens it used 1,420 and
+    # put the JSON after the reasoning. With thinking off it answers in 90 to
+    # 117 tokens, well inside the cap, and the JSON parses. GPT-4o-mini's
+    # preflight measured a median of 94.5 output tokens, so this is the same
+    # behaviour, not a reduced one.
+    #
+    # This is the decision already registered for deepseek-v4.1-flash as
+    # reasoning: {effort: none}, applied to a model whose reasoning is reached
+    # through its template instead of through a provider flag. It is not a
+    # change to the output instruction, which has always asked for a JSON
+    # object and nothing else; it is what lets this model obey it.
+    chat_template_kwargs: {enable_thinking: false}
+    # Measured on this machine on 19 November 2026 against the running server,
+    # on out-of-sample prompts, with the grid stopped so nothing competed:
+    #
+    #   in flight   calls/s   output tok/s   answered   median s   days for 193,208
+    #           4      0.35             51      32/32       11.3               6.32
+    #          16      0.67             96      64/64       22.0               3.34
+    #          32      0.99            142    128/128       28.8               2.27
+    #          64      1.35            190    256/256       45.6               1.65
+    #
+    # 256 was registered from a throughput figure this machine never produced,
+    # and amendment 9 cut it to 4 after transport timeouts, which cost a factor
+    # of nearly four against what the engine serves. Every call was answered at
+    # every level and the slowest single request at 64 was 67.9 s, against the
+    # 600 s timeout amendment 9 set. The engine reported 2-4% key-value cache
+    # use at 4 requests, so 64 sits near half the 15 GiB cache and leaves room
+    # for the grid's longest prompts. Above 64 the gain was already falling
+    # away -- 1.9x from 4 to 16, 1.48x to 32, 1.36x to 64 -- so 128 would buy
+    # little and would crowd the cache. 64 is the measured figure, not an
+    # extrapolated one.
+    concurrency: 64
+coder:
+  gpt-6-sol: {api: openai, model: gpt-6-sol, sampling: null}

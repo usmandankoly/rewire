@@ -1,0 +1,28 @@
+{
+  "region": "india",
+  "variant": null,
+  "cues": [
+    "Morning rituals: tea/coffee preparation, prayer",
+    "School/work commute: local transport, traffic scenes",
+    "Market visits: bargaining, street food, local vendors",
+    "Family meals: traditional dishes, local language names",
+    "Evening relaxation: family time, TV shows, cricket",
+    "Weekend outings: parks, places of worship, festivals",
+    "Cultural practices: festivals, rituals, community gatherings",
+    "Code-switching: Hindi or regional language/English mix in conversations",
+    "Privacy norms: blurred faces in public spaces",
+    "Routine tasks: laundry, cleaning, grocery shopping"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T11:08:34+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [
+      6,
+      8
+    ],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}

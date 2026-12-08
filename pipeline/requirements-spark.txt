@@ -1,0 +1,49 @@
+# ============================================================================
+# requirements-spark.txt — PINNED environment for the DGX Spark migration
+# ============================================================================
+# These pins restore the versions commented at the top of your original
+# requirements.txt — i.e., the environment the pipeline was VALIDATED under.
+#
+# ⚠️ CRITICAL PIN — DO NOT UNPIN:
+#   youtube-transcript-api >= 1.0 REMOVED YouTubeTranscriptApi.list_transcripts()
+#   which app.py calls. On 1.x, every fetch raises, the broad `except` in
+#   fetch_best_transcript_v2 swallows it, and EVERY video silently becomes
+#   transcript-less (sparse-title path). Pinning 0.6.1 preserves validated
+#   behavior exactly.
+#
+# ⚠️ openai must stay >= 1.0 (app.py uses the OpenAI() client class) and
+#   1.12.0 already reads OPENAI_BASE_URL from the environment — which is the
+#   entire zero-code-change migration mechanism.
+#
+# All packages below ship aarch64 (ARM64) wheels — required for the Spark's
+# Grace CPU. Verified: streamlit/openpyxl/python-dotenv are pure Python;
+# pandas/matplotlib/tiktoken/pyarrow publish manylinux aarch64 wheels.
+# ============================================================================
+
+streamlit==1.32.0
+pandas==2.1.0
+openai==1.12.0
+youtube-transcript-api==0.6.1        # <-- THE critical pin (see header)
+tiktoken==0.5.2
+backoff==2.2.1
+matplotlib==3.8.0
+nest-asyncio==1.5.8
+openpyxl==3.1.2
+python-dotenv==1.0.1
+pyarrow==15.0.0
+
+# Optional (only on the scraping machine, not needed for screening):
+# apify-client==1.6.4
+
+# Optional (thumbnail OCR fallback path in app.py; install if you used it
+# during validation — requires `sudo apt install tesseract-ocr` on the Spark):
+# pytesseract==0.3.10
+# Pillow==10.2.0
+# requests==2.31.0
+
+# Optional (language detection; app.py degrades gracefully without it, but
+# region routing then defaults to 'global' — if validation had it, KEEP it):
+langdetect==1.0.9
+
+# Concordance study only:
+# (no sklearn needed — kappa computed manually in concordance_study.py)

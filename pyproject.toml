@@ -1,0 +1,32 @@
+[project]
+name = "rewire"
+version = "0.1.0"
+description = "Experiment and analysis code for the REWIRE study"
+requires-python = "==3.12.*"
+# Versions pinned exactly are those already running on the study machine
+# (aarch64, Python 3.12.3; Spark check of 14 November 2026). The others are
+# pinned by uv.lock when the environment is first built.
+dependencies = [
+    "numpy==2.5.2",
+    "pandas==3.0.5",
+    "pyarrow==24.0.0",
+    "tiktoken==0.13.0",
+    "httpx==0.28.1",
+    "pyyaml==6.0.3",
+    "matplotlib==3.11.1",
+    "openpyxl==3.1.5",
+    "scipy>=1.14",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "statsmodels>=0.14"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["code"]
+
+# Added for the public repository (see CHANGES_FROM_STUDY_CODE.md): the study ran
+# the package with PYTHONPATH=code; this lets `pip install -e .` find it there.
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["rewire*"]

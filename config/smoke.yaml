@@ -1,0 +1,38 @@
+# Synthetic-data sizes and planted effects for tests and the smoke test.
+# The smoke test's reduced sizes live here, not in the code (Plan, Smoke test).
+# Nothing in this file touches the real sample or the real analysis settings.
+
+n_countries: 17
+n_double: 10                      # countries with two strata -> 27 strata in all
+positives_per_stratum: 20
+negatives_per_stratum: 60
+channels_per_stratum: 6
+shared_channel_every: 5           # every 5th video of a two-stratum country uses the twin stratum's channel
+runs: 3
+attempts_cap: 3
+k_items: 5                        # guidance and filler items per synthetic prompt
+bootstrap_replicates: 400
+bootstrap_chunk: 200
+
+mock:                             # the planted world
+  recall:                         # share of true positives answered positive
+    plain: 0.45
+    definition: 0.60
+    definition_country: 0.65
+    full_rewire: 0.85
+    generic_guidance: 0.70
+    mismatched_cue: 0.75
+    wrong_country: 0.72
+    neutral_filler: 0.66
+  false_positive: 0.04            # share of true negatives answered positive
+  transient_failure: 0.10         # a first attempt fails; the retry succeeds
+  always_invalid_share: 0.02      # share of videos whose every output is invalid
+
+planted_specificity_loss:         # scenario B: the cue file costs 5 points of specificity
+  full_rewire: 0.09
+
+tolerance:
+  recall_gain: 0.07               # recovered planted gain may differ by this much
+
+permutations: 500                 # cultural-distance permutations in the smoke test
+manipulation_videos: 20

@@ -1,0 +1,127 @@
+# REWIRE-D: the prospective specification. Written and frozen BEFORE any new cue file exists.
+# Every number here is either a measured quantity from the main run or a decision recorded with
+# its reason. Nothing is an estimate carried over from the main study's planning assumptions,
+# which the run showed to be wrong about the negatives (see power.measured_note).
+
+name: "REWIRE-D"
+specified_on: "2026-11-21"
+status: "provisionally culturally informed; NOT culturally validated"
+claim_refused: >
+  No claim of cultural accuracy or cultural validation is made anywhere in this study. The cue
+  files are written against development examples by the authors and are labelled provisionally
+  culturally informed. The cultural review that would license the word validated has not been
+  carried out, and this design cannot substitute for it.
+
+# ---------------------------------------------------------------- the three arms
+# The original generic-guidance block was length-matched to the ORIGINAL cue blocks, so it is not
+# a matched control for new cues of a different length. It is kept only as a descriptive anchor.
+arms:
+  rewire_d:    {block: "cues_d",     framing: true,  definition: true}
+  guidance_d:  {block: "guidance_d", framing: true,  definition: true}
+  filler_d:    {block: "filler_d",   framing: true,  definition: true}
+anchor_arms: [full_rewire, generic_guidance]    # reused predictions, descriptive only
+length_matching:
+  tolerance: 0.10          # as Supplementary Methods 5; design/blocks.py is reused unchanged
+  match_to: "cues_d"       # the new guidance and filler are matched to the NEW cue blocks
+
+# ------------------------------------------------------------- development / evaluation
+split:
+  dev_fraction: 0.15       # of CHANNELS, not videos, so no channel appears on both sides
+  unit: "channel"
+  seed_key: "rewire_d_split"
+  rule: >
+    A channel is a development channel if the first 8 bytes of blake2b(seed | channel_id) fall in
+    the lowest dev_fraction of the range. Cue writers see development videos only. Every
+    evaluation video is drawn from the remaining channels, so no video and no channel is shared.
+
+# ------------------------------------------------------------------ the evaluation sample
+# Per stratum, over the 27 registered country-language strata, so the estimand and its code are
+# the main study's unchanged. Sizes come from the power table below, not from convenience.
+sample:
+  positives_per_stratum: 95
+  negatives_per_stratum: 250
+  hard_negatives_per_stratum: 65
+  hardness_rule: >
+    A negative's hardness is the number of (classifier, prompt) cells of the main run in which it
+    was called positive, out of 4 x 8 = 32. The hardest per stratum are taken. This costs no new
+    call and makes the stress set strictly harder than a random draw.
+  hard_negatives_are_descriptive: true    # they are NOT in the specificity test; see endpoints
+
+# ------------------------------------------------------------------------ endpoints
+endpoints:
+  primary:
+    test: "D1"
+    name: "New cue file against its matched guidance"
+    a: rewire_d
+    b: guidance_d
+    recall: "superiority, one-sided alpha 0.025"
+    specificity: "noninferiority, margin 0.01, on the random negatives only"
+    rule: >
+      D1 holds only if BOTH halves hold. Two endpoints that must both hold are an
+      intersection-union test, which controls the type I error at alpha with no multiplicity
+      adjustment, so no Holm correction is applied to them and none is needed.
+  secondary:
+    D2: {name: "New cue file against matched filler", a: rewire_d, b: filler_d}
+    D3: {name: "New cue file against the original full REWIRE", a: rewire_d, b: full_rewire,
+         descriptive: true, note: "arms differ in block length; anchor only, never a test"}
+  stress:
+    D4: {name: "False-positive rate on the hard negatives", descriptive: true,
+         note: "reported per arm; enters no test and gates nothing"}
+specificity_margin: 0.01
+alpha_one_sided: 0.025
+
+# -------------------------------------------------------------------------- power
+# Standard errors are MEASURED: each is the median half-width of the main run's own 95% intervals
+# divided by 1.96, read from results/analysis_*.json and results/exploratory_*.json at run time.
+# They are rescaled by sqrt(n_measured / n), which carries the real discordance and the real
+# channel clustering of this corpus rather than assuming either.
+power:
+  from_results: true
+  scaling: "sqrt(n_measured / n)"
+  target_recall_gain: 0.04
+  target_power: 0.90
+  report_true_differences: [0.0, -0.002, -0.004, -0.006]
+  measured_note: >
+    The main study's planning assumptions put the discordance on negatives at 0.08 with a design
+    effect of 1.586. The run's own intervals imply a discordance near 0.026, so the negatives are
+    about three times better behaved than planned, while the positives are close to plan. Under
+    the PLANNED assumptions a 0.01 specificity margin would need far more negatives than this
+    study draws; under the MEASURED ones it needs the number drawn here. The measured figure is
+    the one designed against, and both are printed so the change is on the record.
+
+# ----------------------------------------------------------- the cue-differentiation gate
+# Run BEFORE any evaluation call. The thresholds are set against what the ORIGINAL files scored,
+# so a new file has to be measurably more country-specific than the old one, not merely different.
+gate:
+  run_before_evaluation: true
+  original: {rule_a_median: 2, rule_b_median: 6, files_with_no_rule_a: 2, visual_share: 0.23}
+  require:
+    rule_a_median: 5          # items carrying a local-language or quoted term, of 10
+    rule_a_minimum_per_file: 2
+    rule_b_median: 8          # items carrying a word in no other country's file, of 10
+    visual_share_at_most: 0.10
+    items_per_file: 10
+    countries: 17
+  on_failure: "name every failing file and its score, and refuse to build the grid"
+
+decision_rules:
+  success: >
+    REWIRE-D succeeds in a classifier only if D1 holds, both halves. A claim across classifiers is
+    made only where it holds in every classifier evaluated and in at least three, as in the main
+    study.
+  size: >
+    A recall gain whose interval lies wholly below 0.04 is reported as smaller than the effect
+    this study was powered for.
+  missing_outputs: >
+    Every test is bounded by resolving each missing call against, then in favour of, each arm, as
+    in the main study.
+
+# ------------------------------------------------------- measured throughput (calls per second)
+# Observed on this project's own runs, not vendor figures. The plan stage reads these; it never
+# guesses a rate for a classifier that has not been measured.
+throughput:
+  llama-3.3-70b:       {rate: 4.30, how: "193,208 calls in about 12.5 h at 48 concurrency"}
+  deepseek-v4.1-flash: {rate: 4.30, how: "assumed equal to Llama, same host and concurrency"}
+  gpt-4o-mini:         {rate: 2.20, how: "800 calls inside a 0.1 h run at 8 concurrency; a floor"}
+  qwen3.5-35b-a3b:     {rate: 0.91, how: "measured on the main part with transcripts, local"}
+  hosted_run_in_parallel: true

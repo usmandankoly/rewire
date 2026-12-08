@@ -1,0 +1,14 @@
+# Execution settings for the classification grid (Supplementary Methods 4,
+# Requests and Failed calls). Prices and rate limits are not here: they go in
+# config/prices.yaml and config/models.yaml once the PI supplies them.
+output_cap_tokens: 512            # 1,024 for all models if the preflight finds a cut-off output
+attempts_cap: 3                   # retries of a failed call
+resend_waits_s: [1, 2, 4, 8, 16, 32, 60]   # after a rate-limit or overload answer, when no delay is stated
+max_resends: 20
+max_resend_minutes: 30
+request_timeout_s: 600
+progress_every_calls: 200
+concurrency: 1                    # videos processed at once, per model; set from the rate limits [R]
+preflight_calls: 50
+preflight_min_validity: 0.90      # operational gate on the preflight only; the registered design sets no threshold
+manipulation_videos: 100

@@ -1,0 +1,27 @@
+{
+  "region": "australia",
+  "variant": null,
+  "cues": [
+    "Weekday vs. weekend routines evident",
+    "Commute scenes to work/school included",
+    "Meals featuring everyday local cuisine",
+    "Use of local slang or phrases (e.g., 'arvo', 'brekkie')",
+    "Filming in familiar settings: home, parks, cafes",
+    "Time markers like 'morning', 'afternoon', 'evening'",
+    "Casual interactions with family/friends in daily life",
+    "Respect for privacy in public spaces (no faces without consent)",
+    "Subtitles or narration reflecting personal thoughts",
+    "Focus on mundane tasks: grocery shopping, cleaning, relaxing"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:15:08+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [
+      3
+    ],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}

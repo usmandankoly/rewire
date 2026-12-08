@@ -1,0 +1,28 @@
+{
+  "region": "bangladesh",
+  "variant": null,
+  "cues": [
+    "daily routine includes school/work days and the Friday weekend",
+    "commuting scenes on rickshaws or buses",
+    "shopping at local markets for fresh produce",
+    "meal preparation with local dishes like bhuna or panta bhat",
+    "prayer times marked with 'Namaz' or 'Juma'",
+    "use of Bengali phrases like 'kemon acho?' during interactions",
+    "mix of Bengali and English in narration or subtitles",
+    "filming in public spaces while respecting privacy norms",
+    "showcasing mundane tasks like laundry or cleaning",
+    "documenting family interactions during meals or gatherings"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:18:13+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [
+      1,
+      6
+    ],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}

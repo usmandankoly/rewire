@@ -1,0 +1,25 @@
+{
+  "region": "estonia",
+  "variant": null,
+  "cues": [
+    "daily structure includes work/school days, weekends, and local holidays",
+    "routine activities filmed at home, commuting, local markets, and parks",
+    "mealtime phrases like 'lõuna' (lunch) and 'õhtusöök' (dinner) used",
+    "time markers such as 'hommikul' (in the morning) or 'õhtul' (in the evening)",
+    "code-switching between Estonian and English common in narration",
+    "subtitles often used for clarity in mixed-language content",
+    "privacy norms observed; filming in public spaces with consent",
+    "focus on mundane tasks: grocery shopping, cooking, cleaning",
+    "daily rituals like coffee breaks or family meals highlighted",
+    "local cultural references, like traditional Estonian dishes, included"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:51:00+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}

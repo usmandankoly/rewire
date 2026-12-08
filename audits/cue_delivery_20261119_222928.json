@@ -1,0 +1,74 @@
+{
+ "at": "2026-11-19T22:29:30+00:00",
+ "model": "gpt-4o-mini",
+ "videos_audited": 200,
+ "stream": "audit.cue_delivery",
+ "seed": 20261105,
+ "chain_faults": {
+  "full_rewire_has_own_cues": [],
+  "mismatched_has_alt_cues": [],
+  "wrong_country_has_alt_cues": [],
+  "full_rewire_names_own": [],
+  "mismatched_names_own": [],
+  "wrong_country_names_alt": [],
+  "full_rewire_differs_from_mismatched": [],
+  "alt_equals_own": [],
+  "prompt_set": []
+ },
+ "token_offsets": {
+  "definition": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "definition_country": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "wrong_country": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "mismatched_cue": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "full_rewire": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "plain": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "generic_guidance": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  },
+  "neutral_filler": {
+   "calls": 200,
+   "min": 7,
+   "max": 7,
+   "median": 7.0
+  }
+ },
+ "calls_matched": 1600,
+ "manipulation": {
+  "build_takes_part": false,
+  "manipulation_prompt_equals_main_prompt": true,
+  "calls_per_model": 800
+ }
+}

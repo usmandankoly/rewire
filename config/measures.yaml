@@ -1,0 +1,11 @@
+# Figures stated in the run record of 19 October 2026 (study notebook; Supplementary
+# Methods 8). The measures stage checks the transcribed values reproduce them.
+cfst:
+  published_countries: 13
+  spearman_with_2020: 0.91          # two decimals
+  pearson_with_2020: 0.94
+  lowest: {country: canada, value: 0.032}     # three decimals
+  highest: {country: egypt, value: 0.285}
+  largest_pairwise_difference: {country: china, value: 0.017}
+languages: 13
+classes_present: [1, 3, 4, 5]

@@ -1,0 +1,14 @@
+# Expected figures of the cue review (Supplementary Methods 6; Supplementary Table 3).
+# The cues stage rebuilds the reviewed files and stops if any figure differs.
+corrections: 24
+countries_changed: 15
+unflagged_countries: [estonia, egypt]
+flags:                    # a cue flagged as both counts towards both totals
+  inaccurate: 14
+  stereotyping: 12
+  both: 2
+length_ratio:             # length of the corrected cue / length of the original, two decimals
+  smallest: {cue: "france 8", value: 0.62}
+  largest: {cue: "india 8", value: 1.42}
+review_date: "2026-10-21"
+rebuilt_on: "2026-11-15"

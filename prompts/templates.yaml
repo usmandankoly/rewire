@@ -1,0 +1,64 @@
+# Prompt templates of the REWIRE study.
+#
+# The texts are those printed in Supplementary Methods 5, which states the
+# project record. The template files frozen from the project PC are
+# authoritative: the freeze fingerprints them and compares them with these.
+# Layout (Box 1): the parts of a prompt are separated by blank lines, in the
+# order task line, definition, country framing, added block, "Video:" with the
+# stored input, output instruction. Items of an added block follow its header
+# one per line, each starting with a hyphen.
+
+labels:                 # always listed in this order
+  positive: daily_life_vlog
+  negative: not_daily_life_vlog
+
+task_line: Decide whether the video described below is a daily-life vlog.
+
+output_instruction: |-
+  Reply with a JSON object and nothing else, in exactly this form:
+  {"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+  Use exactly one of the two labels.
+
+definition:
+  A: >-
+    A daily-life vlog documents a single day of its creator's ordinary
+    activity from the creator's own, first-person perspective. Three
+    properties must all hold: the video follows one day as it unfolds; the
+    activities are routine rather than exceptional; and the day shown is the
+    creator's own, not someone else's day or a place described in general.
+    This applies whether the day is narrated aloud or shown without speech.
+    Compilations, stories spanning several days, tutorials and how-to videos,
+    product reviews, commercial or sponsored content, and third-person travel
+    films are not daily-life vlogs.
+  B: >-
+    To count as a daily-life vlog, a video must show one day of the creator's
+    usual life, seen from the creator's own point of view. All three
+    conditions are required: the content progresses through a single day;
+    what is shown is ordinary routine, not a special occasion; and it is the
+    creator's own day rather than another person's day or a general portrait
+    of a place. Narration is not required; a day shown without speech counts
+    equally. Not daily-life vlogs: compilations, multi-day stories,
+    instructional videos, product reviews, advertising or sponsored content,
+    and travel films told in the third person.
+
+country_framing:
+  A: >-
+    This video comes from {country}. Judge what counts as routine, everyday
+    activity by the everyday norms of {country}, not by your own default
+    assumptions. Evidence described in the text counts even when it is visual
+    or non-verbal, for example a day shown through images or activity without
+    speech.
+  B: >-
+    The video is from {country}. Decide what is ordinary and routine
+    according to everyday life in {country}, rather than according to your
+    usual assumptions. Evidence that the text describes as visual or
+    non-verbal, such as a day shown in pictures or without speech, counts as
+    evidence.
+
+knowledge_header:
+  A: "The following notes describe how ordinary days are commonly presented in videos from {country}:"
+  B: "Notes on how everyday life in {country} commonly appears in videos:"
+
+guidance_header: "The following notes may help in judging the video:"
+
+filler_header: "The following notes are general statements:"

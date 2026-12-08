@@ -1,0 +1,108 @@
+# Serving an open-weight classifier locally on the Spark (NVIDIA GB10, 128 GB
+# unified memory). Drafted 15 November 2026.
+#
+# This file configures the SERVER only. Which models classify the study is
+# config/models.yaml; substituting a locally served model for a hosted one is
+# an amendment to the registered design (freeze/amendments.jsonl), not a
+# change here.
+#
+# Nothing in this file has been confirmed against the machine. Every model
+# entry carries confirmed: false until `python -m rewire serve --launch <name>`
+# records what the server actually loaded, in
+# results/serving_record_<name>.json; the recorded repository, revision and
+# quantisation are then copied here and confirmed set to true. No stage reads
+# an unconfirmed entry for anything but a launch.
+
+engine: vllm
+host: 127.0.0.1
+port: 8000
+base_url: http://127.0.0.1:8000/v1
+ready_timeout_s: 2400           # the first start loads weights from disk
+ready_poll_s: 10
+log_folder: logs
+
+# The serving environment. vLLM is installed in a virtual environment of its
+# own (~/vllm-venv), deliberately not in REWIRE's frozen .venv, so that adding
+# an inference engine cannot disturb the analysis environment. The consequence
+# is that neither the launch command nor the engine-version probe may use the
+# interpreter that runs REWIRE: it has no vllm, `vllm` is not on its path, and
+# the probe would write null where the engine's version belongs. Both paths
+# were confirmed on the machine on 17 November 2026.
+serving_python: ~/vllm-venv/bin/python
+serving_binary: ~/vllm-venv/bin/vllm
+
+# Added to the server's environment at launch, and recorded with the launch.
+#
+# MAX_JOBS is why this machine crashed three times. Qwen3.5-35B-A3B is a
+# mixture-of-experts model, and vLLM's wheel carries no prebuilt fused-expert
+# kernel for this GPU architecture, so flashinfer builds one with ninja on the
+# first launch. flashinfer passes ninja no -j unless MAX_JOBS is set
+# (flashinfer 0.7.2.post1, jit/cpp_ext.py, _get_num_workers), and ninja's own
+# default is one compiler per processor plus two: twenty-two here. On
+# 18 November 2026 one CUDA compiler front end was measured at 5.2 GB, so
+# twenty-two of them wanted over a hundred gigabytes while the classifier's
+# 67 GiB of weights were already resident. The kernel killed twenty processes,
+# the desktop among them. Two compilers at a time is about 11 GB and builds the
+# kernel once; every later launch finds it cached under ~/.cache/flashinfer.
+# FLASHINFER_NVCC_THREADS keeps each compiler single-threaded so the limit
+# means what it says.
+environment:
+  MAX_JOBS: 2
+  FLASHINFER_NVCC_THREADS: 1
+
+# A launch is refused below this, rather than starting a build the machine
+# cannot finish. The engine's weights, the operating system and the engine's
+# own compilers all draw on the same pool, so there is no second budget to
+# fall back on.
+min_available_gib: 25
+
+defaults:
+  max_model_len: 32768          # the longest request at the budget stage plus the output cap
+  # The GB10 has no memory of its own: the figure below is a share of the 128 GB
+  # the GPU and the operating system hold in common. vLLM measured 121.69 GiB
+  # visible with 111.19 GiB free on 17 November 2026, the rest being the desktop
+  # session. 0.90 would claim 109.5 GiB and leave the machine 1.7 GiB to live
+  # in. 0.80 would claim 97.4 GiB and leave 24 GiB. It is 0.70: the engine
+  # claims 85.2 GiB, which holds the classifier's 67 GiB of BF16 weights with
+  # about 15 GiB for the key-value cache, and leaves 36 GiB outside it.
+  #
+  # The margin is deliberate and was bought with evidence. The engine's own
+  # kernel build draws on this same pool, and so does the desktop; on
+  # 18 November 2026 running out of it killed twenty processes. 15 GiB of cache
+  # still holds many times the longest request in the grid, and this study is
+  # bound by the machine's bandwidth rather than by how many requests the cache
+  # can hold at once. The engine prints the cache it ended up with at every
+  # launch and the serving record keeps the figure used.
+  gpu_memory_utilization: 0.70
+  max_num_seqs: 256             # the concurrency the throughput measurement used
+  pass_quantization: false      # false: the engine reads the checkpoint's own format
+  extra_args: []
+
+models:
+  # The classifier. Confirmed against the Hub on 15 November 2026: Apache-2.0,
+  # 36.0B parameters with 3B active, BF16, ungated. BF16 is about 72 GB, which
+  # fits the 128 GB this machine shares between GPU and system, so it is served
+  # at the released precision and there is no quantisation to defend.
+  qwen3.5-35b-a3b:
+    repository: Qwen/Qwen3.5-35B-A3B
+    # The commit the weights on this machine actually came from. Resolved and
+    # downloaded on 18 November 2026: 14 BF16 shards, 71.9 GB, and the bytes on
+    # disk were checked against the Hub's own manifest before this was written
+    # here. It is pinned BEFORE the first launch, not after it, so that the
+    # launch command names the commit and the serving record can say which
+    # weights answered the study. Without it the engine would resolve whatever
+    # `main` pointed at on the day, and the record could not tell the
+    # difference.
+    revision: 59d61f3ce65a6d9863b86d2e96597125219dc754
+    quantisation: none          # the released BF16 weights
+    max_num_seqs: 256
+    confirmed: false            # until a launch records what the server loaded
+
+  # Kept as the fallback if the classifier will not serve. Faster, and already
+  # measured on this machine, but OpenAI is the cue files' author's developer,
+  # so using it would reduce the study from four developers to three.
+  gpt-oss-20b:
+    repository: openai/gpt-oss-20b   # confirmed on the Hub, 15 Nov 2026: Apache-2.0, 20.9B
+    revision: null              # pinned from the record of the first launch
+    quantisation: mxfp4         # as shipped in the checkpoint; recorded, not passed
+    confirmed: false

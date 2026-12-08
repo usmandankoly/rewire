@@ -1,0 +1,92 @@
+{
+ "output": "cue_change_log.csv",
+ "output_sha256": "1467e0d73a9b049480f8e22a96b8f031f58c35aa36a80756351cf2c4609cdd19",
+ "written_at": "2026-11-15T00:36:44+00:00",
+ "stage": "cues",
+ "inputs": [
+  {
+   "path": "cues/table3_corrections.csv",
+   "sha256": "7e17a404a67c085e159a873524c1b5a288bbbf9ae92f3e2ac9dbb8032d239374"
+  },
+  {
+   "path": "cues/generated/australia.json",
+   "sha256": "4669d605beb6c2d8d618be105a51910050d1ca079310e89aea9831e55870afe5"
+  },
+  {
+   "path": "cues/generated/azerbaijan.json",
+   "sha256": "168062f7692b8f9cb05f9d1fc18761393858628eb0b6d151aa8b7a0ae95d0282"
+  },
+  {
+   "path": "cues/generated/bangladesh.json",
+   "sha256": "b06feceb9d888a64559f7d206102f8b2bec4e606b4b41a8e4c79f038e6b35851"
+  },
+  {
+   "path": "cues/generated/canada.json",
+   "sha256": "c0bdce8ab4bb38166d1614bcbde7b690d5a2ce18e25e486a1182c3134ceb6532"
+  },
+  {
+   "path": "cues/generated/china.json",
+   "sha256": "147196c8ac0a9e8666fa951c2da607a5c97d27b22c8f5477e9b99a35bae38137"
+  },
+  {
+   "path": "cues/generated/denmark.json",
+   "sha256": "654d995619ccabe29d71702745b6fb64400b5ed126dd82720a799ee68736561c"
+  },
+  {
+   "path": "cues/generated/egypt.json",
+   "sha256": "3963ae02847216b33e9ab50d1e08df0ba7db03b45a604badf5f16f30acbdda6f"
+  },
+  {
+   "path": "cues/generated/estonia.json",
+   "sha256": "6c19c1968960555df6b8f7a5e5061a0a41e9196d6ba179f36078538102fb2b80"
+  },
+  {
+   "path": "cues/generated/france.json",
+   "sha256": "9d7435d308c66ec4eb66ce3cc07850f0ea7bfb8006a6e77d8a0b3bd1835a6ffd"
+  },
+  {
+   "path": "cues/generated/georgia.json",
+   "sha256": "e06bd9649ef1d1ea6dc1159ca11aba50ed18f4fb6c13b0bab0bab3bc8e6c17ea"
+  },
+  {
+   "path": "cues/generated/india.json",
+   "sha256": "7c166a4dd8b57807da285a9a7eb7f91f158aafdc7eaef63676686f05c4b51aee"
+  },
+  {
+   "path": "cues/generated/indonesia.json",
+   "sha256": "03a1f9283933312aae29a11ab9d647859164f74cf992ff6d487a77723da414ab"
+  },
+  {
+   "path": "cues/generated/iran.json",
+   "sha256": "98619c243c882313342f283bc966fa1680e83008c827a90015c2eb850db37260"
+  },
+  {
+   "path": "cues/generated/japan.json",
+   "sha256": "4f510b0aace1918790400c76eb9ae1dc587022a6fdc889b98f417d710420086a"
+  },
+  {
+   "path": "cues/generated/kazakhstan.json",
+   "sha256": "498f8e10eae55a8fb6e5e44fd4441d510ef6a5ef24f24f8801d3b15fed501c15"
+  },
+  {
+   "path": "cues/generated/kenya.json",
+   "sha256": "5f6138934c977e7090e2aa71126c957cfa3d2a3ce14ef9cb87082581cc8583be"
+  },
+  {
+   "path": "cues/generated/latvia.json",
+   "sha256": "c04fa10427bfadc0b3c0759665d5932f79c697a6cd21ad341fabfcb66ee37749"
+  }
+ ],
+ "settings": {},
+ "python": "3.12.3",
+ "machine": "aarch64",
+ "packages": {
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "pyarrow": "24.0.0",
+  "scipy": "1.18.1",
+  "tiktoken": "0.13.0",
+  "pyyaml": "6.0.3"
+ },
+ "uv_lock_sha256": "236b96f49e53c234b163834a587de3801cd9e834bcecf795af99f85a8eb34d71"
+}

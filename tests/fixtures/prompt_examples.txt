@@ -1,0 +1,344 @@
+==== wording A | plain ====
+Decide whether the video described below is a daily-life vlog.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | definition ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | definition_country ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country01. Judge what counts as routine, everyday activity by the everyday norms of Country01, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | full_rewire ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country01. Judge what counts as routine, everyday activity by the everyday norms of Country01, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+The following notes describe how ordinary days are commonly presented in videos from Country01:
+- Synthetic cue 1 for Country01.
+- Synthetic cue 2 for Country01.
+- Synthetic cue 3 for Country01.
+- Synthetic cue 4 for Country01.
+- Synthetic cue 5 for Country01.
+- Synthetic cue 6 for Country01.
+- Synthetic cue 7 for Country01.
+- Synthetic cue 8 for Country01.
+- Synthetic cue 9 for Country01.
+- Synthetic cue 10 for Country01.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | generic_guidance ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country01. Judge what counts as routine, everyday activity by the everyday norms of Country01, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+The following notes may help in judging the video:
+- Check whether the events described follow one another within a single day.
+- Markers of time of day, such as waking up, meals, or going to bed, can indicate progression through a day.
+- An activity is routine if it is part of the person's ordinary life; travel, including a commute, can be routine, and a single exceptional occasion is not.
+- Check whether the creator presents their own day, rather than someone else's day or a place in general.
+- First-person narration, captions written by the creator, or the creator appearing throughout can indicate a personal viewpoint.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | mismatched_cue ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country01. Judge what counts as routine, everyday activity by the everyday norms of Country01, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+The following notes describe how ordinary days are commonly presented in videos from Country01:
+- Synthetic cue 1 for Country02.
+- Synthetic cue 2 for Country02.
+- Synthetic cue 3 for Country02.
+- Synthetic cue 4 for Country02.
+- Synthetic cue 5 for Country02.
+- Synthetic cue 6 for Country02.
+- Synthetic cue 7 for Country02.
+- Synthetic cue 8 for Country02.
+- Synthetic cue 9 for Country02.
+- Synthetic cue 10 for Country02.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | wrong_country ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country02. Judge what counts as routine, everyday activity by the everyday norms of Country02, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+The following notes describe how ordinary days are commonly presented in videos from Country02:
+- Synthetic cue 1 for Country02.
+- Synthetic cue 2 for Country02.
+- Synthetic cue 3 for Country02.
+- Synthetic cue 4 for Country02.
+- Synthetic cue 5 for Country02.
+- Synthetic cue 6 for Country02.
+- Synthetic cue 7 for Country02.
+- Synthetic cue 8 for Country02.
+- Synthetic cue 9 for Country02.
+- Synthetic cue 10 for Country02.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording A | neutral_filler ====
+Decide whether the video described below is a daily-life vlog.
+
+A daily-life vlog documents a single day of its creator's ordinary activity from the creator's own, first-person perspective. Three properties must all hold: the video follows one day as it unfolds; the activities are routine rather than exceptional; and the day shown is the creator's own, not someone else's day or a place described in general. This applies whether the day is narrated aloud or shown without speech. Compilations, stories spanning several days, tutorials and how-to videos, product reviews, commercial or sponsored content, and third-person travel films are not daily-life vlogs.
+
+This video comes from Country01. Judge what counts as routine, everyday activity by the everyday norms of Country01, not by your own default assumptions. Evidence described in the text counts even when it is visual or non-verbal, for example a day shown through images or activity without speech.
+
+The following notes are general statements:
+- Water freezes at zero degrees Celsius at standard atmospheric pressure.
+- A triangle has three sides and three angles.
+- The angles of a triangle add up to one hundred and eighty degrees.
+- Light travels faster than sound.
+- A square has four equal sides and four right angles.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | plain ====
+Decide whether the video described below is a daily-life vlog.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | definition ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | definition_country ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country01. Decide what is ordinary and routine according to everyday life in Country01, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | full_rewire ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country01. Decide what is ordinary and routine according to everyday life in Country01, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+Notes on how everyday life in Country01 commonly appears in videos:
+- Synthetic cue 1 for Country01.
+- Synthetic cue 2 for Country01.
+- Synthetic cue 3 for Country01.
+- Synthetic cue 4 for Country01.
+- Synthetic cue 5 for Country01.
+- Synthetic cue 6 for Country01.
+- Synthetic cue 7 for Country01.
+- Synthetic cue 8 for Country01.
+- Synthetic cue 9 for Country01.
+- Synthetic cue 10 for Country01.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | generic_guidance ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country01. Decide what is ordinary and routine according to everyday life in Country01, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+The following notes may help in judging the video:
+- Check whether the events described follow one another within a single day.
+- Markers of time of day, such as waking up, meals, or going to bed, can indicate progression through a day.
+- An activity is routine if it is part of the person's ordinary life; travel, including a commute, can be routine, and a single exceptional occasion is not.
+- Check whether the creator presents their own day, rather than someone else's day or a place in general.
+- First-person narration, captions written by the creator, or the creator appearing throughout can indicate a personal viewpoint.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | mismatched_cue ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country01. Decide what is ordinary and routine according to everyday life in Country01, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+Notes on how everyday life in Country01 commonly appears in videos:
+- Synthetic cue 1 for Country02.
+- Synthetic cue 2 for Country02.
+- Synthetic cue 3 for Country02.
+- Synthetic cue 4 for Country02.
+- Synthetic cue 5 for Country02.
+- Synthetic cue 6 for Country02.
+- Synthetic cue 7 for Country02.
+- Synthetic cue 8 for Country02.
+- Synthetic cue 9 for Country02.
+- Synthetic cue 10 for Country02.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | wrong_country ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country02. Decide what is ordinary and routine according to everyday life in Country02, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+Notes on how everyday life in Country02 commonly appears in videos:
+- Synthetic cue 1 for Country02.
+- Synthetic cue 2 for Country02.
+- Synthetic cue 3 for Country02.
+- Synthetic cue 4 for Country02.
+- Synthetic cue 5 for Country02.
+- Synthetic cue 6 for Country02.
+- Synthetic cue 7 for Country02.
+- Synthetic cue 8 for Country02.
+- Synthetic cue 9 for Country02.
+- Synthetic cue 10 for Country02.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.
+==== wording B | neutral_filler ====
+Decide whether the video described below is a daily-life vlog.
+
+To count as a daily-life vlog, a video must show one day of the creator's usual life, seen from the creator's own point of view. All three conditions are required: the content progresses through a single day; what is shown is ordinary routine, not a special occasion; and it is the creator's own day rather than another person's day or a general portrait of a place. Narration is not required; a day shown without speech counts equally. Not daily-life vlogs: compilations, multi-day stories, instructional videos, product reviews, advertising or sponsored content, and travel films told in the third person.
+
+The video is from Country01. Decide what is ordinary and routine according to everyday life in Country01, rather than according to your usual assumptions. Evidence that the text describes as visual or non-verbal, such as a day shown in pictures or without speech, counts as evidence.
+
+The following notes are general statements:
+- Water freezes at zero degrees Celsius at standard atmospheric pressure.
+- A triangle has three sides and three angles.
+- The angles of a triangle add up to one hundred and eighty degrees.
+- Light travels faster than sound.
+- A square has four equal sides and four right angles.
+
+Video:
+Title: Synthetic title syn000000
+Description: Synthetic description syn000000.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for syn000000.
+
+Reply with a JSON object and nothing else, in exactly this form:
+{"label": "daily_life_vlog" or "not_daily_life_vlog", "justification": "<one paragraph>"}
+Use exactly one of the two labels.

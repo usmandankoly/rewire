@@ -1,0 +1,42 @@
+==============================================================================
+REWIRE audit: cue-file delivery | 2026-11-19T22:29:28+00:00
+  model gpt-4o-mini, 200 videos drawn from the stream 'audit.cue_delivery'
+  read-only. No prompt text, transcript or cue text is printed or written.
+==============================================================================
+[0] 18,808 primary videos, 17 cue files, 2 label strings
+
+[1] The chain: video -> country -> cue file -> prompt condition
+    200 videos rebuilt through the run's own PromptSource
+    ok     full_rewire_has_own_cues: 200/200
+    ok     mismatched_has_alt_cues: 200/200
+    ok     wrong_country_has_alt_cues: 200/200
+    ok     full_rewire_names_own: 200/200
+    ok     mismatched_names_own: 200/200
+    ok     wrong_country_names_alt: 200/200
+    ok     full_rewire_differs_from_mismatched: 200/200
+    ok     alt_equals_own: 200/200
+    ok     prompt_set: 200/200
+
+[2] The API's own input_tokens against the prompt rebuilt here (o200k)
+    1,600 valid main calls matched to a rebuilt prompt
+    prompt                calls     min  median     max   constant?
+    plain                   200       7       7       7   yes
+    definition              200       7       7       7   yes
+    definition_country      200       7       7       7   yes
+    full_rewire             200       7       7       7   yes
+    generic_guidance        200       7       7       7   yes
+    mismatched_cue          200       7       7       7   yes
+    wrong_country           200       7       7       7   yes
+    neutral_filler          200       7       7       7   yes
+    one offset across every prompt: yes (min 7, max 7)
+    A single constant offset is the chat message framing. It means the prompt
+    the API billed is the prompt rebuilt here, cue block included.
+
+[3] The manipulation check
+    PromptSource.build takes a part argument: NO
+    a manipulation call and a main call send the same bytes: YES
+    manipulation videos per model: 100, x 8 prompts = 800 calls
+    So the registered extra question is not being asked. Those calls are
+    duplicate classifications of 100 videos, not a manipulation check.
+
+    wrote audits/cue_delivery_20261119_222928.json

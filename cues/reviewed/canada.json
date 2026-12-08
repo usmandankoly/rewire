@@ -1,0 +1,27 @@
+{
+  "region": "canada",
+  "variant": null,
+  "cues": [
+    "Weekday vs. weekend activities; school/work patterns",
+    "Home settings: kitchen, living room, workspace",
+    "Commute details: public transport, driving routes",
+    "Local markets: grocery shopping, farmers' markets",
+    "Meal times: breakfast, lunch, dinner phrasing",
+    "Cultural practices: religious observances, family gatherings",
+    "Use of English and French snippets; code-switching",
+    "Subtitles for clarity; narration vs. ambient sounds",
+    "Privacy norms: consent for filming in public spaces",
+    "Mundane tasks: cleaning, organizing, daily errands"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:29:55+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [
+      6
+    ],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}

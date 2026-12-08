@@ -1,0 +1,67 @@
+# The frozen figures of Methods Table 1a, Table 1b and the Dependence
+# paragraph. The frame stage recomputes every figure from the master file and
+# the sample and STOPS if a recomputed count differs (matrix rows A01-A03).
+# These numbers change only through the amendment log.
+
+table_1a:
+  corpus_videos: 107118
+  frame: {videos: 106482, positives: 8311, negatives: 98171}
+  in_strata: {videos: 67869, positives: 5415, negatives: 62454}
+  sample: {videos: 18808, positives: 5308, negatives: 13500}
+  secondary: {videos: 541, positives: 41, negatives: 500}
+
+positives_outside_strata:         # 8,311 - 5,415, as the Methods split it
+  code_mixed_or_other_language: 2759
+  below_threshold_cells: 95
+  secondary_cell: 42
+
+channels:                         # Methods, Dependence: the FINAL sample (decision of 14 Nov 2026)
+  negatives: {channels: 10784, share_repeated_pct: 29.0}
+  positives: {channels: 4182, share_repeated_pct: 32.0}
+  largest_single_channel: {stratum: "georgia:local", videos: 60, class: negatives}
+  term_negatives: 1.952           # sum(m^2)/sum(m) - 1; also config/analysis.yaml, power
+  term_positives: 0.984
+
+channels_as_drawn:                # the sample as first drawn: negatives at ranks 1-500 of the
+  negatives: {channels: 10885, share_repeated_pct: 28.0}   # ranked list, before 835 replacements;
+  positives: {channels: 4275, share_repeated_pct: 31.8}    # positives = the 5,415 frame positives.
+  largest_single_channel: {stratum: "georgia:local", videos: 59, class: negatives}
+  term_negatives: 1.797           # The earlier Methods text carried these figures; the frame stage
+  term_positives: 0.972           # recomputes them from the ranked lists so their origin stays verified.
+
+table_1b:                         # Country, Language, frame positives, frame negatives,
+  rows:                           # sampled positives, negatives replaced
+    - [Australia, English, 424, 4734, 418, 38]
+    - [Azerbaijan, Azerbaijani, 163, 2264, 163, 26]
+    - [Bangladesh, English, 115, 1995, 114, 32]
+    - [Canada, English, 423, 3175, 413, 36]
+    - [Canada, French, 133, 951, 130, 17]
+    - [China, English, 263, 2125, 254, 44]
+    - [China, Mandarin, 501, 2423, 470, 71]
+    - [Denmark, English, 120, 1734, 120, 46]
+    - [Denmark, Danish, 162, 2441, 159, 15]
+    - [Egypt, English, 42, 1643, 41, 36]
+    - [Egypt, Arabic, 252, 2045, 247, 33]
+    - [Estonia, Estonian, 118, 2967, 115, 11]
+    - [France, English, 144, 2433, 142, 38]
+    - [France, French, 113, 2004, 111, 29]
+    - [Georgia, English, 113, 2504, 111, 24]
+    - [Georgia, Georgian, 75, 899, 71, 19]
+    - [India, English, 545, 5122, 544, 29]
+    - [Indonesia, English, 278, 1835, 275, 38]
+    - [Indonesia, Indonesian, 288, 4509, 286, 11]
+    - [Iran, English, 75, 1066, 75, 51]
+    - [Iran, Persian, 105, 1190, 105, 38]
+    - [Japan, English, 113, 1011, 113, 32]
+    - [Japan, Japanese, 306, 1967, 303, 36]
+    - [Kazakhstan, English, 76, 1245, 76, 45]
+    - [Kazakhstan, Kazakh, 62, 1316, 60, 14]
+    - [Kenya, English, 326, 3525, 322, 15]
+    - [Latvia, Latvian, 80, 3331, 70, 11]
+  total: [5415, 62454, 5308, 835]
+
+transcripts:                      # Methods and SM3: videos without a transcript
+  negatives_without: 2355
+  positives_without: 383
+  positives_no_speech: 35
+  positives_unrecorded: 348       # no transcript file and no recorded reason

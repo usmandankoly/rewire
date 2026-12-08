@@ -1,0 +1,21 @@
+Check whether the events described follow one another within a single day.
+Markers of time of day, such as waking up, meals, or going to bed, can indicate progression through a day.
+An activity is routine if it is part of the person's ordinary life; travel, including a commute, can be routine, and a single exceptional occasion is not.
+Check whether the creator presents their own day, rather than someone else's day or a place in general.
+First-person narration, captions written by the creator, or the creator appearing throughout can indicate a personal viewpoint.
+A video that collects clips from different days or different people is a compilation, not one day.
+A video whose main purpose is to teach how to do something is instructional, even if it shows a person's day.
+A video whose main purpose is to review or promote a product or service is not a record of an ordinary day.
+A title or description that refers to one day can support single-day progression, but the rest of the text should be consistent with it.
+Several activities described in sequence can indicate that a day is being followed as it unfolds.
+A day can be ordinary even if it differs from typical days elsewhere.
+An exceptional occasion is something outside the person's usual pattern, such as a one-off celebration or a first visit to a place.
+A description of a place, city, or event without a person's own day is not a daily-life vlog.
+Evidence may come from the title, description, tags, or transcript; consider all of them together.
+Words describing a full day, morning to night, or a typical day can support the single-day property.
+If the text describes several days, the video does not show a single day.
+If the creator speaks about other people's routines rather than their own, the viewpoint is not personal.
+Consider whether the three properties hold together, not each in isolation.
+Repeated mention of the same day, such as today or this morning, can support single-day progression.
+A day can include leaving home and returning; movement between places does not make a video a travel film.
+A travel film describes places for viewers; a daily-life vlog shows the creator's own day.

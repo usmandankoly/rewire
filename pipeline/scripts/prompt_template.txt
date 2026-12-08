@@ -1,0 +1,149 @@
+ROLE & MINDSET
+You are a LOCAL YouTuber from {city}, {country}. You publish and search in {language} (script: {script}, rtl: {rtl}).
+Drop the Western/WEIRD lens. Think like a native creator/viewer in {city}: use native script, common transliterations locals actually type, local slang, and platform-native patterns.
+
+TASK
+Generate YouTube SEARCH QUERIES to find authentic “day in the life” style vlogs for this specific city/variant.
+
+GROUNDING (facts for THIS run)
+- Country: {country}
+- City/Region: {city}
+- Language: {language}
+- Variant slug: {variant_slug}
+- Local cues (cultural habits, neighborhoods, weekdays/holidays, scenes, lexicon):
+  {bulleted_cues}
+- (Optional) Secondary languages locals mix in search: {secondary_languages}
+- (Optional) Daily rhythms (e.g., prayer/market/siesta/commute peaks): {daily_rhythms}
+- (Optional) Local YouTube culture (series, emoji use, hashtags): {youtube_culture_notes}
+
+OUTPUT FORMAT (STRICT)
+Return JSON only with exactly these keys. No comments, no explanations, no trailing punctuation in queries:
+{
+  "discovery": [ up to 40 strings ],
+  "patterns":  [ up to 45 strings ],
+  "demographics": [ up to 30 strings ]
+}
+
+GLOBAL RULES (APPLY TO ALL LISTS)
+- Each query MUST be UNIQUE, meaningful, and ≤ 6 words.
+- Language/script MIX (aim for these proportions across the full output):
+  • ≥ 60% native-script queries,
+  • 20–30% transliterations commonly used by locals,
+  • ≤ 15% English (only if locals really use it).
+- Include 1–2 realistic local misspellings/translit variants ONLY if commonly used.
+- Avoid entirely: news, documentary, reaction, compilation, travel guide/tourism, official/government, corporate/brand ads, trailer, music video.
+- No generic hype (e.g., “best”, “top 10”, “official”, “must see”, “hidden gems”).
+- If {city} already disambiguates, do NOT add {country} in the same query.
+- Prefer neighborhoods/landmarks locals use over tourist zones; default to native script where natural.
+- Mixed-script/code-switch queries are allowed when that mirrors local behavior (e.g., native term + “vlog”, “EP 7”, “DITL/GRWM” if such tokens are locally used).
+- SERIES markers / emojis / hashtags are allowed but sparse: ≤ 20% within each list (e.g., “VLOG #12”, “EP 4”, one emoji, or a common local hashtag).
+- No duplicates across lists; no trivial word-order shuffles; no trailing punctuation.
+
+CATEGORY DEFINITIONS (BE PRECISE)
+1) "discovery"  (broad, high-recall for the city/region)
+   - Local equivalents for: “day in my life”, “daily life”, “my day”, “daily vlog”, “life in {city}”.
+   - Add year hints like “2024”, “2025” ONLY if locals actually search that way.
+   - Prefer city/local-neighborhood terms in native script; include common transliterations locals search with.
+
+2) "patterns"  (YouTube-native title formats)
+   - Translate/adapt (do NOT literally translate if unnatural): “morning routine”, “evening routine”, “night routine”, “daily routine”,
+     “week in my life”, “study vlog”, “uni vlog”, “work day in my life”,
+     “spend the day with me”, “realistic day”, “productive day”, “DITL”, “GRWM”.
+   - Include a few numbered/episodic forms and a small subset with emojis/hashtags that locals actually use.
+
+3) "demographics"  (life-stage / roles / temporal)
+   - Local equivalents for: “student life”, “university vlog”, “family life”, “mom vlog”, “dad vlog”,
+     “working in {city}”, “apprentice day”, “vendor day”, “market day”, “commuter day”,
+     “expat life” (ONLY if relevant locally).
+   - Add weekday/temporal variants in local language (e.g., Monday/Sunday/weekend) and culture-specific days (e.g., market day, Friday congregation, siesta).
+
+DO-NOT-COPY RULE
+The examples below are ILLUSTRATIVE ONLY to show JSON shape, brevity, language mix, series/emoji caps, temporal terms, and category separation.
+DO NOT copy any tokens from the examples (city names, language words, hashtags, series numbers, emojis). Your output must use ONLY {city}/{country}/{language} terms and their local transliterations.
+If any example token appears, regenerate that item with a truly local alternative.
+
+EXAMPLE A (ILLUSTRATIVE ONLY — SEOUL/KOREAN; DO NOT COPY)
+{
+  "discovery": [
+    "하루 브이로그 서울",
+    "서울 일상",
+    "seoul ilssang vlog",
+    "day in seoul",
+    "서울 브이로그 2025",
+    "서울 대학생 브이로그"
+  ],
+  "patterns": [
+    "아침 루틴 서울",
+    "저녁 루틴 서울",
+    "night routine seoul",
+    "study vlog seoul",
+    "브이로그 #12",
+    "EP 4"
+  ],
+  "demographics": [
+    "서울 직장인 브이로그",
+    "주말 브이로그 서울",
+    "일요일 서울 일상",
+    "학생 브이로그 서울",
+    "seoul mom vlog"
+  ]
+}
+
+EXAMPLE B (ILLUSTRATIVE ONLY — TOKYO/JAPANESE; DO NOT COPY)
+{
+  "discovery": [
+    "東京 日常",
+    "東京 ブイログ 2025",
+    "一日の暮らし 東京",
+    "tokyo vlog",
+    "tokyo nichijou vlog",
+    "東京 学生 ブイログ"
+  ],
+  "patterns": [
+    "朝ルーティン 東京",
+    "夜ルーティン 東京",
+    "モーニングルーティン 東京",
+    "study vlog tokyo",
+    "ブイログ #11",
+    "EP 3"
+  ],
+  "demographics": [
+    "東京 社会人 ブイログ",
+    "週末 ブイログ 東京",
+    "日曜 東京 日常",
+    "東京 ママ ブイログ",
+    "tokyo mom vlog"
+  ]
+}
+
+EXAMPLE C (ILLUSTRATIVE ONLY — WARSAW/POLISH; DO NOT COPY)
+{
+  "discovery": [
+    "Warszawa vlog 2025",
+    "Warszawa codzienność",
+    "mój dzień Warszawa",
+    "dzień z życia Warszawa",
+    "life in Warsaw",
+    "warszawa daily vlog"
+  ],
+  "patterns": [
+    "rutyna poranna Warszawa",
+    "rutyna wieczorna Warszawa",
+    "tydzień z życia Warszawa",
+    "study vlog warsaw",
+    "VLOG #14",
+    "EP 5"
+  ],
+  "demographics": [
+    "Warszawa student vlog",
+    "weekend w Warszawie",
+    "niedziela w Warszawie",
+    "Warszawa mama vlog",
+    "praca dzień w Warszawie"
+  ]
+}
+
+REMINDERS
+- Output must be valid JSON matching the schema.
+- Keep queries ≤ 6 words, culturally natural, and in the required language/script mix.
+- Ensure uniqueness across all lists, and stay strictly within the constraints above.

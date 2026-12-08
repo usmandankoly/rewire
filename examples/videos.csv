@@ -1,0 +1,2161 @@
+video_id,country,stratum,label,channel_id,input_text
+vid_0001,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0001
+Description: Synthetic description vid_0001.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0001."
+vid_0002,country01,country01:local,1,chan_country01_local_3,"Title: Synthetic title vid_0002
+Description: Synthetic description vid_0002.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0002."
+vid_0003,country01,country01:local,1,chan_country01_local_2,"Title: Synthetic title vid_0003
+Description: Synthetic description vid_0003.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0003."
+vid_0004,country01,country01:local,1,chan_country01_local_7,"Title: Synthetic title vid_0004
+Description: Synthetic description vid_0004.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0004."
+vid_0005,country01,country01:local,1,chan_country01_local_4,"Title: Synthetic title vid_0005
+Description: Synthetic description vid_0005.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0005."
+vid_0006,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0006
+Description: Synthetic description vid_0006.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0006."
+vid_0007,country01,country01:local,1,chan_country01_local_5,"Title: Synthetic title vid_0007
+Description: Synthetic description vid_0007.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0007."
+vid_0008,country01,country01:local,1,chan_country01_local_4,"Title: Synthetic title vid_0008
+Description: Synthetic description vid_0008.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0008."
+vid_0009,country01,country01:local,1,chan_country01_local_3,"Title: Synthetic title vid_0009
+Description: Synthetic description vid_0009.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0009."
+vid_0010,country01,country01:local,1,chan_country01_local_4,"Title: Synthetic title vid_0010
+Description: Synthetic description vid_0010.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0010."
+vid_0011,country01,country01:local,1,chan_country01_local_2,"Title: Synthetic title vid_0011
+Description: Synthetic description vid_0011.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0011."
+vid_0012,country01,country01:local,1,chan_country01_local_7,"Title: Synthetic title vid_0012
+Description: Synthetic description vid_0012.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0012."
+vid_0013,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0013
+Description: Synthetic description vid_0013.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0013."
+vid_0014,country01,country01:local,1,chan_country01_local_3,"Title: Synthetic title vid_0014
+Description: Synthetic description vid_0014.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0014."
+vid_0015,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0015
+Description: Synthetic description vid_0015.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0015."
+vid_0016,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0016
+Description: Synthetic description vid_0016.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0016."
+vid_0017,country01,country01:local,1,chan_country01_local_4,"Title: Synthetic title vid_0017
+Description: Synthetic description vid_0017.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0017."
+vid_0018,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0018
+Description: Synthetic description vid_0018.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0018."
+vid_0019,country01,country01:local,1,chan_country01_local_1,"Title: Synthetic title vid_0019
+Description: Synthetic description vid_0019.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0019."
+vid_0020,country01,country01:local,1,chan_country01_local_6,"Title: Synthetic title vid_0020
+Description: Synthetic description vid_0020.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0020."
+vid_0021,country01,country01:local,1,chan_country01_local_1,"Title: Synthetic title vid_0021
+Description: Synthetic description vid_0021.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0021."
+vid_0022,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0022
+Description: Synthetic description vid_0022.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0022."
+vid_0023,country01,country01:local,1,chan_country01_local_1,"Title: Synthetic title vid_0023
+Description: Synthetic description vid_0023.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0023."
+vid_0024,country01,country01:local,1,chan_country01_local_7,"Title: Synthetic title vid_0024
+Description: Synthetic description vid_0024.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0024."
+vid_0025,country01,country01:local,1,chan_country01_local_5,"Title: Synthetic title vid_0025
+Description: Synthetic description vid_0025.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0025."
+vid_0026,country01,country01:local,1,chan_country01_local_2,"Title: Synthetic title vid_0026
+Description: Synthetic description vid_0026.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0026."
+vid_0027,country01,country01:local,1,chan_country01_local_0,"Title: Synthetic title vid_0027
+Description: Synthetic description vid_0027.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0027."
+vid_0028,country01,country01:local,1,chan_country01_local_1,"Title: Synthetic title vid_0028
+Description: Synthetic description vid_0028.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0028."
+vid_0029,country01,country01:local,1,chan_country01_local_7,"Title: Synthetic title vid_0029
+Description: Synthetic description vid_0029.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0029."
+vid_0030,country01,country01:local,1,chan_country01_local_3,"Title: Synthetic title vid_0030
+Description: Synthetic description vid_0030.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0030."
+vid_0031,country01,country01:local,0,chan_country01_local_7,"Title: Synthetic title vid_0031
+Description: Synthetic description vid_0031.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0031."
+vid_0032,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0032
+Description: Synthetic description vid_0032.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0032."
+vid_0033,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0033
+Description: Synthetic description vid_0033.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0033."
+vid_0034,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0034
+Description: Synthetic description vid_0034.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0034."
+vid_0035,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0035
+Description: Synthetic description vid_0035.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0035."
+vid_0036,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0036
+Description: Synthetic description vid_0036.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0036."
+vid_0037,country01,country01:local,0,chan_country01_local_6,"Title: Synthetic title vid_0037
+Description: Synthetic description vid_0037.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0037."
+vid_0038,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0038
+Description: Synthetic description vid_0038.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0038."
+vid_0039,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0039
+Description: Synthetic description vid_0039.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0039."
+vid_0040,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0040
+Description: Synthetic description vid_0040.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0040."
+vid_0041,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0041
+Description: Synthetic description vid_0041.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0041."
+vid_0042,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0042
+Description: Synthetic description vid_0042.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0042."
+vid_0043,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0043
+Description: Synthetic description vid_0043.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0043."
+vid_0044,country01,country01:local,0,chan_country01_local_7,"Title: Synthetic title vid_0044
+Description: Synthetic description vid_0044.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0044."
+vid_0045,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0045
+Description: Synthetic description vid_0045.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0045."
+vid_0046,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0046
+Description: Synthetic description vid_0046.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0046."
+vid_0047,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0047
+Description: Synthetic description vid_0047.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0047."
+vid_0048,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0048
+Description: Synthetic description vid_0048.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0048."
+vid_0049,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0049
+Description: Synthetic description vid_0049.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0049."
+vid_0050,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0050
+Description: Synthetic description vid_0050.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0050."
+vid_0051,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0051
+Description: Synthetic description vid_0051.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0051."
+vid_0052,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0052
+Description: Synthetic description vid_0052.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0052."
+vid_0053,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0053
+Description: Synthetic description vid_0053.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0053."
+vid_0054,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0054
+Description: Synthetic description vid_0054.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0054."
+vid_0055,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0055
+Description: Synthetic description vid_0055.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0055."
+vid_0056,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0056
+Description: Synthetic description vid_0056.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0056."
+vid_0057,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0057
+Description: Synthetic description vid_0057.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0057."
+vid_0058,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0058
+Description: Synthetic description vid_0058.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0058."
+vid_0059,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0059
+Description: Synthetic description vid_0059.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0059."
+vid_0060,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0060
+Description: Synthetic description vid_0060.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0060."
+vid_0061,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0061
+Description: Synthetic description vid_0061.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0061."
+vid_0062,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0062
+Description: Synthetic description vid_0062.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0062."
+vid_0063,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0063
+Description: Synthetic description vid_0063.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0063."
+vid_0064,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0064
+Description: Synthetic description vid_0064.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0064."
+vid_0065,country01,country01:local,0,chan_country01_local_6,"Title: Synthetic title vid_0065
+Description: Synthetic description vid_0065.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0065."
+vid_0066,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0066
+Description: Synthetic description vid_0066.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0066."
+vid_0067,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0067
+Description: Synthetic description vid_0067.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0067."
+vid_0068,country01,country01:local,0,chan_country01_local_6,"Title: Synthetic title vid_0068
+Description: Synthetic description vid_0068.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0068."
+vid_0069,country01,country01:local,0,chan_country01_local_6,"Title: Synthetic title vid_0069
+Description: Synthetic description vid_0069.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0069."
+vid_0070,country01,country01:local,0,chan_country01_local_7,"Title: Synthetic title vid_0070
+Description: Synthetic description vid_0070.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0070."
+vid_0071,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0071
+Description: Synthetic description vid_0071.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0071."
+vid_0072,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0072
+Description: Synthetic description vid_0072.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0072."
+vid_0073,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0073
+Description: Synthetic description vid_0073.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0073."
+vid_0074,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0074
+Description: Synthetic description vid_0074.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0074."
+vid_0075,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0075
+Description: Synthetic description vid_0075.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0075."
+vid_0076,country01,country01:local,0,chan_country01_local_3,"Title: Synthetic title vid_0076
+Description: Synthetic description vid_0076.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0076."
+vid_0077,country01,country01:local,0,chan_country01_local_4,"Title: Synthetic title vid_0077
+Description: Synthetic description vid_0077.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0077."
+vid_0078,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0078
+Description: Synthetic description vid_0078.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0078."
+vid_0079,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0079
+Description: Synthetic description vid_0079.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0079."
+vid_0080,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0080
+Description: Synthetic description vid_0080.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0080."
+vid_0081,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0081
+Description: Synthetic description vid_0081.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0081."
+vid_0082,country01,country01:local,0,chan_country01_local_7,"Title: Synthetic title vid_0082
+Description: Synthetic description vid_0082.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0082."
+vid_0083,country01,country01:local,0,chan_country01_local_6,"Title: Synthetic title vid_0083
+Description: Synthetic description vid_0083.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0083."
+vid_0084,country01,country01:local,0,chan_country01_local_5,"Title: Synthetic title vid_0084
+Description: Synthetic description vid_0084.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0084."
+vid_0085,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0085
+Description: Synthetic description vid_0085.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0085."
+vid_0086,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0086
+Description: Synthetic description vid_0086.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0086."
+vid_0087,country01,country01:local,0,chan_country01_local_7,"Title: Synthetic title vid_0087
+Description: Synthetic description vid_0087.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0087."
+vid_0088,country01,country01:local,0,chan_country01_local_0,"Title: Synthetic title vid_0088
+Description: Synthetic description vid_0088.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0088."
+vid_0089,country01,country01:local,0,chan_country01_local_2,"Title: Synthetic title vid_0089
+Description: Synthetic description vid_0089.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0089."
+vid_0090,country01,country01:local,0,chan_country01_local_1,"Title: Synthetic title vid_0090
+Description: Synthetic description vid_0090.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0090."
+vid_0091,country01,country01:english,1,chan_country01_english_7,"Title: Synthetic title vid_0091
+Description: Synthetic description vid_0091.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0091."
+vid_0092,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0092
+Description: Synthetic description vid_0092.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0092."
+vid_0093,country01,country01:english,1,chan_country01_english_2,"Title: Synthetic title vid_0093
+Description: Synthetic description vid_0093.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0093."
+vid_0094,country01,country01:english,1,chan_country01_english_3,"Title: Synthetic title vid_0094
+Description: Synthetic description vid_0094.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0094."
+vid_0095,country01,country01:english,1,chan_country01_english_2,"Title: Synthetic title vid_0095
+Description: Synthetic description vid_0095.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0095."
+vid_0096,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0096
+Description: Synthetic description vid_0096.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0096."
+vid_0097,country01,country01:english,1,chan_country01_english_1,"Title: Synthetic title vid_0097
+Description: Synthetic description vid_0097.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0097."
+vid_0098,country01,country01:english,1,chan_country01_english_4,"Title: Synthetic title vid_0098
+Description: Synthetic description vid_0098.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0098."
+vid_0099,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0099
+Description: Synthetic description vid_0099.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0099."
+vid_0100,country01,country01:english,1,chan_country01_english_1,"Title: Synthetic title vid_0100
+Description: Synthetic description vid_0100.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0100."
+vid_0101,country01,country01:english,1,chan_country01_english_3,"Title: Synthetic title vid_0101
+Description: Synthetic description vid_0101.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0101."
+vid_0102,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0102
+Description: Synthetic description vid_0102.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0102."
+vid_0103,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0103
+Description: Synthetic description vid_0103.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0103."
+vid_0104,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0104
+Description: Synthetic description vid_0104.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0104."
+vid_0105,country01,country01:english,1,chan_country01_english_4,"Title: Synthetic title vid_0105
+Description: Synthetic description vid_0105.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0105."
+vid_0106,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0106
+Description: Synthetic description vid_0106.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0106."
+vid_0107,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0107
+Description: Synthetic description vid_0107.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0107."
+vid_0108,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0108
+Description: Synthetic description vid_0108.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0108."
+vid_0109,country01,country01:english,1,chan_country01_english_2,"Title: Synthetic title vid_0109
+Description: Synthetic description vid_0109.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0109."
+vid_0110,country01,country01:english,1,chan_country01_english_2,"Title: Synthetic title vid_0110
+Description: Synthetic description vid_0110.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0110."
+vid_0111,country01,country01:english,1,chan_country01_english_7,"Title: Synthetic title vid_0111
+Description: Synthetic description vid_0111.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0111."
+vid_0112,country01,country01:english,1,chan_country01_english_3,"Title: Synthetic title vid_0112
+Description: Synthetic description vid_0112.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0112."
+vid_0113,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0113
+Description: Synthetic description vid_0113.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0113."
+vid_0114,country01,country01:english,1,chan_country01_english_7,"Title: Synthetic title vid_0114
+Description: Synthetic description vid_0114.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0114."
+vid_0115,country01,country01:english,1,chan_country01_english_7,"Title: Synthetic title vid_0115
+Description: Synthetic description vid_0115.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0115."
+vid_0116,country01,country01:english,1,chan_country01_english_3,"Title: Synthetic title vid_0116
+Description: Synthetic description vid_0116.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0116."
+vid_0117,country01,country01:english,1,chan_country01_english_4,"Title: Synthetic title vid_0117
+Description: Synthetic description vid_0117.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0117."
+vid_0118,country01,country01:english,1,chan_country01_english_2,"Title: Synthetic title vid_0118
+Description: Synthetic description vid_0118.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0118."
+vid_0119,country01,country01:english,1,chan_country01_english_0,"Title: Synthetic title vid_0119
+Description: Synthetic description vid_0119.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0119."
+vid_0120,country01,country01:english,1,chan_country01_english_5,"Title: Synthetic title vid_0120
+Description: Synthetic description vid_0120.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0120."
+vid_0121,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0121
+Description: Synthetic description vid_0121.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0121."
+vid_0122,country01,country01:english,0,chan_country01_english_5,"Title: Synthetic title vid_0122
+Description: Synthetic description vid_0122.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0122."
+vid_0123,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0123
+Description: Synthetic description vid_0123.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0123."
+vid_0124,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0124
+Description: Synthetic description vid_0124.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0124."
+vid_0125,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0125
+Description: Synthetic description vid_0125.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0125."
+vid_0126,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0126
+Description: Synthetic description vid_0126.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0126."
+vid_0127,country01,country01:english,0,chan_country01_english_5,"Title: Synthetic title vid_0127
+Description: Synthetic description vid_0127.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0127."
+vid_0128,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0128
+Description: Synthetic description vid_0128.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0128."
+vid_0129,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0129
+Description: Synthetic description vid_0129.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0129."
+vid_0130,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0130
+Description: Synthetic description vid_0130.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0130."
+vid_0131,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0131
+Description: Synthetic description vid_0131.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0131."
+vid_0132,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0132
+Description: Synthetic description vid_0132.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0132."
+vid_0133,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0133
+Description: Synthetic description vid_0133.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0133."
+vid_0134,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0134
+Description: Synthetic description vid_0134.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0134."
+vid_0135,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0135
+Description: Synthetic description vid_0135.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0135."
+vid_0136,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0136
+Description: Synthetic description vid_0136.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0136."
+vid_0137,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0137
+Description: Synthetic description vid_0137.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0137."
+vid_0138,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0138
+Description: Synthetic description vid_0138.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0138."
+vid_0139,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0139
+Description: Synthetic description vid_0139.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0139."
+vid_0140,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0140
+Description: Synthetic description vid_0140.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0140."
+vid_0141,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0141
+Description: Synthetic description vid_0141.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0141."
+vid_0142,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0142
+Description: Synthetic description vid_0142.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0142."
+vid_0143,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0143
+Description: Synthetic description vid_0143.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0143."
+vid_0144,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0144
+Description: Synthetic description vid_0144.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0144."
+vid_0145,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0145
+Description: Synthetic description vid_0145.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0145."
+vid_0146,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0146
+Description: Synthetic description vid_0146.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0146."
+vid_0147,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0147
+Description: Synthetic description vid_0147.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0147."
+vid_0148,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0148
+Description: Synthetic description vid_0148.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0148."
+vid_0149,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0149
+Description: Synthetic description vid_0149.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0149."
+vid_0150,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0150
+Description: Synthetic description vid_0150.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0150."
+vid_0151,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0151
+Description: Synthetic description vid_0151.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0151."
+vid_0152,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0152
+Description: Synthetic description vid_0152.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0152."
+vid_0153,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0153
+Description: Synthetic description vid_0153.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0153."
+vid_0154,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0154
+Description: Synthetic description vid_0154.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0154."
+vid_0155,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0155
+Description: Synthetic description vid_0155.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0155."
+vid_0156,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0156
+Description: Synthetic description vid_0156.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0156."
+vid_0157,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0157
+Description: Synthetic description vid_0157.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0157."
+vid_0158,country01,country01:english,0,chan_country01_english_5,"Title: Synthetic title vid_0158
+Description: Synthetic description vid_0158.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0158."
+vid_0159,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0159
+Description: Synthetic description vid_0159.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0159."
+vid_0160,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0160
+Description: Synthetic description vid_0160.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0160."
+vid_0161,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0161
+Description: Synthetic description vid_0161.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0161."
+vid_0162,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0162
+Description: Synthetic description vid_0162.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0162."
+vid_0163,country01,country01:english,0,chan_country01_english_0,"Title: Synthetic title vid_0163
+Description: Synthetic description vid_0163.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0163."
+vid_0164,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0164
+Description: Synthetic description vid_0164.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0164."
+vid_0165,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0165
+Description: Synthetic description vid_0165.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0165."
+vid_0166,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0166
+Description: Synthetic description vid_0166.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0166."
+vid_0167,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0167
+Description: Synthetic description vid_0167.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0167."
+vid_0168,country01,country01:english,0,chan_country01_english_1,"Title: Synthetic title vid_0168
+Description: Synthetic description vid_0168.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0168."
+vid_0169,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0169
+Description: Synthetic description vid_0169.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0169."
+vid_0170,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0170
+Description: Synthetic description vid_0170.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0170."
+vid_0171,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0171
+Description: Synthetic description vid_0171.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0171."
+vid_0172,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0172
+Description: Synthetic description vid_0172.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0172."
+vid_0173,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0173
+Description: Synthetic description vid_0173.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0173."
+vid_0174,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0174
+Description: Synthetic description vid_0174.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0174."
+vid_0175,country01,country01:english,0,chan_country01_english_2,"Title: Synthetic title vid_0175
+Description: Synthetic description vid_0175.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0175."
+vid_0176,country01,country01:english,0,chan_country01_english_5,"Title: Synthetic title vid_0176
+Description: Synthetic description vid_0176.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0176."
+vid_0177,country01,country01:english,0,chan_country01_english_7,"Title: Synthetic title vid_0177
+Description: Synthetic description vid_0177.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0177."
+vid_0178,country01,country01:english,0,chan_country01_english_6,"Title: Synthetic title vid_0178
+Description: Synthetic description vid_0178.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0178."
+vid_0179,country01,country01:english,0,chan_country01_english_4,"Title: Synthetic title vid_0179
+Description: Synthetic description vid_0179.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0179."
+vid_0180,country01,country01:english,0,chan_country01_english_3,"Title: Synthetic title vid_0180
+Description: Synthetic description vid_0180.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0180."
+vid_0181,country02,country02:local,1,chan_country02_local_6,"Title: Synthetic title vid_0181
+Description: Synthetic description vid_0181.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0181."
+vid_0182,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0182
+Description: Synthetic description vid_0182.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0182."
+vid_0183,country02,country02:local,1,chan_country02_local_1,"Title: Synthetic title vid_0183
+Description: Synthetic description vid_0183.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0183."
+vid_0184,country02,country02:local,1,chan_country02_local_7,"Title: Synthetic title vid_0184
+Description: Synthetic description vid_0184.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0184."
+vid_0185,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0185
+Description: Synthetic description vid_0185.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0185."
+vid_0186,country02,country02:local,1,chan_country02_local_3,"Title: Synthetic title vid_0186
+Description: Synthetic description vid_0186.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0186."
+vid_0187,country02,country02:local,1,chan_country02_local_6,"Title: Synthetic title vid_0187
+Description: Synthetic description vid_0187.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0187."
+vid_0188,country02,country02:local,1,chan_country02_local_3,"Title: Synthetic title vid_0188
+Description: Synthetic description vid_0188.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0188."
+vid_0189,country02,country02:local,1,chan_country02_local_2,"Title: Synthetic title vid_0189
+Description: Synthetic description vid_0189.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0189."
+vid_0190,country02,country02:local,1,chan_country02_local_7,"Title: Synthetic title vid_0190
+Description: Synthetic description vid_0190.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0190."
+vid_0191,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0191
+Description: Synthetic description vid_0191.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0191."
+vid_0192,country02,country02:local,1,chan_country02_local_3,"Title: Synthetic title vid_0192
+Description: Synthetic description vid_0192.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0192."
+vid_0193,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0193
+Description: Synthetic description vid_0193.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0193."
+vid_0194,country02,country02:local,1,chan_country02_local_4,"Title: Synthetic title vid_0194
+Description: Synthetic description vid_0194.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0194."
+vid_0195,country02,country02:local,1,chan_country02_local_4,"Title: Synthetic title vid_0195
+Description: Synthetic description vid_0195.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0195."
+vid_0196,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0196
+Description: Synthetic description vid_0196.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0196."
+vid_0197,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0197
+Description: Synthetic description vid_0197.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0197."
+vid_0198,country02,country02:local,1,chan_country02_local_3,"Title: Synthetic title vid_0198
+Description: Synthetic description vid_0198.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0198."
+vid_0199,country02,country02:local,1,chan_country02_local_7,"Title: Synthetic title vid_0199
+Description: Synthetic description vid_0199.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0199."
+vid_0200,country02,country02:local,1,chan_country02_local_0,"Title: Synthetic title vid_0200
+Description: Synthetic description vid_0200.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0200."
+vid_0201,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0201
+Description: Synthetic description vid_0201.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0201."
+vid_0202,country02,country02:local,1,chan_country02_local_2,"Title: Synthetic title vid_0202
+Description: Synthetic description vid_0202.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0202."
+vid_0203,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0203
+Description: Synthetic description vid_0203.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0203."
+vid_0204,country02,country02:local,1,chan_country02_local_5,"Title: Synthetic title vid_0204
+Description: Synthetic description vid_0204.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0204."
+vid_0205,country02,country02:local,1,chan_country02_local_2,"Title: Synthetic title vid_0205
+Description: Synthetic description vid_0205.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0205."
+vid_0206,country02,country02:local,1,chan_country02_local_7,"Title: Synthetic title vid_0206
+Description: Synthetic description vid_0206.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0206."
+vid_0207,country02,country02:local,1,chan_country02_local_2,"Title: Synthetic title vid_0207
+Description: Synthetic description vid_0207.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0207."
+vid_0208,country02,country02:local,1,chan_country02_local_2,"Title: Synthetic title vid_0208
+Description: Synthetic description vid_0208.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0208."
+vid_0209,country02,country02:local,1,chan_country02_local_7,"Title: Synthetic title vid_0209
+Description: Synthetic description vid_0209.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0209."
+vid_0210,country02,country02:local,1,chan_country02_local_1,"Title: Synthetic title vid_0210
+Description: Synthetic description vid_0210.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0210."
+vid_0211,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0211
+Description: Synthetic description vid_0211.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0211."
+vid_0212,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0212
+Description: Synthetic description vid_0212.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0212."
+vid_0213,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0213
+Description: Synthetic description vid_0213.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0213."
+vid_0214,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0214
+Description: Synthetic description vid_0214.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0214."
+vid_0215,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0215
+Description: Synthetic description vid_0215.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0215."
+vid_0216,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0216
+Description: Synthetic description vid_0216.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0216."
+vid_0217,country02,country02:local,0,chan_country02_local_6,"Title: Synthetic title vid_0217
+Description: Synthetic description vid_0217.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0217."
+vid_0218,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0218
+Description: Synthetic description vid_0218.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0218."
+vid_0219,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0219
+Description: Synthetic description vid_0219.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0219."
+vid_0220,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0220
+Description: Synthetic description vid_0220.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0220."
+vid_0221,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0221
+Description: Synthetic description vid_0221.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0221."
+vid_0222,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0222
+Description: Synthetic description vid_0222.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0222."
+vid_0223,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0223
+Description: Synthetic description vid_0223.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0223."
+vid_0224,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0224
+Description: Synthetic description vid_0224.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0224."
+vid_0225,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0225
+Description: Synthetic description vid_0225.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0225."
+vid_0226,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0226
+Description: Synthetic description vid_0226.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0226."
+vid_0227,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0227
+Description: Synthetic description vid_0227.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0227."
+vid_0228,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0228
+Description: Synthetic description vid_0228.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0228."
+vid_0229,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0229
+Description: Synthetic description vid_0229.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0229."
+vid_0230,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0230
+Description: Synthetic description vid_0230.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0230."
+vid_0231,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0231
+Description: Synthetic description vid_0231.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0231."
+vid_0232,country02,country02:local,0,chan_country02_local_1,"Title: Synthetic title vid_0232
+Description: Synthetic description vid_0232.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0232."
+vid_0233,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0233
+Description: Synthetic description vid_0233.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0233."
+vid_0234,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0234
+Description: Synthetic description vid_0234.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0234."
+vid_0235,country02,country02:local,0,chan_country02_local_6,"Title: Synthetic title vid_0235
+Description: Synthetic description vid_0235.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0235."
+vid_0236,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0236
+Description: Synthetic description vid_0236.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0236."
+vid_0237,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0237
+Description: Synthetic description vid_0237.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0237."
+vid_0238,country02,country02:local,0,chan_country02_local_1,"Title: Synthetic title vid_0238
+Description: Synthetic description vid_0238.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0238."
+vid_0239,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0239
+Description: Synthetic description vid_0239.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0239."
+vid_0240,country02,country02:local,0,chan_country02_local_1,"Title: Synthetic title vid_0240
+Description: Synthetic description vid_0240.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0240."
+vid_0241,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0241
+Description: Synthetic description vid_0241.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0241."
+vid_0242,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0242
+Description: Synthetic description vid_0242.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0242."
+vid_0243,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0243
+Description: Synthetic description vid_0243.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0243."
+vid_0244,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0244
+Description: Synthetic description vid_0244.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0244."
+vid_0245,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0245
+Description: Synthetic description vid_0245.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0245."
+vid_0246,country02,country02:local,0,chan_country02_local_6,"Title: Synthetic title vid_0246
+Description: Synthetic description vid_0246.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0246."
+vid_0247,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0247
+Description: Synthetic description vid_0247.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0247."
+vid_0248,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0248
+Description: Synthetic description vid_0248.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0248."
+vid_0249,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0249
+Description: Synthetic description vid_0249.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0249."
+vid_0250,country02,country02:local,0,chan_country02_local_1,"Title: Synthetic title vid_0250
+Description: Synthetic description vid_0250.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0250."
+vid_0251,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0251
+Description: Synthetic description vid_0251.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0251."
+vid_0252,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0252
+Description: Synthetic description vid_0252.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0252."
+vid_0253,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0253
+Description: Synthetic description vid_0253.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0253."
+vid_0254,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0254
+Description: Synthetic description vid_0254.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0254."
+vid_0255,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0255
+Description: Synthetic description vid_0255.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0255."
+vid_0256,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0256
+Description: Synthetic description vid_0256.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0256."
+vid_0257,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0257
+Description: Synthetic description vid_0257.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0257."
+vid_0258,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0258
+Description: Synthetic description vid_0258.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0258."
+vid_0259,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0259
+Description: Synthetic description vid_0259.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0259."
+vid_0260,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0260
+Description: Synthetic description vid_0260.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0260."
+vid_0261,country02,country02:local,0,chan_country02_local_6,"Title: Synthetic title vid_0261
+Description: Synthetic description vid_0261.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0261."
+vid_0262,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0262
+Description: Synthetic description vid_0262.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0262."
+vid_0263,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0263
+Description: Synthetic description vid_0263.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0263."
+vid_0264,country02,country02:local,0,chan_country02_local_3,"Title: Synthetic title vid_0264
+Description: Synthetic description vid_0264.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0264."
+vid_0265,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0265
+Description: Synthetic description vid_0265.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0265."
+vid_0266,country02,country02:local,0,chan_country02_local_0,"Title: Synthetic title vid_0266
+Description: Synthetic description vid_0266.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0266."
+vid_0267,country02,country02:local,0,chan_country02_local_7,"Title: Synthetic title vid_0267
+Description: Synthetic description vid_0267.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0267."
+vid_0268,country02,country02:local,0,chan_country02_local_4,"Title: Synthetic title vid_0268
+Description: Synthetic description vid_0268.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0268."
+vid_0269,country02,country02:local,0,chan_country02_local_2,"Title: Synthetic title vid_0269
+Description: Synthetic description vid_0269.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0269."
+vid_0270,country02,country02:local,0,chan_country02_local_5,"Title: Synthetic title vid_0270
+Description: Synthetic description vid_0270.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0270."
+vid_0271,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0271
+Description: Synthetic description vid_0271.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0271."
+vid_0272,country02,country02:english,1,chan_country02_english_1,"Title: Synthetic title vid_0272
+Description: Synthetic description vid_0272.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0272."
+vid_0273,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0273
+Description: Synthetic description vid_0273.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0273."
+vid_0274,country02,country02:english,1,chan_country02_english_3,"Title: Synthetic title vid_0274
+Description: Synthetic description vid_0274.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0274."
+vid_0275,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0275
+Description: Synthetic description vid_0275.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0275."
+vid_0276,country02,country02:english,1,chan_country02_english_6,"Title: Synthetic title vid_0276
+Description: Synthetic description vid_0276.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0276."
+vid_0277,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0277
+Description: Synthetic description vid_0277.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0277."
+vid_0278,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0278
+Description: Synthetic description vid_0278.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0278."
+vid_0279,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0279
+Description: Synthetic description vid_0279.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0279."
+vid_0280,country02,country02:english,1,chan_country02_english_0,"Title: Synthetic title vid_0280
+Description: Synthetic description vid_0280.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0280."
+vid_0281,country02,country02:english,1,chan_country02_english_3,"Title: Synthetic title vid_0281
+Description: Synthetic description vid_0281.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0281."
+vid_0282,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0282
+Description: Synthetic description vid_0282.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0282."
+vid_0283,country02,country02:english,1,chan_country02_english_3,"Title: Synthetic title vid_0283
+Description: Synthetic description vid_0283.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0283."
+vid_0284,country02,country02:english,1,chan_country02_english_2,"Title: Synthetic title vid_0284
+Description: Synthetic description vid_0284.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0284."
+vid_0285,country02,country02:english,1,chan_country02_english_5,"Title: Synthetic title vid_0285
+Description: Synthetic description vid_0285.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0285."
+vid_0286,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0286
+Description: Synthetic description vid_0286.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0286."
+vid_0287,country02,country02:english,1,chan_country02_english_5,"Title: Synthetic title vid_0287
+Description: Synthetic description vid_0287.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0287."
+vid_0288,country02,country02:english,1,chan_country02_english_4,"Title: Synthetic title vid_0288
+Description: Synthetic description vid_0288.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0288."
+vid_0289,country02,country02:english,1,chan_country02_english_2,"Title: Synthetic title vid_0289
+Description: Synthetic description vid_0289.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0289."
+vid_0290,country02,country02:english,1,chan_country02_english_6,"Title: Synthetic title vid_0290
+Description: Synthetic description vid_0290.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0290."
+vid_0291,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0291
+Description: Synthetic description vid_0291.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0291."
+vid_0292,country02,country02:english,1,chan_country02_english_1,"Title: Synthetic title vid_0292
+Description: Synthetic description vid_0292.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0292."
+vid_0293,country02,country02:english,1,chan_country02_english_3,"Title: Synthetic title vid_0293
+Description: Synthetic description vid_0293.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0293."
+vid_0294,country02,country02:english,1,chan_country02_english_6,"Title: Synthetic title vid_0294
+Description: Synthetic description vid_0294.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0294."
+vid_0295,country02,country02:english,1,chan_country02_english_1,"Title: Synthetic title vid_0295
+Description: Synthetic description vid_0295.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0295."
+vid_0296,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0296
+Description: Synthetic description vid_0296.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0296."
+vid_0297,country02,country02:english,1,chan_country02_english_6,"Title: Synthetic title vid_0297
+Description: Synthetic description vid_0297.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0297."
+vid_0298,country02,country02:english,1,chan_country02_english_0,"Title: Synthetic title vid_0298
+Description: Synthetic description vid_0298.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0298."
+vid_0299,country02,country02:english,1,chan_country02_english_2,"Title: Synthetic title vid_0299
+Description: Synthetic description vid_0299.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0299."
+vid_0300,country02,country02:english,1,chan_country02_english_7,"Title: Synthetic title vid_0300
+Description: Synthetic description vid_0300.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0300."
+vid_0301,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0301
+Description: Synthetic description vid_0301.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0301."
+vid_0302,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0302
+Description: Synthetic description vid_0302.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0302."
+vid_0303,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0303
+Description: Synthetic description vid_0303.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0303."
+vid_0304,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0304
+Description: Synthetic description vid_0304.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0304."
+vid_0305,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0305
+Description: Synthetic description vid_0305.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0305."
+vid_0306,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0306
+Description: Synthetic description vid_0306.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0306."
+vid_0307,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0307
+Description: Synthetic description vid_0307.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0307."
+vid_0308,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0308
+Description: Synthetic description vid_0308.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0308."
+vid_0309,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0309
+Description: Synthetic description vid_0309.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0309."
+vid_0310,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0310
+Description: Synthetic description vid_0310.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0310."
+vid_0311,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0311
+Description: Synthetic description vid_0311.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0311."
+vid_0312,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0312
+Description: Synthetic description vid_0312.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0312."
+vid_0313,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0313
+Description: Synthetic description vid_0313.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0313."
+vid_0314,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0314
+Description: Synthetic description vid_0314.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0314."
+vid_0315,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0315
+Description: Synthetic description vid_0315.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0315."
+vid_0316,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0316
+Description: Synthetic description vid_0316.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0316."
+vid_0317,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0317
+Description: Synthetic description vid_0317.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0317."
+vid_0318,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0318
+Description: Synthetic description vid_0318.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0318."
+vid_0319,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0319
+Description: Synthetic description vid_0319.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0319."
+vid_0320,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0320
+Description: Synthetic description vid_0320.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0320."
+vid_0321,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0321
+Description: Synthetic description vid_0321.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0321."
+vid_0322,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0322
+Description: Synthetic description vid_0322.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0322."
+vid_0323,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0323
+Description: Synthetic description vid_0323.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0323."
+vid_0324,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0324
+Description: Synthetic description vid_0324.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0324."
+vid_0325,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0325
+Description: Synthetic description vid_0325.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0325."
+vid_0326,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0326
+Description: Synthetic description vid_0326.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0326."
+vid_0327,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0327
+Description: Synthetic description vid_0327.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0327."
+vid_0328,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0328
+Description: Synthetic description vid_0328.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0328."
+vid_0329,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0329
+Description: Synthetic description vid_0329.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0329."
+vid_0330,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0330
+Description: Synthetic description vid_0330.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0330."
+vid_0331,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0331
+Description: Synthetic description vid_0331.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0331."
+vid_0332,country02,country02:english,0,chan_country02_english_6,"Title: Synthetic title vid_0332
+Description: Synthetic description vid_0332.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0332."
+vid_0333,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0333
+Description: Synthetic description vid_0333.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0333."
+vid_0334,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0334
+Description: Synthetic description vid_0334.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0334."
+vid_0335,country02,country02:english,0,chan_country02_english_2,"Title: Synthetic title vid_0335
+Description: Synthetic description vid_0335.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0335."
+vid_0336,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0336
+Description: Synthetic description vid_0336.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0336."
+vid_0337,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0337
+Description: Synthetic description vid_0337.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0337."
+vid_0338,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0338
+Description: Synthetic description vid_0338.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0338."
+vid_0339,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0339
+Description: Synthetic description vid_0339.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0339."
+vid_0340,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0340
+Description: Synthetic description vid_0340.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0340."
+vid_0341,country02,country02:english,0,chan_country02_english_6,"Title: Synthetic title vid_0341
+Description: Synthetic description vid_0341.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0341."
+vid_0342,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0342
+Description: Synthetic description vid_0342.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0342."
+vid_0343,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0343
+Description: Synthetic description vid_0343.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0343."
+vid_0344,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0344
+Description: Synthetic description vid_0344.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0344."
+vid_0345,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0345
+Description: Synthetic description vid_0345.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0345."
+vid_0346,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0346
+Description: Synthetic description vid_0346.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0346."
+vid_0347,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0347
+Description: Synthetic description vid_0347.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0347."
+vid_0348,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0348
+Description: Synthetic description vid_0348.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0348."
+vid_0349,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0349
+Description: Synthetic description vid_0349.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0349."
+vid_0350,country02,country02:english,0,chan_country02_english_3,"Title: Synthetic title vid_0350
+Description: Synthetic description vid_0350.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0350."
+vid_0351,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0351
+Description: Synthetic description vid_0351.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0351."
+vid_0352,country02,country02:english,0,chan_country02_english_1,"Title: Synthetic title vid_0352
+Description: Synthetic description vid_0352.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0352."
+vid_0353,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0353
+Description: Synthetic description vid_0353.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0353."
+vid_0354,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0354
+Description: Synthetic description vid_0354.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0354."
+vid_0355,country02,country02:english,0,chan_country02_english_6,"Title: Synthetic title vid_0355
+Description: Synthetic description vid_0355.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0355."
+vid_0356,country02,country02:english,0,chan_country02_english_0,"Title: Synthetic title vid_0356
+Description: Synthetic description vid_0356.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0356."
+vid_0357,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0357
+Description: Synthetic description vid_0357.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0357."
+vid_0358,country02,country02:english,0,chan_country02_english_5,"Title: Synthetic title vid_0358
+Description: Synthetic description vid_0358.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0358."
+vid_0359,country02,country02:english,0,chan_country02_english_7,"Title: Synthetic title vid_0359
+Description: Synthetic description vid_0359.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0359."
+vid_0360,country02,country02:english,0,chan_country02_english_4,"Title: Synthetic title vid_0360
+Description: Synthetic description vid_0360.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0360."
+vid_0361,country03,country03:local,1,chan_country03_local_5,"Title: Synthetic title vid_0361
+Description: Synthetic description vid_0361.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0361."
+vid_0362,country03,country03:local,1,chan_country03_local_1,"Title: Synthetic title vid_0362
+Description: Synthetic description vid_0362.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0362."
+vid_0363,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0363
+Description: Synthetic description vid_0363.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0363."
+vid_0364,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0364
+Description: Synthetic description vid_0364.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0364."
+vid_0365,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0365
+Description: Synthetic description vid_0365.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0365."
+vid_0366,country03,country03:local,1,chan_country03_local_0,"Title: Synthetic title vid_0366
+Description: Synthetic description vid_0366.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0366."
+vid_0367,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0367
+Description: Synthetic description vid_0367.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0367."
+vid_0368,country03,country03:local,1,chan_country03_local_3,"Title: Synthetic title vid_0368
+Description: Synthetic description vid_0368.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0368."
+vid_0369,country03,country03:local,1,chan_country03_local_3,"Title: Synthetic title vid_0369
+Description: Synthetic description vid_0369.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0369."
+vid_0370,country03,country03:local,1,chan_country03_local_5,"Title: Synthetic title vid_0370
+Description: Synthetic description vid_0370.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0370."
+vid_0371,country03,country03:local,1,chan_country03_local_6,"Title: Synthetic title vid_0371
+Description: Synthetic description vid_0371.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0371."
+vid_0372,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0372
+Description: Synthetic description vid_0372.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0372."
+vid_0373,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0373
+Description: Synthetic description vid_0373.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0373."
+vid_0374,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0374
+Description: Synthetic description vid_0374.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0374."
+vid_0375,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0375
+Description: Synthetic description vid_0375.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0375."
+vid_0376,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0376
+Description: Synthetic description vid_0376.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0376."
+vid_0377,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0377
+Description: Synthetic description vid_0377.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0377."
+vid_0378,country03,country03:local,1,chan_country03_local_6,"Title: Synthetic title vid_0378
+Description: Synthetic description vid_0378.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0378."
+vid_0379,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0379
+Description: Synthetic description vid_0379.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0379."
+vid_0380,country03,country03:local,1,chan_country03_local_0,"Title: Synthetic title vid_0380
+Description: Synthetic description vid_0380.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0380."
+vid_0381,country03,country03:local,1,chan_country03_local_3,"Title: Synthetic title vid_0381
+Description: Synthetic description vid_0381.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0381."
+vid_0382,country03,country03:local,1,chan_country03_local_0,"Title: Synthetic title vid_0382
+Description: Synthetic description vid_0382.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0382."
+vid_0383,country03,country03:local,1,chan_country03_local_0,"Title: Synthetic title vid_0383
+Description: Synthetic description vid_0383.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0383."
+vid_0384,country03,country03:local,1,chan_country03_local_4,"Title: Synthetic title vid_0384
+Description: Synthetic description vid_0384.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0384."
+vid_0385,country03,country03:local,1,chan_country03_local_5,"Title: Synthetic title vid_0385
+Description: Synthetic description vid_0385.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0385."
+vid_0386,country03,country03:local,1,chan_country03_local_6,"Title: Synthetic title vid_0386
+Description: Synthetic description vid_0386.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0386."
+vid_0387,country03,country03:local,1,chan_country03_local_2,"Title: Synthetic title vid_0387
+Description: Synthetic description vid_0387.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0387."
+vid_0388,country03,country03:local,1,chan_country03_local_5,"Title: Synthetic title vid_0388
+Description: Synthetic description vid_0388.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0388."
+vid_0389,country03,country03:local,1,chan_country03_local_5,"Title: Synthetic title vid_0389
+Description: Synthetic description vid_0389.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0389."
+vid_0390,country03,country03:local,1,chan_country03_local_1,"Title: Synthetic title vid_0390
+Description: Synthetic description vid_0390.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0390."
+vid_0391,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0391
+Description: Synthetic description vid_0391.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0391."
+vid_0392,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0392
+Description: Synthetic description vid_0392.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0392."
+vid_0393,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0393
+Description: Synthetic description vid_0393.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0393."
+vid_0394,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0394
+Description: Synthetic description vid_0394.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0394."
+vid_0395,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0395
+Description: Synthetic description vid_0395.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0395."
+vid_0396,country03,country03:local,0,chan_country03_local_2,"Title: Synthetic title vid_0396
+Description: Synthetic description vid_0396.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0396."
+vid_0397,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0397
+Description: Synthetic description vid_0397.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0397."
+vid_0398,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0398
+Description: Synthetic description vid_0398.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0398."
+vid_0399,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0399
+Description: Synthetic description vid_0399.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0399."
+vid_0400,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0400
+Description: Synthetic description vid_0400.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0400."
+vid_0401,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0401
+Description: Synthetic description vid_0401.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0401."
+vid_0402,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0402
+Description: Synthetic description vid_0402.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0402."
+vid_0403,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0403
+Description: Synthetic description vid_0403.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0403."
+vid_0404,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0404
+Description: Synthetic description vid_0404.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0404."
+vid_0405,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0405
+Description: Synthetic description vid_0405.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0405."
+vid_0406,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0406
+Description: Synthetic description vid_0406.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0406."
+vid_0407,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0407
+Description: Synthetic description vid_0407.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0407."
+vid_0408,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0408
+Description: Synthetic description vid_0408.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0408."
+vid_0409,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0409
+Description: Synthetic description vid_0409.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0409."
+vid_0410,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0410
+Description: Synthetic description vid_0410.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0410."
+vid_0411,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0411
+Description: Synthetic description vid_0411.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0411."
+vid_0412,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0412
+Description: Synthetic description vid_0412.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0412."
+vid_0413,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0413
+Description: Synthetic description vid_0413.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0413."
+vid_0414,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0414
+Description: Synthetic description vid_0414.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0414."
+vid_0415,country03,country03:local,0,chan_country03_local_2,"Title: Synthetic title vid_0415
+Description: Synthetic description vid_0415.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0415."
+vid_0416,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0416
+Description: Synthetic description vid_0416.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0416."
+vid_0417,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0417
+Description: Synthetic description vid_0417.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0417."
+vid_0418,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0418
+Description: Synthetic description vid_0418.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0418."
+vid_0419,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0419
+Description: Synthetic description vid_0419.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0419."
+vid_0420,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0420
+Description: Synthetic description vid_0420.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0420."
+vid_0421,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0421
+Description: Synthetic description vid_0421.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0421."
+vid_0422,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0422
+Description: Synthetic description vid_0422.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0422."
+vid_0423,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0423
+Description: Synthetic description vid_0423.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0423."
+vid_0424,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0424
+Description: Synthetic description vid_0424.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0424."
+vid_0425,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0425
+Description: Synthetic description vid_0425.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0425."
+vid_0426,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0426
+Description: Synthetic description vid_0426.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0426."
+vid_0427,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0427
+Description: Synthetic description vid_0427.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0427."
+vid_0428,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0428
+Description: Synthetic description vid_0428.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0428."
+vid_0429,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0429
+Description: Synthetic description vid_0429.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0429."
+vid_0430,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0430
+Description: Synthetic description vid_0430.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0430."
+vid_0431,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0431
+Description: Synthetic description vid_0431.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0431."
+vid_0432,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0432
+Description: Synthetic description vid_0432.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0432."
+vid_0433,country03,country03:local,0,chan_country03_local_5,"Title: Synthetic title vid_0433
+Description: Synthetic description vid_0433.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0433."
+vid_0434,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0434
+Description: Synthetic description vid_0434.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0434."
+vid_0435,country03,country03:local,0,chan_country03_local_7,"Title: Synthetic title vid_0435
+Description: Synthetic description vid_0435.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0435."
+vid_0436,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0436
+Description: Synthetic description vid_0436.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0436."
+vid_0437,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0437
+Description: Synthetic description vid_0437.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0437."
+vid_0438,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0438
+Description: Synthetic description vid_0438.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0438."
+vid_0439,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0439
+Description: Synthetic description vid_0439.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0439."
+vid_0440,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0440
+Description: Synthetic description vid_0440.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0440."
+vid_0441,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0441
+Description: Synthetic description vid_0441.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0441."
+vid_0442,country03,country03:local,0,chan_country03_local_2,"Title: Synthetic title vid_0442
+Description: Synthetic description vid_0442.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0442."
+vid_0443,country03,country03:local,0,chan_country03_local_6,"Title: Synthetic title vid_0443
+Description: Synthetic description vid_0443.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0443."
+vid_0444,country03,country03:local,0,chan_country03_local_1,"Title: Synthetic title vid_0444
+Description: Synthetic description vid_0444.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0444."
+vid_0445,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0445
+Description: Synthetic description vid_0445.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0445."
+vid_0446,country03,country03:local,0,chan_country03_local_0,"Title: Synthetic title vid_0446
+Description: Synthetic description vid_0446.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0446."
+vid_0447,country03,country03:local,0,chan_country03_local_3,"Title: Synthetic title vid_0447
+Description: Synthetic description vid_0447.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0447."
+vid_0448,country03,country03:local,0,chan_country03_local_6,"Title: Synthetic title vid_0448
+Description: Synthetic description vid_0448.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0448."
+vid_0449,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0449
+Description: Synthetic description vid_0449.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0449."
+vid_0450,country03,country03:local,0,chan_country03_local_4,"Title: Synthetic title vid_0450
+Description: Synthetic description vid_0450.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0450."
+vid_0451,country04,country04:local,1,chan_country04_local_2,"Title: Synthetic title vid_0451
+Description: Synthetic description vid_0451.
+Tags: synthetic, tag0
+Transcript: Synthetic transcript for vid_0451."
+vid_0452,country04,country04:local,1,chan_country04_local_5,"Title: Synthetic title vid_0452
+Description: Synthetic description vid_0452.
+Tags: synthetic, tag1
+Transcript: Synthetic transcript for vid_0452."
+vid_0453,country04,country04:local,1,chan_country04_local_6,"Title: Synthetic title vid_0453
+Description: Synthetic description vid_0453.
+Tags: synthetic, tag2
+Transcript: Synthetic transcript for vid_0453."
+vid_0454,country04,country04:local,1,chan_country04_local_2,"Title: Synthetic title vid_0454
+Description: Synthetic description vid_0454.
+Tags: synthetic, tag3
+Transcript: Synthetic transcript for vid_0454."
+vid_0455,country04,country04:local,1,chan_country04_local_1,"Title: Synthetic title vid_0455
+Description: Synthetic description vid_0455.
+Tags: synthetic, tag4
+Transcript: Synthetic transcript for vid_0455."
+vid_0456,country04,country04:local,1,chan_country04_local_0,"Title: Synthetic title vid_0456
+Description: Synthetic description vid_0456.
+Tags: synthetic, tag5
+Transcript: Synthetic transcript for vid_0456."
+vid_0457,country04,country04:local,1,chan_country04_local_2,"Title: Synthetic title vid_0457
+Description: Synthetic description vid_0457.
+Tags: synthetic, tag6
+Transcript: Synthetic transcript for vid_0457."
+vid_0458,country04,country04:local,1,chan_country04_local_7,"Title: Synthetic title vid_0458
+Description: Synthetic description vid_0458.
+Tags: synthetic, tag7
+Transcript: Synthetic transcript for vid_0458."
+vid_0459,country04,country04:local,1,chan_country04_local_6,"Title: Synthetic title vid_0459
+Description: Synthetic description vid_0459.
+Tags: synthetic, tag8
+Transcript: Synthetic transcript for vid_0459."
+vid_0460,country04,country04:local,1,chan_country04_local_7,"Title: Synthetic title vid_0460
+Description: Synthetic description vid_0460.
+Tags: synthetic, tag9
+Transcript: Synthetic transcript for vid_0460."
+vid_0461,country04,country04:local,1,chan_country04_local_1,"Title: Synthetic title vid_0461
+Description: Synthetic description vid_0461.
+Tags: synthetic, tag10
+Transcript: Synthetic transcript for vid_0461."
+vid_0462,country04,country04:local,1,chan_country04_local_4,"Title: Synthetic title vid_0462
+Description: Synthetic description vid_0462.
+Tags: synthetic, tag11
+Transcript: Synthetic transcript for vid_0462."
+vid_0463,country04,country04:local,1,chan_country04_local_1,"Title: Synthetic title vid_0463
+Description: Synthetic description vid_0463.
+Tags: synthetic, tag12
+Transcript: Synthetic transcript for vid_0463."
+vid_0464,country04,country04:local,1,chan_country04_local_7,"Title: Synthetic title vid_0464
+Description: Synthetic description vid_0464.
+Tags: synthetic, tag13
+Transcript: Synthetic transcript for vid_0464."
+vid_0465,country04,country04:local,1,chan_country04_local_3,"Title: Synthetic title vid_0465
+Description: Synthetic description vid_0465.
+Tags: synthetic, tag14
+Transcript: Synthetic transcript for vid_0465."
+vid_0466,country04,country04:local,1,chan_country04_local_6,"Title: Synthetic title vid_0466
+Description: Synthetic description vid_0466.
+Tags: synthetic, tag15
+Transcript: Synthetic transcript for vid_0466."
+vid_0467,country04,country04:local,1,chan_country04_local_7,"Title: Synthetic title vid_0467
+Description: Synthetic description vid_0467.
+Tags: synthetic, tag16
+Transcript: Synthetic transcript for vid_0467."
+vid_0468,country04,country04:local,1,chan_country04_local_3,"Title: Synthetic title vid_0468
+Description: Synthetic description vid_0468.
+Tags: synthetic, tag17
+Transcript: Synthetic transcript for vid_0468."
+vid_0469,country04,country04:local,1,chan_country04_local_4,"Title: Synthetic title vid_0469
+Description: Synthetic description vid_0469.
+Tags: synthetic, tag18
+Transcript: Synthetic transcript for vid_0469."
+vid_0470,country04,country04:local,1,chan_country04_local_1,"Title: Synthetic title vid_0470
+Description: Synthetic description vid_0470.
+Tags: synthetic, tag19
+Transcript: Synthetic transcript for vid_0470."
+vid_0471,country04,country04:local,1,chan_country04_local_0,"Title: Synthetic title vid_0471
+Description: Synthetic description vid_0471.
+Tags: synthetic, tag20
+Transcript: Synthetic transcript for vid_0471."
+vid_0472,country04,country04:local,1,chan_country04_local_7,"Title: Synthetic title vid_0472
+Description: Synthetic description vid_0472.
+Tags: synthetic, tag21
+Transcript: Synthetic transcript for vid_0472."
+vid_0473,country04,country04:local,1,chan_country04_local_2,"Title: Synthetic title vid_0473
+Description: Synthetic description vid_0473.
+Tags: synthetic, tag22
+Transcript: Synthetic transcript for vid_0473."
+vid_0474,country04,country04:local,1,chan_country04_local_4,"Title: Synthetic title vid_0474
+Description: Synthetic description vid_0474.
+Tags: synthetic, tag23
+Transcript: Synthetic transcript for vid_0474."
+vid_0475,country04,country04:local,1,chan_country04_local_6,"Title: Synthetic title vid_0475
+Description: Synthetic description vid_0475.
+Tags: synthetic, tag24
+Transcript: Synthetic transcript for vid_0475."
+vid_0476,country04,country04:local,1,chan_country04_local_4,"Title: Synthetic title vid_0476
+Description: Synthetic description vid_0476.
+Tags: synthetic, tag25
+Transcript: Synthetic transcript for vid_0476."
+vid_0477,country04,country04:local,1,chan_country04_local_1,"Title: Synthetic title vid_0477
+Description: Synthetic description vid_0477.
+Tags: synthetic, tag26
+Transcript: Synthetic transcript for vid_0477."
+vid_0478,country04,country04:local,1,chan_country04_local_4,"Title: Synthetic title vid_0478
+Description: Synthetic description vid_0478.
+Tags: synthetic, tag27
+Transcript: Synthetic transcript for vid_0478."
+vid_0479,country04,country04:local,1,chan_country04_local_3,"Title: Synthetic title vid_0479
+Description: Synthetic description vid_0479.
+Tags: synthetic, tag28
+Transcript: Synthetic transcript for vid_0479."
+vid_0480,country04,country04:local,1,chan_country04_local_2,"Title: Synthetic title vid_0480
+Description: Synthetic description vid_0480.
+Tags: synthetic, tag29
+Transcript: Synthetic transcript for vid_0480."
+vid_0481,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0481
+Description: Synthetic description vid_0481.
+Tags: synthetic, tag30
+Transcript: Synthetic transcript for vid_0481."
+vid_0482,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0482
+Description: Synthetic description vid_0482.
+Tags: synthetic, tag31
+Transcript: Synthetic transcript for vid_0482."
+vid_0483,country04,country04:local,0,chan_country04_local_3,"Title: Synthetic title vid_0483
+Description: Synthetic description vid_0483.
+Tags: synthetic, tag32
+Transcript: Synthetic transcript for vid_0483."
+vid_0484,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0484
+Description: Synthetic description vid_0484.
+Tags: synthetic, tag33
+Transcript: Synthetic transcript for vid_0484."
+vid_0485,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0485
+Description: Synthetic description vid_0485.
+Tags: synthetic, tag34
+Transcript: Synthetic transcript for vid_0485."
+vid_0486,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0486
+Description: Synthetic description vid_0486.
+Tags: synthetic, tag35
+Transcript: Synthetic transcript for vid_0486."
+vid_0487,country04,country04:local,0,chan_country04_local_2,"Title: Synthetic title vid_0487
+Description: Synthetic description vid_0487.
+Tags: synthetic, tag36
+Transcript: Synthetic transcript for vid_0487."
+vid_0488,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0488
+Description: Synthetic description vid_0488.
+Tags: synthetic, tag37
+Transcript: Synthetic transcript for vid_0488."
+vid_0489,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0489
+Description: Synthetic description vid_0489.
+Tags: synthetic, tag38
+Transcript: Synthetic transcript for vid_0489."
+vid_0490,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0490
+Description: Synthetic description vid_0490.
+Tags: synthetic, tag39
+Transcript: Synthetic transcript for vid_0490."
+vid_0491,country04,country04:local,0,chan_country04_local_7,"Title: Synthetic title vid_0491
+Description: Synthetic description vid_0491.
+Tags: synthetic, tag40
+Transcript: Synthetic transcript for vid_0491."
+vid_0492,country04,country04:local,0,chan_country04_local_7,"Title: Synthetic title vid_0492
+Description: Synthetic description vid_0492.
+Tags: synthetic, tag41
+Transcript: Synthetic transcript for vid_0492."
+vid_0493,country04,country04:local,0,chan_country04_local_3,"Title: Synthetic title vid_0493
+Description: Synthetic description vid_0493.
+Tags: synthetic, tag42
+Transcript: Synthetic transcript for vid_0493."
+vid_0494,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0494
+Description: Synthetic description vid_0494.
+Tags: synthetic, tag43
+Transcript: Synthetic transcript for vid_0494."
+vid_0495,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0495
+Description: Synthetic description vid_0495.
+Tags: synthetic, tag44
+Transcript: Synthetic transcript for vid_0495."
+vid_0496,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0496
+Description: Synthetic description vid_0496.
+Tags: synthetic, tag45
+Transcript: Synthetic transcript for vid_0496."
+vid_0497,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0497
+Description: Synthetic description vid_0497.
+Tags: synthetic, tag46
+Transcript: Synthetic transcript for vid_0497."
+vid_0498,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0498
+Description: Synthetic description vid_0498.
+Tags: synthetic, tag47
+Transcript: Synthetic transcript for vid_0498."
+vid_0499,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0499
+Description: Synthetic description vid_0499.
+Tags: synthetic, tag48
+Transcript: Synthetic transcript for vid_0499."
+vid_0500,country04,country04:local,0,chan_country04_local_2,"Title: Synthetic title vid_0500
+Description: Synthetic description vid_0500.
+Tags: synthetic, tag49
+Transcript: Synthetic transcript for vid_0500."
+vid_0501,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0501
+Description: Synthetic description vid_0501.
+Tags: synthetic, tag50
+Transcript: Synthetic transcript for vid_0501."
+vid_0502,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0502
+Description: Synthetic description vid_0502.
+Tags: synthetic, tag51
+Transcript: Synthetic transcript for vid_0502."
+vid_0503,country04,country04:local,0,chan_country04_local_3,"Title: Synthetic title vid_0503
+Description: Synthetic description vid_0503.
+Tags: synthetic, tag52
+Transcript: Synthetic transcript for vid_0503."
+vid_0504,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0504
+Description: Synthetic description vid_0504.
+Tags: synthetic, tag53
+Transcript: Synthetic transcript for vid_0504."
+vid_0505,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0505
+Description: Synthetic description vid_0505.
+Tags: synthetic, tag54
+Transcript: Synthetic transcript for vid_0505."
+vid_0506,country04,country04:local,0,chan_country04_local_7,"Title: Synthetic title vid_0506
+Description: Synthetic description vid_0506.
+Tags: synthetic, tag55
+Transcript: Synthetic transcript for vid_0506."
+vid_0507,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0507
+Description: Synthetic description vid_0507.
+Tags: synthetic, tag56
+Transcript: Synthetic transcript for vid_0507."
+vid_0508,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0508
+Description: Synthetic description vid_0508.
+Tags: synthetic, tag57
+Transcript: Synthetic transcript for vid_0508."
+vid_0509,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0509
+Description: Synthetic description vid_0509.
+Tags: synthetic, tag58
+Transcript: Synthetic transcript for vid_0509."
+vid_0510,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0510
+Description: Synthetic description vid_0510.
+Tags: synthetic, tag59
+Transcript: Synthetic transcript for vid_0510."
+vid_0511,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0511
+Description: Synthetic description vid_0511.
+Tags: synthetic, tag60
+Transcript: Synthetic transcript for vid_0511."
+vid_0512,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0512
+Description: Synthetic description vid_0512.
+Tags: synthetic, tag61
+Transcript: Synthetic transcript for vid_0512."
+vid_0513,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0513
+Description: Synthetic description vid_0513.
+Tags: synthetic, tag62
+Transcript: Synthetic transcript for vid_0513."
+vid_0514,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0514
+Description: Synthetic description vid_0514.
+Tags: synthetic, tag63
+Transcript: Synthetic transcript for vid_0514."
+vid_0515,country04,country04:local,0,chan_country04_local_2,"Title: Synthetic title vid_0515
+Description: Synthetic description vid_0515.
+Tags: synthetic, tag64
+Transcript: Synthetic transcript for vid_0515."
+vid_0516,country04,country04:local,0,chan_country04_local_2,"Title: Synthetic title vid_0516
+Description: Synthetic description vid_0516.
+Tags: synthetic, tag65
+Transcript: Synthetic transcript for vid_0516."
+vid_0517,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0517
+Description: Synthetic description vid_0517.
+Tags: synthetic, tag66
+Transcript: Synthetic transcript for vid_0517."
+vid_0518,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0518
+Description: Synthetic description vid_0518.
+Tags: synthetic, tag67
+Transcript: Synthetic transcript for vid_0518."
+vid_0519,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0519
+Description: Synthetic description vid_0519.
+Tags: synthetic, tag68
+Transcript: Synthetic transcript for vid_0519."
+vid_0520,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0520
+Description: Synthetic description vid_0520.
+Tags: synthetic, tag69
+Transcript: Synthetic transcript for vid_0520."
+vid_0521,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0521
+Description: Synthetic description vid_0521.
+Tags: synthetic, tag70
+Transcript: Synthetic transcript for vid_0521."
+vid_0522,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0522
+Description: Synthetic description vid_0522.
+Tags: synthetic, tag71
+Transcript: Synthetic transcript for vid_0522."
+vid_0523,country04,country04:local,0,chan_country04_local_7,"Title: Synthetic title vid_0523
+Description: Synthetic description vid_0523.
+Tags: synthetic, tag72
+Transcript: Synthetic transcript for vid_0523."
+vid_0524,country04,country04:local,0,chan_country04_local_7,"Title: Synthetic title vid_0524
+Description: Synthetic description vid_0524.
+Tags: synthetic, tag73
+Transcript: Synthetic transcript for vid_0524."
+vid_0525,country04,country04:local,0,chan_country04_local_3,"Title: Synthetic title vid_0525
+Description: Synthetic description vid_0525.
+Tags: synthetic, tag74
+Transcript: Synthetic transcript for vid_0525."
+vid_0526,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0526
+Description: Synthetic description vid_0526.
+Tags: synthetic, tag75
+Transcript: Synthetic transcript for vid_0526."
+vid_0527,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0527
+Description: Synthetic description vid_0527.
+Tags: synthetic, tag76
+Transcript: Synthetic transcript for vid_0527."
+vid_0528,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0528
+Description: Synthetic description vid_0528.
+Tags: synthetic, tag77
+Transcript: Synthetic transcript for vid_0528."
+vid_0529,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0529
+Description: Synthetic description vid_0529.
+Tags: synthetic, tag78
+Transcript: Synthetic transcript for vid_0529."
+vid_0530,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0530
+Description: Synthetic description vid_0530.
+Tags: synthetic, tag79
+Transcript: Synthetic transcript for vid_0530."
+vid_0531,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0531
+Description: Synthetic description vid_0531.
+Tags: synthetic, tag80
+Transcript: Synthetic transcript for vid_0531."
+vid_0532,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0532
+Description: Synthetic description vid_0532.
+Tags: synthetic, tag81
+Transcript: Synthetic transcript for vid_0532."
+vid_0533,country04,country04:local,0,chan_country04_local_5,"Title: Synthetic title vid_0533
+Description: Synthetic description vid_0533.
+Tags: synthetic, tag82
+Transcript: Synthetic transcript for vid_0533."
+vid_0534,country04,country04:local,0,chan_country04_local_2,"Title: Synthetic title vid_0534
+Description: Synthetic description vid_0534.
+Tags: synthetic, tag83
+Transcript: Synthetic transcript for vid_0534."
+vid_0535,country04,country04:local,0,chan_country04_local_1,"Title: Synthetic title vid_0535
+Description: Synthetic description vid_0535.
+Tags: synthetic, tag84
+Transcript: Synthetic transcript for vid_0535."
+vid_0536,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0536
+Description: Synthetic description vid_0536.
+Tags: synthetic, tag85
+Transcript: Synthetic transcript for vid_0536."
+vid_0537,country04,country04:local,0,chan_country04_local_4,"Title: Synthetic title vid_0537
+Description: Synthetic description vid_0537.
+Tags: synthetic, tag86
+Transcript: Synthetic transcript for vid_0537."
+vid_0538,country04,country04:local,0,chan_country04_local_6,"Title: Synthetic title vid_0538
+Description: Synthetic description vid_0538.
+Tags: synthetic, tag87
+Transcript: Synthetic transcript for vid_0538."
+vid_0539,country04,country04:local,0,chan_country04_local_3,"Title: Synthetic title vid_0539
+Description: Synthetic description vid_0539.
+Tags: synthetic, tag88
+Transcript: Synthetic transcript for vid_0539."
+vid_0540,country04,country04:local,0,chan_country04_local_0,"Title: Synthetic title vid_0540
+Description: Synthetic description vid_0540.
+Tags: synthetic, tag89
+Transcript: Synthetic transcript for vid_0540."

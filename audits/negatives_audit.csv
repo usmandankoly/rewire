@@ -1,0 +1,6 @@
+country,language,negatives_rescreened,labels_overturned,reviewer_blind_to,date
+kenya,Swahili,100,0,original labels and all model output,2026-11
+bangladesh,Bengali,100,0,original labels and all model output,2026-11
+india,Hindi,100,0,original labels and all model output,2026-11
+indonesia,Indonesian,100,0,original labels and all model output,2026-11
+latvia,Latvian,100,0,original labels and all model output,2026-11

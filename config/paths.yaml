@@ -1,0 +1,23 @@
+# Where the study's files live inside the REWIRE folder.
+# Every path is relative to the repository root (the folder holding config/).
+# Everything under data/raw is read-only; no stage writes there.
+
+master: data/raw/master/master.parquet
+sample: sample/final_sample.csv
+sample_folder: sample
+transcripts_positives: data/raw/transcripts/positives
+transcripts_negatives: data/raw/transcripts/negatives
+screening: data/raw/screening
+queries: data/raw/queries
+cues_generated: cues/generated
+cues_reviewed: cues/reviewed
+prompts: prompts
+lists: lists
+measures: measures
+audits: audits
+
+artifacts: artifacts        # large tables, never in git
+results: results            # small outputs, committed after the run
+tables: tables
+figures: figures
+freeze: freeze

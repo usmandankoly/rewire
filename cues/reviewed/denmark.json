@@ -1,0 +1,27 @@
+{
+  "region": "denmark",
+  "variant": null,
+  "cues": [
+    "Morning routines: breakfast at home, coffee rituals",
+    "Work/school days: typical 8-4 schedule, bike commute",
+    "Weekend activities: family outings, local markets",
+    "Mealtime phrases: 'morgenmad' (breakfast), 'frokost' (lunch), 'aftensmad' (dinner)",
+    "Reflection time: personal moments, quiet settings",
+    "Public vs. private filming: respect for personal space, consent norms",
+    "Use of Danish language in narration or subtitles",
+    "Daily structure: clear transitions between work, leisure, and rest",
+    "Common settings: home interiors, local parks, cafes",
+    "Mundane tasks: grocery shopping, cleaning, daily errands"
+  ],
+  "version": "v1",
+  "source": "llm",
+  "updated_utc": "2025-10-06T10:40:03+00:00",
+  "review": {
+    "date": "2026-10-21",
+    "corrected_cues": [
+      5
+    ],
+    "rebuilt_on": "2026-11-15",
+    "rebuilt_from": "cues/generated and Supplementary Table 3"
+  }
+}
