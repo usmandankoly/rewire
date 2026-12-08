@@ -20,9 +20,8 @@ one country, marked in `duplicate_of`).
 **The free-text column is withheld.** The project files also have a
 `raw_notes` column, the annotator's free-text notes on each video. The notes
 describe video content, so that column has been removed from both files. Every
-other column and every row is released unchanged. The complete files are in
-the data deposit under restricted access
-(`RESTRICTED_personal_data/docs/provenance/checks/`).
+other column and every row is released unchanged. The complete files are held
+by the authors and are not released.
 
 ## Screening concordance
 

@@ -17,7 +17,7 @@ venv_*/
 *.pem
 cookies*.txt
 
-# Study data and outputs: in the data deposit, except the released files below
+# Study data and outputs: kept out of git, except the released files below
 deposit/
 data/*
 !data/DATA_INVENTORY.md

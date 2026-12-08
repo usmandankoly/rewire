@@ -116,22 +116,25 @@ the way the study did, use `rewire.design.assignments.draw` (see
 | `tests/` | the test suite; synthetic data only |
 | `config/` | every setting, threshold and count the code reads (`study.yaml`, `analysis.yaml`, `frame.yaml`, `models.yaml`, ...) |
 | `prompts/templates.yaml` | the frozen prompt templates; the eight prompts are defined by `PROMPT_NAMES` and `build_all` in `code/rewire/design/prompts.py` and listed in `config/study.yaml` |
-| `cues/reviewed/` | the 17 reviewed country cue files the study ran; `table3_corrections.csv` and `cue_change_log.csv` record the review. The generated predecessor files that `cues/README.md` mentions (`generated/`, `generated_fingerprints.sha256`) are in the data deposit |
+| `cues/reviewed/` | the 17 reviewed country cue files the study ran; `table3_corrections.csv` and `cue_change_log.csv` record the review. The generated predecessor files that `cues/README.md` mentions (`generated/`, `generated_fingerprints.sha256`) are not in this repository; their sizes and SHA-256 are in `data/DATA_INVENTORY.md` |
 | `lists/` | the generic-guidance items and neutral-filler statements (the length-matched controls), with the guidance check |
 | `measures/` | country-level measures (cultural distance, language resources) |
 | `freeze/` | the freeze fingerprints and the dated amendment log |
 | `audits/` | cue-delivery and negatives audits |
 | `pipeline/` | collection, transcription, language identification and sampling scripts that ran before the experiment. They ran in their own environments: `pipeline/requirements.txt` and `requirements-spark.txt` for collection and serving, and `pipeline/transcription_env_pip_freeze.txt` for transcription (Whisper, faster-whisper, fastText). They are not covered by the package install |
 | `study_scripts/` | the shell scripts that ran the later analysis modules. They were run from the project root, so to rerun one, copy it there |
-| `env/check_env.py` | the study machine's environment check. It expects the full project folder (deposit data, the project's own `.gitignore`), so it reports failures in a fresh clone |
+| `env/check_env.py` | the study machine's environment check. It expects the full project folder (study data not released here, the project's own `.gitignore`), so it reports failures in a fresh clone |
 | `examples/` | synthetic sample, assignment schema and the quick start (new; see below) |
 | `sample/`, `artifacts/`, `tables/` | the released study data (see Data below) |
-| `data/DATA_INVENTORY.md` | every file of the data deposit, with its size, row count and SHA-256 |
+| `data/DATA_INVENTORY.md` | every file of the study's complete data holding, released or not, with its size, row count and SHA-256 |
 
 In the study each step ran as `PYTHONPATH=code python -m rewire <stage>`, run
 from the repository root (stages: `python -m rewire --help`). The steps that
-read study data need the data deposit unpacked into the matching folders
-(`data/raw/`, `sample/`, `artifacts/`, `cues/generated/`; see `config/paths.yaml`). The steps that
+read study data expect the study's files in the matching folders (`data/raw/`,
+`sample/`, `artifacts/`, `cues/generated/`; see `config/paths.yaml`). Only the
+files listed under Data below are released, and the model inputs hold video
+text, so the steps that build inputs or call a model cannot be rerun from this
+repository alone. The steps that
 call a model need provider keys in the environment, under the names given in
 `config/models.yaml`. `python -m rewire smoke` runs the whole pipeline on
 synthetic data with the mock model.
