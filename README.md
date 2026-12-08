@@ -148,10 +148,11 @@ The released study data that hold no video text are in this repository:
 | Path | Contents |
 |---|---|
 | `sample/final_sample.csv` | the video-identifier manifest of the final sample (19,349 videos): stratum, reference decision, sampling order, retrieval status and arm |
+| `sample/final_sample_manifest.csv` | the rest of the manifest, one row per video: channel, collection timestamp and input checksum (SHA-256 of the model input) |
 | `artifacts/assignments.csv` | the wording and alternative-country assignment of every video |
 | `artifacts/classification_records/` | every classification record of the four models: prompt, wording, run, model, returned identifier, label and failure type ([README](artifacts/classification_records/README.md)) |
 | `tables/power.csv`, `tables/language_resource_by_stratum.csv` | the power calculation and the language-resource class of each stratum |
-| `docs/provenance/checks/concordance_by_region.csv` | annotator agreement by region |
+| `docs/provenance/checks/` | the human manual speech and language check (free-text notes withheld) and the screener concordance check ([README](docs/provenance/checks/README.md)) |
 
 Video text is personal data under the study's ethics statement and is not in
 this repository. The full data deposit, at **`<DATA_DOI>`**, also holds the
